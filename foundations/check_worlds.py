@@ -31,10 +31,16 @@ class System:
         self.cl = {p: frozenset.intersection(*(self.paths[i] for i in self.C[p])) for p in self.persp}
         self.used = sorted({q for f in self.paths for q, _ in f})
         P = set(self.paths)
-        self.swaps = [s for s in product((1, -1), repeat=n) if {self.turn(f, s) for f in P} == P]
+        self.flips = [s for s in product((1, -1), repeat=n) if {self.turn(f, s) for f in P} == P]
+        # the allowed swaps are part of the description: any group of flips that reverses every question
+        self.swaps = {(1,) * n}
+        for s in random.Random(n * len(P)).sample(self.flips, len(self.flips)):
+            if all(any(t[q] < 0 for t in self.swaps) for q in self.used): break
+            self.swaps |= {tuple(a * b for a, b in zip(s, t)) for t in self.swaps}
         # completeness: whatever can be settled one way can be settled the other
         self.complete = all((frozenset([(q, -a)]) in self.persp) for f in self.paths for q, a in f)
         self.balanced = all(any(s[q] < 0 for s in self.swaps) for q in self.used)
+        if n == 4 and groups == FREE[1]: self.swaps = {(1,) * 4, (-1,) * 4}   # the simple case: only the mirror
 
     @staticmethod
     def turn(p, s): return frozenset((q, a * s[q]) for q, a in p)
@@ -67,7 +73,7 @@ def check(S, r):
         ok = True
         for p in P:
             for q in S.used:
-                if any(s[q] < 0 and S.turn(p, s) == p for s in S.swaps):
+                if S.balanced and any(s[q] < 0 and S.turn(p, s) == p for s in S.swaps):
                     ok &= sum(w[S.paths[i]] * a for i in C[p] for x, a in S.paths[i] if x == q) == 0
         out["T20 a swap that keeps p makes q even"] = ok
     return out
@@ -108,8 +114,17 @@ def main():
               f"{trip} trios that meet in pairs, {all3} of them all together")
     S = systems[0][1]
     openq = [(p, q) for p in S.persp for q in S.used if q not in dict(S.cl[p])]
-    even = sum(any(s[q] < 0 and S.turn(p, s) == p for s in S.swaps) for p, q in openq)
-    print(f"square: {even} of {len(openq)} open questions are forced to be 50:50 by a swap that keeps the perspective")
+    forced = [(p, q) for p, q in openq if any(s[q] < 0 and S.turn(p, s) == p for s in S.flips)]
+    now = sum(any(p <= f and q in dict(f) for f in S.paths) for p, q in forced)
+    print(f"square, all {len(S.flips)} flips allowed: {len(forced)} of {len(openq)} open questions are evened out by a swap that keeps the perspective;")
+    print(f"   {now} of them can be settled along with it, and {len(forced) - now} can only be asked later (this needs H7)")
+    # Why the allowed swaps must be chosen: simplicity weights on 4 places survive the mirror, not single flips
+    w = {f: 2. ** -sum(a != b for a, b in zip(f, f[1:])) for f in product((1, -1), repeat=4)}
+    mirror = all(w[f] == w[tuple(-a for a in f)] for f in w)
+    single = all(w[f] == w[f[:3] + (-f[3],)] for f in w)
+    after = w[1, 1, 1, 1] / (w[1, 1, 1, 1] + w[1, 1, 1, -1])
+    print("ok    " if mirror and not single else "FAILED", f"simple paths may be more common under the mirror alone, not if every single flip is allowed (1,1,1 is followed by 1 in {after:.0%})")
+    fails["choice"] = not (mirror and not single)
     return sum(map(bool, fails.values()))
 
 

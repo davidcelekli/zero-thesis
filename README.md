@@ -37,10 +37,13 @@ File names are unchanged from the first edition, so that existing links keep wor
 
 - **Assumed:** the complete state is consciousness. This is an axiom, and nothing here proves it.
 - **Proved, for a simple formal model:** setting nothing apart includes everything; to distinguish is to limit; the balance of the whole is never broken.
-- **Derived, for one distinction:** the quantum rule for chances follows from completeness and a strong form of balance.
+- **Derived, for one distinction:** the quantum rule for chances follows from four conditions. Two of them resemble completeness and balance, but are stronger. The argument follows Masanes and Müller (2011).
 - **A hypothesis:** simpler rules are more common. A [simulation](foundations/simulation-results.md) shows that this would make an orderly past lead to an orderly future. It does not show that the hypothesis is true.
-- **Tested, with mixed results:** seven [experiments](foundations/experiments.md) on probability, quantum theory, forgetting, selves, shared worlds and the geometry of questions. One version of the hypothesis failed. The first account of a shared world conflicted with quantum theory and has been rebuilt.
+- **Tested, with mixed results:** thirteen [experiments](foundations/experiments.md) on probability, quantum theory, forgetting, selves, shared worlds, the geometry of questions, time, simplicity and qualities. One version of the hypothesis failed, and another was ruled out. The first account of a shared world conflicted with quantum theory and has been rebuilt.
 - **A choice:** every outcome is lived, and facts belong to perspectives. This fits quantum theory, but so do other readings.
+- **Shown to be untestable in one respect:** the first axiom. A rival with the same structure and no such axiom makes the same predictions.
+- **Not original in its parts:** a [first search](foundations/prior-work.md) found precedents for nearly every idea here. The combination was not found elsewhere.
+- **Not yet reviewed by people:** no physicist or philosopher has checked this. Two AI reviews in December 2026 found real errors, which were corrected. [Questions for reviewers](foundations/review-questions.md) lists where it is most likely to be wrong.
 - **Open:** why the world is orderly, how to get from one or two distinctions to the whole of physics, and why a shared world holds these particular selves.
 
 To check the theorems on small cases (Python 3, no other software needed):
@@ -62,10 +65,11 @@ To run the first six experiments (about a minute and a half; add a letter from A
 python3 foundations/experiments.py
 ```
 
-To run the seventh, on geometry (a few seconds; needs numpy):
+To run the other seven (a few seconds each; they need numpy):
 
 ```bash
 python3 foundations/geometry.py
+python3 foundations/extensions.py
 ```
 
 ## What changed in this edition

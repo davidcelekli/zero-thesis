@@ -33,7 +33,7 @@ Two words are left undefined, because every definition has to start somewhere.
 
 **A1. Consciousness.** There is a complete state, and it is consciousness.
 
-**A2. Living.** A perspective is included in the complete state only by being lived. An experience that no one has is not an experience.
+**A2. Living.** A perspective is included in the complete state only by being lived. An experience that no one has is not an experience. This makes a substantive claim: that whatever counts as a perspective here (D9) is an experience. The model does not show it.
 
 **A3. Distinction.** Every separation can be resolved into two-valued distinctions: this or not this, 1 or 0.
 
@@ -47,7 +47,13 @@ Two words are left undefined, because every definition has to start somewhere.
 
 **Working hypothesis H3. Parts show the whole.** Everything about a pair shows up in the answers its two parts give when both are asked. Nothing about the pair is hidden from every such comparison.
 
-**Working hypothesis H4. No separation is final.** Two parts can always be joined by a gradual allowed swap that is more than turning each part by itself. This is a formal version of the idea that separation never truly divides the whole (D3, D10, D12). H3 and H4 are needed only for T23.
+**Working hypothesis H4. No separation is final.** Two parts can always be joined by a gradual allowed swap that is more than turning each part by itself. This is a formal version of the idea that separation never truly divides the whole (D3, D10, D12). H3 and H4 are needed only for T23. Whether experiments support H3 is disputed: tests published in 2022 were taken to rule out a version of quantum theory that breaks it [17], and a 2026 analysis argues that they rely on an assumption nobody can test [18].
+
+**Working hypothesis H5. Every question has its own change.** For each question there is exactly one kind of gradual turn that leaves it alone. In physics, the quantity that a change leaves alone is its energy. H5 is related to a condition used by Barnum, Müller and Ududec [19], but runs the other way: they start from each change and ask for a quantity it keeps. It is needed only for T26.
+
+**Working hypothesis H6. No favour without a reason.** If an allowed swap leaves everything a perspective has settled as it is, the perspective should expect the two swapped parts equally. This is balance (D6) applied to expectation. It is needed only for T29.
+
+**Working hypothesis H7. Later questions.** What a perspective has settled gives a chance to *every* question that can be asked next, including questions that cannot be settled along with it. The chance is a share: of the continuations in which the question is asked, the part in which it gets that answer. It depends only on what is settled and on the question, it obeys H2, and allowed swaps do not change it. Without H7, T21 would be about directions only, and not about shares of anything lived.
 
 *H1 and H2 do different work.* H1 is about which *rules* are common. H2 is about the chances left open *within* a rule.
 
@@ -61,7 +67,7 @@ Two words are left undefined, because every definition has to start somewhere.
 
 **D2. Complete.** Lacking no possible perspective.
 
-**D3. Undivided.** No distinction holds of the whole as a whole. It contains every possibility without any being set apart.
+**D3. Undivided.** No question of the model is settled for the whole. It contains every possibility without any being set apart. Statements *about* the whole, such as "it is complete", are not answers to questions within it.
 
 **D4. Nothing.** The complete state described by what is set apart in it: no thing. It does not mean absence, void or an empty container.
 
@@ -139,11 +145,15 @@ The old Separation Principle treated these as one. In general they differ. **In 
 Two conditions express the axioms:
 
 - **Completeness (D2).** Whatever can be settled one way can also be settled the other way, on some path. Every outcome is lived (C2).
-- **Balance (D6).** An *allowed swap* exchanges the answers to some questions and turns every path into a path. Every question is reversed by at least one allowed swap.
+- **Balance (D6).** A system comes with a collection of **allowed swaps**. Each turns every path into a path, and keeps opposites opposite. Doing one after another, or undoing one, is also allowed. Every question is reversed by at least one allowed swap.
+
+*Which* swaps are allowed is part of the description of a system, like the list of questions that can be settled together. It cannot be left as "every exchange that turns paths into paths". That would force every path to be equally common, and A5 would have nothing to say. For quantum systems, the allowed swaps are the turnings of the space of directions. They move questions as well as answers.
+
+Every question in the model can be reversed by a swap, so it is an *even* one. A combination of answers need not be: two coins are both heads a quarter of the time. In quantum theory, a single direction in a space of four or more dimensions is a combination of this kind. A system with exactly three alternatives has to be treated as part of a larger one.
 
 ### The simple case
 
-If all questions can be settled together, and none implies another, a path is an endless sequence of 0s and 1s. The **uniform weight** then gives *C(p)* the share 2⁻ⁿ, where *n* is the number of places *p* settles.
+If all questions can be settled together, and none implies another, a path is an endless sequence of 0s and 1s. The only allowed swap needed is the **mirror**, which exchanges every 0 and 1 at once. The **uniform weight** then gives *C(p)* the share 2⁻ⁿ, where *n* is the number of places *p* settles.
 
 The simple case also describes the *record* along a single path. The first place is the first thing settled, the second place is the second, and so on. T6, T11 to T13, T16, T17 and the simulations concern this case.
 
@@ -153,11 +163,11 @@ The simple case is standard mathematics (Cantor space), and Markus Müller uses 
 
 ## 5. Theorems
 
-Small cases of the simple model are checked exhaustively by [check_model.py](check_model.py). [geometry.py](geometry.py) tests T22 and T23. T1, T2, T4, T5, T9, T10, T15, T19 and T20 are checked in the general model by [check_worlds.py](check_worlds.py), on the quantum example of T18 and 300 random systems.
+Small cases of the simple model are checked exhaustively by [check_model.py](check_model.py). [geometry.py](geometry.py) tests T22 and T23. [extensions.py](extensions.py) illustrates T24 to T29, with controls that show where they stop. T1, T2, T4, T5, T9, T10, T15, T19 and T20 are checked in the general model by [check_worlds.py](check_worlds.py), on the quantum example of T18 and 300 random systems.
 
 **T1. Everything and nothing coincide.** *C(p)* is all of *X* exactly when *p* = ∅.
 *Proof.* If *p* settles nothing, every path contains it. If *p* settles an answer, then by completeness some path has the opposite answer, and that path does not contain *p*. ∎
-*Meaning:* the description that sets nothing apart is the one that includes everything. This is the exact sense in which "nothing" and "everything" are one state (D4, D5). It depends on completeness: if any possibility is left out, it fails.
+*Meaning:* the description that sets nothing apart is the one that includes everything. D4 and D5 define "nothing" and "everything" as two descriptions of one state. T1 shows that the two descriptions fit together. It does not prove that there is such a state. It depends on completeness: if any possibility is left out, it fails.
 
 **T2. Only the whole is balanced.** *C(p)* is unchanged by every allowed swap exactly when *p* = ∅.
 *Proof.* If *p* settles an answer, some allowed swap reverses it and sends *C(p)* to a set with no paths in common with it. If nothing is settled, *C(p)* = *X*, which every allowed swap preserves. ∎
@@ -228,35 +238,71 @@ Small cases of the simple model are checked exhaustively by [check_model.py](che
 *Meaning:* there need not be one world that contains every perspective. There is a web of meetings. Within each meeting there is agreement.
 
 **T20. Symmetry makes chances even.** If some allowed swap leaves everything *p* has settled as it is, but reverses question *q*, then the two answers to *q* are equally common for *p*.
-*Proof.* The swap turns the paths that contain *p* and one answer into the paths that contain *p* and the other. By A5 it does not change how common they are. ∎
-*Meaning:* seen from the whole, which has settled nothing, every question is even. In the square of T18, every open question is even from every perspective. An uneven chance needs a perspective whose settled answers already lean towards one side.
+*Proof.* The swap turns the paths that contain *p* and one answer into the paths that contain *p* and the other. By A5 it does not change how common they are. If *q* can only be asked later, the same argument uses H7 in place of A5. ∎
+*Meaning:* seen from the whole, which has settled nothing, every question is even. In the square of T18, with all 16 exchanges allowed, every open question is even from every perspective. Of these 729 cases, 81 concern questions that can be settled along with the perspective. The rest can only be asked later, and need H7. An uneven chance needs a question that no allowed swap reverses while keeping what is settled. In a ball (T22), those are all the questions not at right angles to it.
 
-**T21. What is settled fixes the chances.** Suppose answers are directions in a space of at least three dimensions, and answers that exclude each other are at right angles, as in quantum theory. Suppose H2 holds. If a perspective has settled the answer *p*, then for that perspective the share of any answer *q* is the square of the cosine of the angle between them.
+**T21. What is settled fixes the chances.** Suppose answers are directions in a space of at least three dimensions, and answers that exclude each other are at right angles, as in quantum theory. Suppose H2 and H7 hold. If a perspective has settled the answer *p*, then for that perspective the share of any answer *q* is the square of the cosine of the angle between them.
 *Proof.* By Gleason's theorem [12], H2 allows only shares of the form *q*·*Mq*, where *M* is a positive matrix with trace 1. The share of *p* itself is 1, and the only such *M* is the projection onto *p*. That gives the square of the cosine. ∎
-*Meaning:* this is the quantum rule for chances. Nothing is left to adjust. A 70% chance is an angle of 33.2° between what has been settled and what is asked. The directions and the right angles are taken from quantum theory here. T22 and T23 derive them for one and two distinctions.
+*Meaning:* this is the quantum rule for chances. Nothing is left to adjust. A 70% chance is an angle of 33.2° between what has been settled and what is asked. The directions and the right angles are taken from quantum theory here. So is the idea that a perspective settles a single direction. T22 and T23 derive them for one and two distinctions.
 
 **T22. The shape of one distinction.** Consider the smallest kind of system, and describe each state by the shares it gives to every question. Assume:
 
 1. *Proportion.* A mixture of states has the mixture of their shares.
-2. *Completeness.* Every question that could be asked consistently is a question: any rule that respects proportion and runs from exactly 0 to exactly 1.
-3. *Balance.* No settled state is favoured: any one can be turned into any other by an allowed swap.
+2. *No missing question.* Every question that could be asked consistently is a question: any rule that respects proportion and runs from exactly 0 to exactly 1.
+3. *No favoured state.* Any settled state can be turned into any other by an allowed swap.
 4. *One at a time.* A state that has settled one question has nothing more to settle, so it is not a mixture.
 
-Then the states form a ball, of some finite dimension. The settled states are its surface, opposite answers are opposite points, and the share of answer *q* for a state that has settled *p* is (1 + cos *φ*)/2, where *φ* is the angle between them.
+Assume also that finitely many shares are enough to describe a state. Then the states form a ball. The settled states are its surface, opposite answers are opposite points, and the share of answer *q* for a state that has settled *p* is (1 + cos *φ*)/2, where *φ* is the angle between them.
 *Proof.* The states form a closed convex body. Its allowed swaps form a compact group, so there is a measure of length that they all preserve, with the fully even state at the centre. By 3, all settled states lie at the same distance from the centre. Call it 1. Now take any state on the boundary of the body. Some flat surface touches the body there, which gives a rule with share 0 at that state. By 2 it is a question, and the state has settled it. By 4 the state is not a mixture, so it is a settled state, at distance 1. The whole boundary is therefore at distance 1, and the body is a ball. The only rule on a ball that keeps proportion, reaches 1 at *p* and falls to 0 is (1 + cos *φ*)/2. ∎
-*Meaning:* questions behave like directions because nothing is left out and nothing is favoured. The quantum rule for a single two-valued question follows without H2. Dimension 1 is an ordinary coin, with two settled states and nothing between. By T18 our world needs more than that. (The angle *φ* on the ball is twice the angle in T21, so the two rules agree.)
+*Meaning:* questions behave like directions if no question is missing and no settled state is favoured. The quantum rule for a single two-valued question follows without H2. Conditions 2 and 3 *resemble* completeness (D2) and balance (D6), but are stronger, and do not follow from them. Conditions 1 and 4 are needed too. (If 3 is taken to cover states that are mixtures, it already implies 4.) Dimension 1 is an ordinary coin, with two settled states and nothing between. By T18 our world needs more than that. (The angle *φ* on the ball is twice the angle in T21, so the two rules agree.)
 
 **T23. Only three dimensions allow joining.** Take two such balls of the same dimension. If H3 and H4 hold, and every rotation of each ball is an allowed swap, the dimension is 3, and the joinings are those of quantum theory.
 *Proof in outline.* A gradual swap must keep every share at 0 or above, in both directions of turning. For dimensions 1 to 6 this was [calculated](geometry.py): the joinings that pass the first conditions are of two kinds. In one, the second part steers a turn of the first. In the other, the first steers a turn of the second. *Neither kind works alone.* Let *R* turn the first part in a plane, steered by direction *k* of the second. Let the state have settled *a* and *b*, and ask for *c* and −*b*. That share is 0, its first rate of change is 0, and its second is −(*c*·*a*′)(1 − *b*ₖ²), where *a*′ is the part of *a* in the plane. For *c* along *a*′ this is negative. *So the two kinds must be mixed.* But the rotations of the parts treat a plane and a direction differently, and would separate any mixture, unless every plane has exactly one direction at right angles to it. That is so only in dimension 3. There, only the equal mixture and its mirror image pass, and they are quantum theory. The general theorem, for all dimensions, is by Masanes, Müller, Pérez-García and Augusiak [13]. ∎
 *Meaning:* two distinctions can be joined only if each steers the other, equally.
 
+*Earlier work on T22:* the argument is close to one by Masanes and Müller, who derived the ball from very similar conditions [15]. The mathematics should be credited to them. What is added here is the comparison of their conditions with completeness and balance.
+
+**T24. Change within, none for the whole.** Suppose the whole contains a clock with readings 1 to *N*, and that the reading *t* goes together with the rest having turned *t* times, where *N* turns lead back to the start. If every reading has an equal place, then moving everything on by one tick leaves the whole exactly as it is. A perspective that settles a reading finds the rest turned that many times.
+*Proof.* Moving on takes the pair (*t*, turned *t* times) to the pair (*t*+1, turned *t*+1 times). That is already in the whole, with the same share. So the pairs are only relabelled, and the last becomes the first. The second claim is the definition of the pairing. ∎
+*Also:* in quantum form, the rates of the clock and of the rest add to the same constant in every part of the whole. The constant can be called zero, but that is a convention.
+*Meaning:* there can be change relative to a clock without any change of the whole. This fits C5. It is *not* the same notion of time as D22. Different readings exclude each other, so they lie on different paths, and none includes another. To join the two notions, later readings would have to contain records of earlier ones. The mechanism is due to Page and Wootters [20]. It assumes a clock, and a clock that returns to its start gives no order of before and after.
+
+**T25. The cone of shares.** Describe a state of one distinction by its total share *t* and its position *x* in the ball, scaled by *t*. No share is negative exactly when *t* ≥ |*x*|. The gradual linear changes that can be undone and that respect this are those that keep *t*² − |*x*|² unchanged, together with an overall change of scale.
+*Proof.* The least share of any answer is (*t* − |*x*|)/2, which gives the condition. A reversible change that respects it must carry the edge of the cone, *t*² = |*x*|², onto itself. So the changed form of *t*² − |*x*|² is zero wherever the original is. Two quadratic forms related in this way are multiples of each other, and the multiple is the change of scale. ∎
+*Meaning:* with three dimensions (T23, T26), these are the Lorentz transformations of special relativity, with one direction of time and three of space. The link is well known [21]. It is a fact about *answers*. Only the turns keep the total share, so only they are allowed swaps. The others, called boosts, correspond to filters that let some cases through and can fail. T25 contains no places, distances, gravity or matter, and does not show that space comes from questions.
+
+**T26. A second route to three.** If H5 holds, and every rotation of the ball is an allowed swap, the ball has dimension 3.
+*Proof.* The turns of a ball of dimension *d* that keep one direction are the turns of the remaining *d* − 1 directions. There are (*d* − 1)(*d* − 2)/2 independent ones. This equals 1 only for *d* = 3. ∎
+*The condition on rotations is needed.* In four dimensions there is a smaller family of rotations, known as U(2), that can still carry any settled state to any other. With it, each question also has exactly one turn that keeps it.
+*Meaning:* there is a second argument for the number three. It is not fully independent of T23, because both assume that every rotation is allowed.
+
+**T27. Simplicity may rank laws, but not outcomes.** (a) A blend of quantum laws, weighted in any way, obeys H2. So H1, read as a weight on laws, never conflicts with H2. (b) If joint outcomes at two distant places are themselves weighted by their simplicity, H2 can fail, and a choice made in one place can change what is common in the other.
+*Proof.* (a) Each law gives the share of an answer *q* as the trace of *Mq*, which depends on nothing else that is asked. A weighted sum of such shares is the trace of a weighted sum of the *M*, which has the same form. (b) One example is enough, and [experiment K](experiments.md) gives it. ∎
+*Meaning:* the two sources of weight divide the work. H1 applies while a perspective has not settled which law holds. A law says, among other things, which direction a later question is. Given that, T21 fixes the chance. A nature that favoured simple outcomes in this way would allow instant messages. In experiment K this happens even if only one side's outcomes are weighted: the message then goes to the other side.
+
+**T28. Relations fix a quality up to the swaps that keep them.** Take finitely many qualities and a table of how each relates to every other. A quality can be singled out by the table alone exactly when no swap that keeps the whole table moves it.
+*Proof.* If such a swap moves *a* to *b*, then whatever the table says of *a* it also says of *b*. If none moves *a*, the whole table together with *a*'s place in it is a description that fits *a* only. ∎
+*Limit:* this concerns swaps *within* one set of qualities. A different set, or something with no quality at all, could have the same table. So relations fix a *position* in the table, not what it is like to be there.
+*Meaning:* the more even a set of qualities is, the less its relations say about any one of them. In a perfectly balanced set no quality is singled out.
+
+**T29. Even-handed expectation follows shares.** Suppose the possibilities open to a perspective divide into *n* parts, any two of which can be exchanged by an allowed swap that leaves what it has settled as it is. If H6 holds and expectations add up, an answer that covers *k* parts should be expected to degree *k*/*n*, which is its share.
+*Proof.* By H6 all *n* parts are expected equally, so each has 1/*n*. ∎
+T29 adds little to H6. It turns "expect equal parts equally" into numbers.
+*Quantum case:* unequal answers can be divided into equal parts with the help of the surroundings ([experiment F](experiments.md)). The swap must then be undone by acting on the surroundings alone. So one more assumption is needed: changing only the surroundings does not change what to expect here. Shares that are not simple fractions are caught between simple fractions. This is the argument of Zurek, and of Sebens and Carroll [22, 23].
+*Meaning:* the link between share and expectation is *assumed*, in H6, and not explained. There is also a gap. Expectation needs something to be uncertain about. If every outcome is lived, what is it? One answer is that a perspective may not yet know which outcome it is in [23]. Kent disputes that, and McQueen and Vaidman defend it [28, 29].
+
+**T30. The model cannot test A1.** Let two theories share the model of section 4, everything it says about what perspectives settle, and the same account of which perspectives are lived. Let one add A1 and the other deny it. Then no record of what perspectives settle favours either.
+*Proof.* Such a record is a statement of the shared part. Both theories give it the same share, so it changes the comparison between them by a factor of 1. ∎
+*Limit:* most physicalists do not share all this. They hold that few systems have experience. Whether the fact of finding oneself to be a person, and not a stone, is evidence between such views is disputed [30].
+*Meaning:* no experiment can confirm A1 against a rival of this kind, however clever the experiment is. A1 can be supported only by argument, or by adding a claim that links consciousness to structure. A rival can usually adopt the same link.
+
 ## 6. Consequences
 
 **C1. The complete state is neither aware nor unaware as opposed to the other.** The pair belongs to separation (D3, D17). "Both" and "neither" say the same thing here, because the difference has not arisen.
 
-**C2. Every possible perspective is lived.** The complete state lacks none (D2), and to be included is to be lived (A2).
+**C2. Every possible perspective is lived.** The complete state lacks none (D2), and to be included is to be lived (A2). Each outcome of a question, added to what is already settled, is a possible perspective. So each outcome is lived. This follows from how wide D1 is, and is not a discovery about physics.
 
-**C3. Separation needs no cause.** Without limited perspectives the whole would lack something. Completeness requires incompleteness within it (D2, D9).
+**C3. Separation needs no further cause.** Without limited perspectives the whole would lack something. Completeness requires incompleteness within it (D2, D9). Given A1 and D2, this is close to a matter of definition. It says *that* there are many perspectives. It does not say *how* one consciousness can be many (O3).
 
 **C4. Perspectives are private.** A perspective is what it settles and leaves out. One that contained another entirely would be a different, larger perspective (D9, T4, T5).
 
@@ -268,7 +314,7 @@ Then the states form a ball, of some finite dimension. The settled states are it
 
 **C8. No perspective is the whole.** Each settles something, so each leaves something out (T1).
 
-**C9. No self creates its world.** Self and world are parts of one path (D14, D15), appearing in one consciousness (A1). This rules out solipsism.
+**C9. No self creates its world.** Self and world are parts of one path (D14, D15), appearing in one consciousness (A1). This rules out a self that makes its own world. It does not by itself prove that other people have experience (C13).
 
 **C10. Included does not mean justified.** Completeness includes every possible suffering. That may say why suffering exists. It does not make it good, deserved or acceptable, and it gives no reason not to prevent it.
 
@@ -276,25 +322,29 @@ Then the states form a ball, of some finite dimension. The settled states are it
 
 **C12. Facts belong to perspectives.** An answer is settled *for* a perspective. The whole settles nothing (T1), so in it no answer is favoured, and the opposite answer is lived too (C2). This does not make facts a matter of opinion. No self chooses its answers, and those who meet agree (T19).
 
-**C13. Whoever you meet is lived.** What another perspective has settled, as it appears in a meeting, is itself a perspective (T19b), and every perspective is lived (A2, C2). So nobody met is an empty figure. This closes a door to solipsism that C12 might seem to open.
+**C13. If the other is a self, its perspective is lived.** What another perspective has settled, as it appears in a meeting, is itself a perspective (T19b), and every perspective is lived (A2, C2). But this holds for *any* collection of settled answers, including the facts about a chair. It does not say which collections are selves (O3). So the framework supports treating those you meet as lived from within, and gives no test that proves it.
 
-**C14. A chance is a share.** "70% likely" does not mean that one outcome will be chosen. Both are lived (C2). It means that, among the paths open to a perspective, 70% by share have that answer. It is a relation between what is settled and what is asked (T21). In the whole, nothing is settled, so nothing is more likely than its opposite (T20).
+**C14. A chance is a share.** "70% likely" does not mean that one outcome will be chosen. Both are lived (C2). It means that, of the continuations in which the question is asked, 70% by share have that answer. For a question that can be settled along with what is already settled, these are simply shares of the paths open to the perspective (A5). For any other question, H7 is needed. A chance is a relation between what is settled and what is asked (T21). In the whole, nothing is settled, so no answer to a question is more likely than its opposite (T20).
+
+**C15. A still whole can contain change.** In T24 the rates of the clock and of the rest add to one constant, and the whole does not change, while change is found within it. This resembles the first edition's idea that a total of zero can hold a world. But what matters is that the total is *definite*, not that it is zero. It is not evidence that the energy of our universe is zero.
+
+**C16. Living is not added to perspectives.** Under A2, a perspective is included in the whole only by being lived. So the question of why it is accompanied by experience does not arise in the usual way. This is an answer only for someone who accepts A1 and A2, so it cannot be used to support them. It is a trade: one mystery is given up, and others are taken on (O3, O4).
 
 ## 7. Open problems
 
-**O1. Probability.** An outcome with a 70% chance keeps appearing about 70% of the time. "Every outcome is lived" does not explain the number. T16 shows that shares can take any value. T21 shows that, given the geometry of quantum questions and H2, only one set of values is possible ([experiment F](experiments.md)). T22 derives the geometry for one distinction from completeness and balance, and with it the chances. T23 fixes its dimension, using H3 and H4. Three questions remain. Do H3 and H4 follow from the axioms? How does the result extend from two distinctions to many? And why should a perspective *expect* what has the larger share, if every outcome is lived? The last is the standard objection to views of this kind. Every theory of probability needs some link between its numbers and what it is reasonable to expect. Here the link is assumed.
+**O1. Probability.** An outcome with a 70% chance keeps appearing about 70% of the time. "Every outcome is lived" does not explain the number. T16 shows that shares can take any value. T21 shows that, given the geometry of quantum questions and H2, only one set of values is possible ([experiment F](experiments.md)). T22 derives the geometry for one distinction. T23 and T26 give two routes to its dimension. T29 turns shares into expectations, if H6 is accepted. H7 is what connects these numbers to shares of lived paths. What remains: do H2 to H7 follow from the axioms? What is a perspective uncertain *about*, if every outcome is lived? For many distinctions, de la Torre and colleagues proved that identical quantum distinctions, with at least one gradual joining, must obey quantum theory [31]. That would close the step from two to many, if H3 is extended to many parts. And is "no favour without a reason" a rule that a perspective must follow, when it knows that every outcome is lived? Critics such as Price deny that this can be settled by symmetry [24].
 
-**O2. Order.** Most sequences are chaotic (T12). Why is ours lawful, and why expect it to stay so? "This is simply our path" explains why no path is special. It does not say what to expect next. The [simulation](simulation-results.md) gives a conditional answer. If all paths are equally common, an orderly past says nothing about the future. Under H1, it makes an orderly future likely. A5 alone does not settle it, because the result depends on *which* paths are more common. Two questions remain. Why should simplicity be the measure? And which kind of rule should be used to measure it? A pattern that is simple for one kind of rule may be impossible for another. H1 must also not disturb the chances fixed by T21. That is why it is read as ranking rules, and not single outcomes. Whether the two fit together in every case has not been shown.
+**O2. Order.** Most sequences are chaotic (T12). Why is ours lawful, and why expect it to stay so? "This is simply our path" explains why no path is special. It does not say what to expect next. The [simulation](simulation-results.md) gives a conditional answer. If all paths are equally common, an orderly past says nothing about the future. Under H1, it makes an orderly future likely. A5 alone does not settle it, because the result depends on *which* paths are more common. Two questions remain. Why should simplicity be the measure? And which kind of rule should be used to measure it? A pattern that is simple for one kind of rule may be impossible for another. H1 does not disturb the chances fixed by T21, as long as it ranks laws and not outcomes (T27).
 
-**O3. Many viewpoints on one path.** C4 explains why perspectives are private. It does not explain why one shared path holds these particular selves, or which parts of a path are selves. In philosophy this is the decomposition or decombination problem. [Experiment D](experiments.md) tried one answer: a self is a part steered mostly from within. In small worlds such a part can be found from the path alone, but only when it is fairly self-contained. Being a self may then be a matter of degree.
+**O3. Many viewpoints on one path.** C4 explains why perspectives are private. It does not explain why one shared path holds these particular selves, or which parts of a path are selves. In philosophy this is the decomposition or decombination problem [32]. Kastrup answers it by comparing individual minds to dissociated personalities. Albahari claims to avoid it, because the ground is not a subject. This framework has not said which way it goes. The whole is not one more perspective, so A2 does not say whether it is lived *as a whole*, or only as its perspectives. That has to be decided. [Experiment D](experiments.md) tried one answer: a self is a part steered mostly from within. In small worlds such a part can be found from the path alone, but only when it is fairly self-contained. Being a self may then be a matter of degree.
 
-**O4. Quality.** Distinctions give structure. They do not say why red looks the way it does. A1 places experience at the base, but does not derive particular qualities.
+**O4. Quality.** Why does red look the way it does? T28 divides the question. Relations can fix *which* quality is meant, unless a swap keeps them all. In a rough test with eight colours there was no such swap ([experiment L](experiments.md)). So relations may fix the *position* of red among the colours. Why that position feels as it does, and not some other way, is not answered by any description of relations. That part remains open, here and in any theory that accepts the question.
 
-**O5. Quantum structure.** The first version of the model gave every question an answer on every path, which quantum theory rules out (T18). The model has been rebuilt so that paths hold only what can be settled together, and every outcome is lived. This is a choice. The rivals are that only one outcome becomes real, which would need something to pick it (T9), or that hidden answers exist but depend on what else is asked, as in Bohm's theory. Experiments have not decided between them. The price of the choice is that facts are relative (C12). A theorem by Bong and colleagues shows that, if quantum theory applies to observers, then either facts are relative, or influences are not local, or measurement choices are not free [10]. Three things are still missing: a reason for H3 and H4, the step from two distinctions to many (O1), and time, energy and space. Others have derived the whole of finite quantum theory from short lists of principles [14, 15, 16], so the second gap can probably be closed. The third is much larger.
+**O5. Quantum structure.** The first version of the model gave every question an answer on every path, which quantum theory rules out (T18). The model has been rebuilt so that paths hold only what can be settled together, and every outcome is lived. This is a choice. The rivals are that only one outcome becomes real, which would need something to pick it (T9), or that hidden answers exist but depend on what else is asked, as in Bohm's theory. Experiments have not decided between them. The price of the choice is that facts are relative (C12). A theorem by Bong and colleagues shows that, if quantum theory applies to observers, then either facts are relative, or influences are not local, or measurement choices are not free [10]. Three things are still missing: a reason for H3, H4, H5 and H7, a full step from two distinctions to many (O1), and the rest of physics. On the last, T24 gives a form of time, and T25 gives the symmetry of special relativity as a fact about answers. Places, distances, matter, forces and gravity are missing. Jacobson showed that Einstein's equation follows if entropy is proportional to area and heat flows in the usual way [25]. He starts from a space-time with horizons, so this is a route from geometry to gravity, and not to geometry itself. Nothing here supplies any of it. Others have derived the whole of finite quantum theory from short lists of principles [14, 15, 16], so the second gap can probably be closed.
 
-**O6. Rivals.** Physicalism with many worlds, or a purely mathematical multiverse, can use sections 4 and 5 unchanged and drop A1. The rebuilt model makes the first of these an even closer rival. The framework must show what A1 explains that they cannot.
+**O6. Rivals.** Physicalism with many worlds, or a purely mathematical multiverse, can use sections 4 and 5 unchanged and drop A1. T30 shows that no experiment can separate them from this framework, as long as they keep the same structure. So the case for A1 has to be made by argument: that experience is the one thing whose existence cannot be doubted, and that starting from it avoids having to derive it from something without experience (C16). Each has well-known replies. The first supports *that there is* experience. Neither supports the claim that consciousness is *one*. That one kind of thing is simpler than two counts against dualism only, because these rivals also have one kind. The framework *can* be separated from rivals with a different structure (section 8).
 
-**O7. What sets it apart.** Most of the parts have precedents. Kastrup holds that individual minds are dissociated parts of one consciousness [2]. Albahari holds that a perspective-free consciousness is the ground of all subjects [3]. Kashmir Shaivism holds that consciousness freely appears as the many. The idea that a complete reality must contain every possibility is the *principle of plenitude*, traced by Lovejoy from Plato to Spinoza and Leibniz [4]. Relative facts, and the claim that every outcome occurs, come from Everett and Rovelli [8, 9], and C13 is close to a proposal by Adlam and Rovelli about links between perspectives [11]. What may be new is the combination: using plenitude to explain why one consciousness has many limited perspectives, with a formal model of both. That needs a proper literature search before it is called new.
+**O7. What sets it apart.** A first search for earlier work has been made ([prior-work.md](prior-work.md)). Almost every part has a precedent, and two are very close. Standish argued in 2006 that everything taken together contains no information and is therefore nothing [26]. Müller's algorithmic idealism starts from first-person states weighted by simplicity [1, 27]. What was not found elsewhere is the combination: one consciousness, a complete whole as the reason for its many perspectives, and a comparison of both with the conditions behind the quantum rule. (Those conditions are like completeness and balance, but stronger: T22.) Not finding it is not proof that it is new.
 
 **O8. Forgetting.** A4 describes a moment that keeps everything before it on its path. People forget. Either forgetting is a change in what a self can reach, while the path still keeps it, or moments must be allowed to keep only part of their past, and D22 needs a weaker ordering. The first option is now adopted (D25, T17), so A4 and D22 can stay as they are. [Experiment C](experiments.md) shows that, for short-memory rules, a self that has lost its distant past can still expect order. What remains open is how recall works in real minds.
 
@@ -303,8 +353,10 @@ Then the states form a ball, of some finite dimension. The settled states are it
 - **A contradiction** between the axioms. This would end it in its present form.
 - **H1 failing.** If weighting by simplicity predicts observations that are clearly wrong, H1 must go. A5 would then need another account of which paths are common. One version has already failed: look-up rules that decide every place ([experiment A](experiments.md)).
 - **The boundary test failing.** The framework expects that when the sense of self dissolves, the *boundary* between self and world dissolves with it, even if the world stays vivid. If people reliably report no self but an unchanged self/world boundary, D14 to D19 do not describe experience. Interviews with meditators trained to dissolve this boundary found that several features of self-experience changed together (Nave et al., 2021) [5]. That points in the predicted direction, but the participants had been told what to aim for. A positive result would support the description, not A1.
-- **A single outcome.** If experiments show that quantum theory stops applying at some scale, and that one outcome is really selected there, then C2, C12 and D20 are wrong as they stand. Experiments that look for such a collapse are under way.
-- **No difference from rivals.** If nothing ever separates it from O6, it remains a metaphysical interpretation, and should be presented as one.
+- **A single outcome.** If experiments show that quantum theory stops applying at some scale, and that one outcome is really selected there, then H7 and T21 do not describe our world, and the reason for choosing relative facts (O5) is gone. C2 itself would survive, because it speaks of everything possible. For the same reason, no experiment can test C2. Experiments that look for a collapse are under way.
+- **Interference of a higher kind.** T21 allows only the quantum rule. A confirmed departure from it, such as interference that needs three paths at once, would refute H2, or the assumption that answers are directions.
+- **Biased chance.** If quantum results favoured simple patterns, T27 would be the wrong way to combine H1 with chance.
+- **No difference from rivals.** T30 shows that A1 cannot be tested against rivals that share its structure. The framework as a whole is therefore a metaphysical interpretation with a testable structure, and should be presented as one.
 
 ## References
 
@@ -324,3 +376,19 @@ Then the states form a ball, of some finite dimension. The settled states are it
 14. Hardy, L. (2001). Quantum theory from five reasonable axioms. [arXiv:quant-ph/0101012](https://arxiv.org/abs/quant-ph/0101012)
 15. Masanes, Ll., & Müller, M. P. (2011). A derivation of quantum theory from physical requirements. *New Journal of Physics*, 13, 063001.
 16. Chiribella, G., D'Ariano, G. M., & Perinotti, P. (2011). Informational derivation of quantum theory. *Physical Review A*, 84, 012311.
+17. Wu, D., et al. (2022). Experimental refutation of real-valued quantum mechanics under strict locality conditions. *Physical Review Letters*, 129, 140401. [arXiv:2201.04177](https://arxiv.org/abs/2201.04177)
+18. Hoffreumon, T., & Woods, M. P. (2026). Quantum theory based on real numbers cannot be experimentally falsified. [arXiv:2603.19208](https://arxiv.org/abs/2603.19208)
+19. Barnum, H., Müller, M. P., & Ududec, C. (2014). Higher-order interference and single-system postulates characterizing quantum theory. *New Journal of Physics*, 16, 123029.
+20. Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: dynamics described by stationary observables. *Physical Review D*, 27, 2885–2892.
+21. Höhn, P. A., & Müller, M. P. (2016). An operational approach to spacetime symmetries: Lorentz transformations from quantum communication. *New Journal of Physics*, 18, 063026.
+22. Zurek, W. H. (2005). Probabilities from entanglement, Born's rule from envariance. *Physical Review A*, 71, 052105.
+23. Sebens, C. T., & Carroll, S. M. (2018). Self-locating uncertainty and the origin of probability in Everettian quantum mechanics. *British Journal for the Philosophy of Science*, 69(1), 25–74.
+24. Price, H. (2008). Decisions, decisions, decisions: can Savage salvage Everettian probability? [arXiv:0802.1390](https://arxiv.org/abs/0802.1390)
+25. Jacobson, T. (1995). Thermodynamics of spacetime: the Einstein equation of state. *Physical Review Letters*, 75, 1260–1263.
+26. Standish, R. K. (2006). *Theory of Nothing*. [PDF](https://hpcoders.com.au/theory-of-nothing.pdf)
+27. Müller, M. P. (2026). Algorithmic idealism: what should you believe to experience next? *Foundations of Physics*, 56. [arXiv:2412.02826](https://arxiv.org/abs/2412.02826)
+28. Kent, A. (2015). Does it make sense to speak of self-locating uncertainty in the universal wave function? *Foundations of Physics*, 45, 211–217.
+29. McQueen, K. J., & Vaidman, L. (2019). In defence of the self-location uncertainty account of probability in the many-worlds interpretation. *Studies in History and Philosophy of Modern Physics*, 66, 14–23.
+30. Li, H., & Saad, B. (2022). Panpsychism and ensemble explanations. *Philosophical Studies*, 179, 3583–3597.
+31. de la Torre, G., Masanes, Ll., Short, A. J., & Müller, M. P. (2012). Deriving quantum theory from its local structure and reversibility. *Physical Review Letters*, 109, 090403. [arXiv:1110.5482](https://arxiv.org/abs/1110.5482)
+32. Miller, G. (2018). Can subjects be proper parts of subjects? The de-combination problem. *Ratio*, 31(2), 137–154.

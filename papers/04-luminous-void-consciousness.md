@@ -46,11 +46,11 @@ If consciousness is the starting point, it does not have to be derived from some
 It is also a trade. Two other problems take its place:
 
 - **Why these selves?** If there is one consciousness, why does a shared path hold these particular viewpoints? Which parts of a path are selves? In small simulated worlds, a part that is steered mostly from within can be found without being told where it is, but the line fades as links to the rest grow ([experiment D](../foundations/experiments.md)). (O3)
-- **Why these qualities?** Why does red look like this, and not some other way? (O4)
+- **Why these qualities?** Why does red look like this, and not some other way? (O4) Part of this can be answered. Within a given set of qualities, relations single out one *position*, unless some swap keeps every relation (T28). In a rough [test](../foundations/experiments.md) with eight colours there was no such swap, so relations could fix the position of red. They cannot say why that position feels as it does.
 
 There is also a direct challenge. Anaesthetics remove experience. Damage to particular parts of the brain changes it in particular ways. Any view that puts consciousness first has to explain why experience depends so closely on the brain.
 
-The framework's reply is that a brain is how a limited perspective appears within a shared world. A change in one is then a change in the other. That is consistent with the facts, but so is the view that brains produce consciousness. **The evidence does not decide between them** (O6).
+The framework's reply is that a brain is how a limited perspective appears within a shared world. A change in one is then a change in the other. That is consistent with the facts, but so is the view that brains produce consciousness. **The evidence so far does not decide between them.** If a rival adopts the same structure as this framework, and differs only on whether consciousness comes first, no observation ever could (T30). Then the choice rests on argument (O6). Most views on which brains produce consciousness differ in structure too, so new evidence could still count for or against them.
 
 ---
 

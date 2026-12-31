@@ -14,7 +14,7 @@
 
 ## Abstract
 
-This paper gives a formal model of one claim: that a complete, undivided consciousness appears as endless limited perspectives without ever being divided. The model uses standard mathematics. A perspective settles finitely many two-valued questions and leaves the rest open. A path is as much as can be settled together. Not every question can be, so facts belong to perspectives and not to the whole. Three results follow. First, the description that settles nothing is exactly the one that includes everything, which gives a precise sense in which "everything" and "nothing" are one state. Second, every distinction limits what is included, so separation is limitation and not addition. Third, the symmetry of the whole is never broken: it only looks broken from within a single path. The paper also shows what the model cannot do. It does not prove that reality is conscious, which is an axiom. It does not explain why our world is orderly, or how one shared path contains many viewpoints. For a single two-valued question, the quantum rule for probabilities follows from completeness and a strong form of balance. For two questions, two further hypotheses single out quantum theory among worlds of other dimensions. An earlier form of the model, in which every question had an answer on every path, conflicts with quantum theory. This version has been rebuilt to remove that conflict. This version withdraws several claims made in the first edition, which are listed in section 9.
+This paper gives a formal model of one claim: that a complete, undivided consciousness appears as endless limited perspectives without ever being divided. The model uses standard mathematics. A perspective settles finitely many two-valued questions and leaves the rest open. A path is as much as can be settled together. Not every question can be, so facts belong to perspectives and not to the whole. Three results follow. First, the description that settles nothing is exactly the one that includes everything, which gives a precise sense in which "everything" and "nothing" are one state. Second, every distinction limits what is included, so separation is limitation and not addition. Third, the symmetry of the whole is never broken: it only looks broken from within a single path. The paper also shows what the model cannot do. It does not prove that reality is conscious, which is an axiom. It does not explain why our world is orderly, or how one shared path contains many viewpoints. For a single two-valued question, the quantum rule for probabilities follows from four conditions, two of which are stronger relatives of completeness and balance. For two questions, two further hypotheses single out quantum theory among worlds of other dimensions. An earlier form of the model, in which every question had an answer on every path, conflicts with quantum theory. This version has been rebuilt to remove that conflict. This version withdraws several claims made in the first edition, which are listed in section 9.
 
 **Keywords:** consciousness, idealism, distinction, perspective, symmetry, Cantor space, Laws of Form, Lawvere's theorem, plenitude, algorithmic information
 
@@ -96,7 +96,7 @@ This matters most for self and world. The world is what remains once a self has 
 
 A path is not a list of answers to every possible question. Questions that it leaves out have no hidden answer on it. Section 8.1 explains why this matters.
 
-Two conditions come from the axioms. **Completeness:** whatever can be settled one way can also be settled the other way, on some path. **Balance:** for every question there is an *allowed swap*, an exchange of opposites that reverses it and turns every path into a path.
+Two conditions come from the axioms. **Completeness:** whatever can be settled one way can also be settled the other way, on some path. **Balance:** for every question there is an *allowed swap*, an exchange of opposites that reverses it and turns every path into a path. Which swaps are allowed is part of the description of a system. In the simple case below, one is enough: the *mirror*, which exchanges every 0 and 1 at once.
 
 **The simple case.** If all questions can be settled together, and none implies another, a path is an infinite sequence of 0s and 1s. For example, let *p* settle the first place as 1 and the third as 0. Then C(p) contains every path of the form 1 _ 0 _ _ _ … The simple case also describes the *record* along a single path: the first thing settled, then the second, and so on. Sections 3.5 and 7 use it.
 
@@ -108,7 +108,7 @@ The simple case is known in mathematics as Cantor space. Markus Müller (2020) u
 
 *Proof.* If *p* settles nothing, every path contains it. If *p* settles even one question, then by completeness some path has the opposite answer, and that path is excluded. ∎
 
-The first edition treated "everything is nothing" as a true contradiction. In this model it is not a contradiction at all. The two words describe one state in two ways: by what it includes (all of *X*) and by what it sets apart (no thing).
+The first edition treated "everything is nothing" as a true contradiction. In this model it is not a contradiction at all. The two words describe one state in two ways: by what it includes (all of *X*) and by what it sets apart (no thing). The theorem shows that these two descriptions fit together. It does not prove that such a state exists.
 
 ### 3.3 Only the whole is balanced
 
@@ -164,9 +164,9 @@ The proofs are in [Foundations](../foundations/core.md). So the shared world is 
 
 **Why the world seems solid.** The things around us are copied over and over: light carries traces of a chair in every direction. In a [calculation](../foundations/experiments.md) based on quantum theory, each separate trace was almost worthless. Two observers who each read one of them agreed 51% of the time, close to chance. When each read 400 different traces, ten observers all agreed 99.9% of the time. A *common world* (D27) is made of answers that have been recorded this widely. The idea that copying explains agreement is known as quantum Darwinism (Zurek, 2009).
 
-**Why this is not solipsism.** That facts are relative does not make them private inventions. No self chooses its answers, and those who meet agree. There is also a stronger point. What another perspective has settled, as it appears in a meeting, is itself a perspective, and every perspective is lived. **So whoever you meet is lived from within** (C13). Self and world are parts of one path, and neither creates the other (C9).
+**Why this is not solipsism.** That facts are relative does not make them private inventions. No self chooses its answers, and those who meet agree. What another person has settled, as it appears in a meeting, is itself a perspective, and in this framework every perspective is lived. **So if the person you meet is a self, that self is lived from within** (C13). The condition matters. The facts about a chair are also a collection of settled answers, and the model does not say which collections are selves. Self and world are parts of one path, and neither creates the other (C9).
 
-One gap remains. The model explains why perspectives are private, but not why a shared path holds *these* selves and not others, or what makes one part of a path a self (O3). Philosophers call this the decomposition or decombination problem. It faces every view that starts from a single consciousness, including those of Kastrup (2018) and Albahari (2019).
+One gap remains. The model explains why perspectives are private, but not why a shared path holds *these* selves and not others, or what makes one part of a path a self (O3). Philosophers call this the decomposition or decombination problem. Kastrup (2018) answers it by comparing individual minds to dissociated personalities. Albahari (2019) claims to avoid it, because in that view the ground is not a subject at all. This framework has not yet said which way it goes: whether the whole is lived *as a whole*, or only as its perspectives.
 
 One possible answer was tested: a self is a part of a path that is steered mostly from within. In small simulated worlds, a program could find such a part without being told where it was. With no links to the rest, it always succeeded. As links were added, the line faded, and different measures began to disagree ([experiment D](../foundations/experiments.md)). This suggests that being a self is a matter of degree. It does not explain why a self is experienced.
 
@@ -327,13 +327,13 @@ If opposites are equally common, every single place is 50:50 as seen from the wh
 
 **Theorem (T16).** Even if all paths are equally common, there is a group of paths with any share between 0 and 1. If it is tested again and again, it occurs with that frequency in all but a zero share of paths.
 
-An event in the world may correspond to many paths, and some events to more of them than others. So a balanced whole can contain unequal chances. A chance is then a **share** of what is open to a perspective (C14). It does not mean that one outcome will be chosen, since every outcome is lived.
+An event in the world may correspond to many paths, and some events to more of them than others. So a balanced whole can contain unequal chances. A chance is then a **share**: of the continuations in which a question is asked, the part that gets a given answer (C14). It does not mean that one outcome will be chosen, since every outcome is lived.
 
 But why is a given share 70% and not 60%?
 
 **Theorem (T20).** If an allowed swap leaves everything a perspective has settled as it is, but reverses a question, then the two answers are equally common for that perspective.
 
-So symmetry alone gives even chances. Uneven ones need something else, and quantum theory supplies it. In quantum theory, answers are *directions*, and answers that exclude each other are at right angles. Add one assumption, **H2**: how common an answer is does not depend on what else is asked with it.
+So symmetry alone gives even chances. Uneven ones need something else, and quantum theory supplies it. In quantum theory, answers are *directions*, and answers that exclude each other are at right angles. Two assumptions are added. **H2:** how common an answer is does not depend on what else is asked with it. **H7:** what a perspective has settled gives a chance to every question that can be asked next, even one that cannot be settled along with it. H7 is what makes these numbers shares of lived paths.
 
 **Theorem (T21).** Under these conditions, what a perspective has settled fixes the chance of every other answer. The chance is the square of the cosine of the angle between them.
 
@@ -343,11 +343,11 @@ This is the quantum rule for probabilities, and it rests on a theorem by Gleason
 
 The last theorem takes the geometry from quantum theory. Some of it can be derived.
 
-**Theorem (T22).** Take the smallest kind of system, in which one question can be settled at a time. Suppose that no consistent question is left out, and that no settled state is favoured over any other. Then the possible states form a ball. Opposite answers are opposite points on its surface, and the chance of an answer is fixed by the angle between it and what has been settled.
+**Theorem (T22).** Take the smallest kind of system, in which one question can be settled at a time. Suppose that shares mix in proportion, that no consistent question is missing, that no settled state is favoured over any other, and that a state which has settled one question has nothing more to settle. Then the possible states form a ball. Opposite answers are opposite points on its surface, and the chance of an answer is fixed by the angle between it and what has been settled.
 
-*Idea of the proof.* Balance puts every settled state at the same distance from the centre. Completeness means that every state on the boundary has settled some question, so there are no flat sides or gaps. A body whose whole boundary is at one distance from the centre is a ball. ∎
+*Idea of the proof.* If no settled state is favoured, all lie at the same distance from the centre. If no question is missing, every state on the boundary has settled some question, so there are no flat sides or gaps. A body whose whole boundary is at one distance from the centre is a ball. ∎
 
-**So for one distinction, the quantum chances follow from completeness and balance**, without H2.
+**So for one distinction, the quantum chances follow from these four conditions**, without H2. The second and third *resemble* completeness and balance, but they are stronger, and do not follow from the axioms.
 
 The theorem does not say how many dimensions the ball has. An ordinary coin is a ball of dimension one. A quantum distinction has three. Two more hypotheses explain the number. **H3:** everything about a pair shows in the answers of its parts. **H4:** no separation is final, so two parts can always be gradually joined.
 
@@ -357,18 +357,34 @@ The general theorem is by Masanes and colleagues (2014). A [calculation](../foun
 
 This covers one and two distinctions, not the whole of physics. H3 and H4 are hypotheses. The three dimensions are those of a space of answers, and nothing here shows that they explain the three dimensions of space.
 
-Three things are still assumed: H3 and H4, H2 for larger systems, and the link between a share and what it is reasonable to expect. The last is the standard objection to any view in which every outcome occurs (Hemmo & Pitowsky, 2007), and it has not been answered here.
+The proof of T22 is close to one by Masanes and Müller (2011), who should be credited with it. There is also a second route to the number three. If every question has exactly one kind of change that leaves it alone (**H5**), and the ball can be turned freely, only three dimensions are possible (T26). Without free turning this fails: there is an exception in four dimensions.
+
+### 7.7 Why expect the common?
+
+If every outcome is lived, why should anyone *expect* the one with the larger share? Divide a 70% answer into seven equal parts, and the 30% answer into three. Any two parts can be exchanged without changing anything that has been settled. So to expect one part more than another would be to favour it without a reason. If a perspective avoids that (**H6**), it must expect "yes" to degree 7/10 (T29).
+
+This is balance applied to expectation. The link between share and expectation is therefore *assumed* and not explained. Critics deny that symmetry can settle the matter (Price, 2008; Hemmo & Pitowsky, 2007). It is also unclear what a perspective is uncertain *about*, if every outcome is lived.
+
+### 7.8 Where simplicity belongs
+
+There are now two sources of weight: simplicity (H1) and quantum chance (T21). They fit together in one way only. Simplicity may rank *laws*. If it ranked *outcomes*, a choice made in one place could change what is common in another, and messages could be sent instantly. In [experiment K](../foundations/experiments.md) this happened even when the outcomes on one side only were weighted (T27).
+
+### 7.9 Time and the cone
+
+Two features of physics have simple forms in the model. First, let the whole contain every reading of a clock, each joined to the matching state of everything else. Then moving everything on by one tick changes nothing. The whole is still, and yet **a perspective that reads the clock finds change** (T24). The mechanism is due to Page and Wootters (1983). This is not yet the same as time in section 7.1, where later moments include earlier ones. Clock readings exclude each other. How the two notions fit together is open.
+
+Second, no share can be negative. For one distinction with three dimensions, the changes that respect this have the form of the transformations of special relativity (T25). Only some of them, the turns, are allowed swaps. This is a known fact about answers. It does not show that space or matter come from them.
 
 ---
 
 ## 8. What the model does not explain
 
 - **Consciousness itself.** Placing consciousness first avoids having to derive it from matter. It does not explain why experience has the particular qualities it has, such as the look of red (O4).
-- **Probability.** An event with a 70% chance keeps occurring about 70% of the time. For one distinction, the model fixes each chance (T22). For larger systems it needs H2, H3 and H4 (T21, T23). It does not explain why shares should guide expectation (O1).
-- **Quantum theory itself.** The model is compatible with the quantum example in section 8.1, and T22 and T23 derive part of its structure. It does not yet reach many distinctions, or space, time and energy. It is a skeleton, not physics (O5). The first edition claimed to dissolve the measurement problem. That claim is withdrawn.
-- **Its rivals.** A physicalist could accept every theorem here and reject axiom 1. The model does not decide between them (O6).
+- **Probability.** An event with a 70% chance keeps occurring about 70% of the time. For one distinction, the model fixes each chance (T22). For larger systems it needs H2 and H7, and either H3 and H4 or H5 (T21, T23, T26). Shares guide expectation only if H6 is accepted (T29, O1).
+- **Quantum theory itself.** The model is compatible with the quantum example in section 8.1, and T22 and T23 derive part of its structure. T24 adds a form of time. It does not yet reach many distinctions, or places, matter, forces and gravity. It is a skeleton, not physics (O5). The first edition claimed to dissolve the measurement problem. That claim is withdrawn.
+- **Its rivals.** A physicalist could accept every theorem here and reject axiom 1. No experiment can decide either, as long as the rival keeps the same structure and the same account of what is lived (T30, O6).
 
-The closest existing view is probably Miri Albahari's perennial idealism (2019), in which a consciousness without perspective is the ground of all subjects. Kastrup (2018) also begins from one consciousness, and explains individual minds as dissociated parts of it. What this paper adds is a formal model, and the use of completeness to explain why there are many perspectives. Whether that combination is new has not been established (O7).
+The closest existing view is probably Miri Albahari's perennial idealism (2019), in which a consciousness without perspective is the ground of all subjects. Kastrup (2018) also begins from one consciousness, and explains individual minds as dissociated parts of it. On the mathematical side, Standish (2006) had already argued that everything together contains no information and is therefore nothing, and Müller (2020, 2026) builds a detailed theory from first-person states weighted by simplicity. What this paper adds is the combination of these ideas with one consciousness, and the use of completeness to explain why it has many perspectives. A [first search](../foundations/prior-work.md) did not find that combination elsewhere (O7).
 
 ### 8.1 Why facts belong to perspectives
 
@@ -382,7 +398,7 @@ Quantum theory contains such a square (Mermin, 1990). All 512 answer sheets were
 |---|---|---|
 | Hidden answers exist, but depend on what else is asked (as in Bohm's theory) | Distant things are linked instantly, or choices are fixed in advance | Poor: distinction would only uncover what was already separate |
 | Only one outcome becomes real | Something must select it | Poor: it breaks the balance of the whole (T9) |
-| **Every outcome is lived, each for its own perspective** | Facts are relative to perspectives | **Good: it follows from C2** |
+| **Every outcome is lived, each for its own perspective** | Facts are relative to perspectives | **Good: it fits C2** |
 
 This paper takes the third way. It is close to the views of Everett (1957) and Rovelli (1996). Experiments have not decided between the three, so this is a choice and not a result.
 
@@ -390,9 +406,20 @@ The price should be stated plainly. Bong and colleagues (2020) proved that, if q
 
 With that choice, the central results hold: only the perspective that settles nothing includes everything (T1), only that perspective is balanced (T2), the whole averages to zero (T10), and everything outside a perspective is its inverse (T15). They were [checked](../foundations/check_worlds.py) on the square and on 300 random systems.
 
-The choice could turn out to be wrong. If experiments showed that quantum theory stops at some scale, and that one outcome is really selected there, this part of the framework would fail.
+The choice could turn out to be wrong. If experiments showed that quantum theory stops at some scale, and that one outcome is really selected there, this part of the framework would lose its support.
 
-### 8.2 How strong are the links to other fields?
+### 8.2 What could be tested, and who else predicts it
+
+| Prediction | If it failed | Who else predicts it |
+|---|---|---|
+| Quantum theory has no scale at which one outcome is selected | H7 and T21 would not describe our world, and relative facts would lose their support. C2 would survive, because it speaks of everything possible | Many-worlds and relational views. *Not* theories in which the state collapses |
+| No interference that needs three paths at once | H2, or the idea that answers are directions, would be wrong | Standard quantum theory |
+| Chance results do not favour simple patterns | T27 would be the wrong way to combine simplicity and chance | Standard quantum theory |
+| When the sense of self dissolves, the line between self and world dissolves too | D14 to D19 would not describe experience | Some views of the self as a model made by the brain |
+
+Each could fail, so the framework can be wrong. But **none is unique to it**. T30 shows that this is no accident. Anyone who accepts the structure and denies axiom 1 makes the same predictions. A unique prediction would need an extra claim about how consciousness and structure are linked, and a rival could usually adopt that claim as well.
+
+### 8.3 How strong are the links to other fields?
 
 The first edition listed ten correspondences and said that they matched "precisely". They are analogies, of different strength:
 
@@ -420,6 +447,7 @@ The first edition listed ten correspondences and said that they matched "precise
 | Brouwer's theorem supports the thesis | Removed: not relevant |
 | The empty category represents nothingness | Removed: it represents absence, which is not what "nothing" means here |
 | The measurement problem is dissolved | Withdrawn. The series takes one known position on it: every outcome is lived |
+| Presented as largely original | Close precedents are named: Standish, Müller, Masanes |
 | One world is given to all | A shared world is a web of meetings (T5, T19) |
 | Convergence across fields is the strongest evidence | Analogies suggest where to look; they are not evidence |
 
@@ -447,12 +475,17 @@ These are results about a model. Whether the model describes reality depends on 
 - Lawvere, F. W. (1969). Diagonal arguments and cartesian closed categories. In *Category Theory, Homology Theory and their Applications II*. Springer.
 - Lovejoy, A. O. (1936). *The Great Chain of Being*. Harvard University Press.
 - Masanes, Ll., Müller, M. P., Pérez-García, D., & Augusiak, R. (2014). Entanglement and the three-dimensionality of the Bloch ball. *Journal of Mathematical Physics*, 55, 122203. [arXiv:1111.4060](https://arxiv.org/abs/1111.4060)
+- Masanes, Ll., & Müller, M. P. (2011). A derivation of quantum theory from physical requirements. *New Journal of Physics*, 13, 063001.
 - Mermin, N. D. (1990). Simple unified form for the major no-hidden-variables theorems. *Physical Review Letters*, 65, 3373–3376.
 - Müller, M. P. (2020). Law without law: from observer states to physics via algorithmic information theory. *Quantum*, 4, 301. [arXiv:1712.01826](https://arxiv.org/abs/1712.01826)
+- Müller, M. P. (2026). Algorithmic idealism: what should you believe to experience next? *Foundations of Physics*, 56. [arXiv:2412.02826](https://arxiv.org/abs/2412.02826)
+- Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: dynamics described by stationary observables. *Physical Review D*, 27, 2885–2892.
+- Price, H. (2008). Decisions, decisions, decisions: can Savage salvage Everettian probability? [arXiv:0802.1390](https://arxiv.org/abs/0802.1390)
 - Priest, G. (2010). The logic of the catuskoti. *Comparative Philosophy*, 1(2), 24–54.
 - Rovelli, C. (1996). Relational quantum mechanics. *International Journal of Theoretical Physics*, 35, 1637–1678.
 - Solomonoff, R. J. (1964). A formal theory of inductive inference. *Information and Control*, 7, 1–22 and 224–254.
 - Spencer-Brown, G. (1969; 1979 edition). *Laws of Form*. Allen & Unwin; E. P. Dutton.
+- Standish, R. K. (2006). *Theory of Nothing*. [PDF](https://hpcoders.com.au/theory-of-nothing.pdf)
 - Varela, F. J. (1975). A calculus for self-reference. *International Journal of General Systems*, 2(1), 5–24.
 - Zurek, W. H. (2009). Quantum Darwinism. *Nature Physics*, 5, 181–188.
 

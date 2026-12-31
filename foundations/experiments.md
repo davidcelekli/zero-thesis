@@ -1,6 +1,6 @@
 # Experiments on the open problems
 
-**Status: first results, December 2026.** Codes refer to [Foundations](core.md). The scripts are [experiments.py](experiments.py) and, for part G, [geometry.py](geometry.py). It uses fixed random seeds, so every run gives the same figures. Parts A to F can be run separately:
+**Status: first results, December 2026.** Codes refer to [Foundations](core.md). The scripts are [experiments.py](experiments.py) for part G [geometry.py](geometry.py), and for parts H to M [extensions.py](extensions.py). They use fixed random seeds, so every run gives the same figures. Parts A to F can be run separately:
 
 ```bash
 python3 foundations/experiments.py A
@@ -17,6 +17,12 @@ python3 foundations/experiments.py A
 | **E** | How can there be one shared world if facts are relative? (O5) | Facts that are copied widely look the same to nearly everyone | For |
 | **F** | Why is a 70% chance 70%? (O1) | Symmetry and one further condition leave only the quantum rule | For, with one new assumption |
 | **G** | Why do questions behave like directions? (O1, O5) | One distinction must form a ball. Two can be joined only in three dimensions | For, with two new assumptions |
+| **H** | Can time exist inside a whole that never changes? (O5) | Yes, for a perspective that settles a clock | For, in part. The idea is known |
+| **I** | Do shares lead to relativity? (O5) | They give its symmetry, with three dimensions of answers | Suggestive only |
+| **J** | Is there another route to three dimensions? (O1) | Yes: only there does every question have its own change | Partly: it needs a new assumption, and free turning |
+| **K** | Do simplicity and quantum chances fit? (O2) | Yes, if simplicity ranks laws. No, if it ranks outcomes | Mixed: one reading of H1 is ruled out |
+| **L** | Can relations pin down a quality? (O4) | They can fix its position in a set, unless a swap keeps them all | Narrows the question, does not answer it |
+| **M** | What should a perspective expect? (O1) | Its shares, if it favours nothing without a reason | Assumed, more than explained |
 
 None of these tests says anything about axiom 1.
 
@@ -184,7 +190,7 @@ With three or more possible answers, nothing but the quantum family survives. Th
 
 **Why 7 in 10?** A 70% answer can be divided into seven equal parts, and the 30% answer into three. Any two of the ten parts can be swapped, and the swap can be undone by acting only on the surroundings. So no part can be more common than another, and "yes" has 7 of 10. The argument is Zurek's (2005). It uses the same idea as A5: exchanging what is symmetrical never changes how common it is.
 
-**Balance alone gives 50:50.** In the square of experiment B, every open question, from every perspective, is forced to be exactly even: 729 cases of 729. So uneven chances do not come from the whole. They come from the *angle* between what a perspective has settled and what it asks next. A 70% chance is an angle of 33.2° (T21).
+**Balance alone gives 50:50.** In the square of experiment B, every open question, from every perspective, is forced to be exactly even: 729 cases of 729. In 81 of these the question can be settled along with what is already settled. In the other 648 it can only be asked later, so the result also needs H7. So uneven chances do not come from the whole. They come from the *angle* between what a perspective has settled and what it asks next. A 70% chance is an angle of 33.2° (T21).
 
 ### What this does not show
 
@@ -236,10 +242,83 @@ There are always two kinds, and they mirror each other. In one, the second part 
 
 ### What this does and does not show
 
-- **From completeness and balance:** the ball, and the chances for one distinction. Balance is used in a strong form here: *no settled state is favoured over any other*.
+- **From the four conditions of T22:** the ball, and the chances for one distinction. Two of the conditions resemble completeness and balance, but are stronger: *no consistent question is missing*, and *no settled state is favoured over any other*.
 - **From two further hypotheses:** the number three. H3 says that a pair has nothing hidden from comparisons of its parts. H4 says that no separation is final. H4 fits the framework well. H3 is less obvious, and there are consistent theories without it.
 - **Not new mathematics.** The general theorem is by Masanes, Müller, Pérez-García and Augusiak (2014). Hardy (2001) and others derived quantum theory from principles earlier. What this adds is the reading: which of their conditions correspond to completeness and balance, and which do not.
 - **Not all of physics.** This covers one and two distinctions. It says nothing yet about many, or about space, time, energy or particular forces. The three dimensions here are those of a ball of answers. Nothing here shows that they explain the three dimensions of space.
+
+Parts H to M can be run together, or one at a time by letter. They need numpy.
+
+```bash
+python3 foundations/extensions.py
+```
+
+## H. Can time exist inside a whole that never changes?
+
+The program builds a small whole: a clock with 16 readings, and a system that turns a little with each reading. Then it moves *everything* on by one tick. **The whole stays exactly the same.** Yet for a perspective that has read the clock, the system has turned:
+
+| Clock reading | 0 | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|---|
+| Share of "yes" for one question | 100% | 49% | 2% | 18% | 11% | 18% | 65% |
+| Same share, clock not read | 33% | 33% | 33% | 33% | 33% | 33% | 33% |
+
+In every part of the whole, the rates of the clock and the system add to **the same constant** (T24, C15). It can be called zero, but that is a convention: with another constant, the whole is just as still. As a control, a "whole" that contained only one moment did change when moved on. Including every moment is what makes it still.
+
+This is the mechanism of Page and Wootters (1983). It assumes a clock. It shows change relative to that clock, not the order in which later moments include earlier ones (D22).
+
+## I. Do shares lead to relativity?
+
+No share can be negative. For one distinction this means that the total share must be at least as large as the length of its direction: a **cone**. The program looked for every gradual change that keeps the edge of the cone, without assuming the answer. In each dimension from 1 to 5 it found the Lorentz transformations, plus one change of overall scale. With three dimensions of answers, that is the symmetry of special relativity (T25). Only the turns among them keep the total share. The rest behave like filters that can fail.
+
+**This should not be oversold.** It is a well-known fact about spin. It concerns answers and not places. It gives no distances, no gravity and no matter.
+
+## J. What does a change leave alone?
+
+In three dimensions, every turn has an axis, and every axis has its own turn. Counting shows that this is special:
+
+| Dimension of the ball | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---|---|---|---|---|---|---|---|
+| Turns that keep a given question | 0 | 0 | **1** | 3 | 6 | 10 | 15 |
+
+If each question has exactly one change that leaves it alone (H5), the dimension must be 3 (T26). In physics, what a change leaves alone is energy. So there are two arguments for the number three: *distinctions can be joined* (T23), and *every question has its own change*.
+
+**Both need every rotation to be allowed.** The table counts all rotations. In four dimensions there is a smaller family that can still carry any settled state to any other, and in it every question has exactly one turn that keeps it. The program checks this exception.
+
+## K. Do simplicity and quantum chances fit together?
+
+H1 says that simpler rules are more common. T21 says that quantum chances leave nothing to adjust. Can both hold?
+
+**Ranking laws: yes.** A blend of quantum laws, weighted by simplicity, is itself of the quantum form. The program also let an observer learn an unknown chance of 69.1%, starting with more weight on simpler laws. After 1,000 results it expected 69.1%, give or take half a percent. Not knowing the law never cost more than the length of its description, here 5 binary digits.
+
+**Ranking outcomes: no.** Take six pairs of linked particles, and make joint results with fewer changes more common. Then one side's results shift when the *other* side, however far away, turns its device:
+
+| Strength of the preference for simple outcomes | 0 | 0.1 | 0.5 | 1 |
+|---|---|---|---|---|
+| Shift on the distant side | 0% | 3% | 14% | 24% |
+
+That would allow instant messages. Favouring simplicity on one side only does not help. Suppose only side A's results are weighted. Then A sees nothing odd, but side B's results shift when A turns its device:
+
+| Strength, on side A only | 0 | 0.1 | 0.5 | 1 |
+|---|---|---|---|---|
+| Shift in A's own results | 0% | 0% | 0% | 0% |
+| Shift on the far side | 0% | 3% | 16% | 29% |
+
+**So H1 should be about laws, and not outcomes** (T27).
+
+## L. Can relations pin down a quality?
+
+Could your red be my green, with every relation between colours unchanged? Only if the colours can be swapped without disturbing any relation (T28).
+
+- On a perfectly even ring of eight qualities there are 16 such swaps. **No quality is pinned down.**
+- For eight real colours, with distances taken from a standard scale of perceived difference (CIELAB), there are **none** apart from changing nothing. The nearest is to exchange blue and purple, with an average mismatch of 5.4 units. A difference of about 2.3 is just noticeable. The best swap that moves *every* colour has a mismatch of 32.
+
+So relations may fix the *position* of red in this set. They do not say why red feels as it does, and a different set of qualities could have the same table. That part of O4 is untouched. Finding no exact swap is also what one would expect of almost any eight unequal distances, so the size of the nearest mismatch is the more useful figure. The colours are eight screen colours chosen by hand, and the scale is only a rough model of perception, so this is an illustration and not a measurement.
+
+## M. What should a perspective expect?
+
+If every outcome is lived, why expect the common one? Suppose a 70% answer is divided into seven equal parts and the 30% answer into three. Any two parts can be exchanged without changing anything the perspective has settled. A perspective that favours nothing without a reason (H6) then has no freedom left: it must expect "yes" to degree 7/10 (T29). If it may treat "yes" parts and "no" parts differently, one number is left free, and any chance is allowed.
+
+So the link between share and expectation rests on H6, which is balance applied to expectation. The program only solves the equations that H6 gives. It is an illustration and not a test. Unequal parts can be made equal only with the help of the surroundings, and that needs one more assumption (T29). Critics such as Price (2008) reply that symmetry cannot settle what to expect when everything happens. That disagreement remains.
 
 ## How it was checked
 
@@ -250,6 +329,7 @@ There are always two kinds, and they mirror each other. In one, the second part 
 - **E.** The formula was compared with a calculation from the full quantum state, for every entry in the first table.
 - **F.** The counts of surviving rules use exact whole-number arithmetic, so no rounding is involved. They match the number that Gleason's theorem predicts.
 - **G.** The first conditions leave a very clear gap between swaps that pass and swaps that fail. The joinings for dimension 3 were compared with those calculated from the quantum operators, and they match. A first version of the program let joinings through in every dimension, because it left out two conditions: that the even state stays as it is, and that every swap can be undone. The failure of one kind alone was also proved by hand.
+- **H to M.** Each has a control that should fail, and does: a whole with one moment, dimensions other than three, zero preference for simple outcomes, an even ring, an expectation that may take sides, a clock with a different rate, and a smaller family of rotations in four dimensions. The colour formula was checked on the distance from black to white, which must be 100.
 
 ## References
 
@@ -261,6 +341,8 @@ There are always two kinds, and they mirror each other. In one, the second part 
 - Masanes, Ll., Müller, M. P., Pérez-García, D., & Augusiak, R. (2014). Entanglement and the three-dimensionality of the Bloch ball. *Journal of Mathematical Physics*, 55, 122203. [arXiv:1111.4060](https://arxiv.org/abs/1111.4060)
 - Mermin, N. D. (1990). Simple unified form for the major no-hidden-variables theorems. *Physical Review Letters*, 65, 3373–3376.
 - Mohrhoff, U. (2004). Probabilities from envariance? [arXiv:quant-ph/0401180](https://arxiv.org/abs/quant-ph/0401180)
+- Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: dynamics described by stationary observables. *Physical Review D*, 27, 2885–2892.
+- Price, H. (2008). Decisions, decisions, decisions: can Savage salvage Everettian probability? [arXiv:0802.1390](https://arxiv.org/abs/0802.1390)
 - Sinha, U., et al. (2010). Ruling out multi-order interference in quantum mechanics. *Science*, 329, 418–421.
 - Zurek, W. H. (2005). Probabilities from entanglement, Born's rule from envariance. *Physical Review A*, 71, 052105.
 - Zurek, W. H. (2009). Quantum Darwinism. *Nature Physics*, 5, 181–188.

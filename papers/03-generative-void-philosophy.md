@@ -192,7 +192,7 @@ Every view that begins with one reality has to answer this question. The answers
 | Spinoza | Necessity. Infinitely many things follow from an infinite nature |
 | **This series** | **Completeness. A state that lacked limited perspectives would not be complete (C3)** |
 
-The answer given here is closest to Spinoza's, and belongs to a long line that Lovejoy (1936) named the *principle of plenitude*: whatever is possible must be real. What this series adds is to apply it to *perspectives* within one consciousness.
+The answer given here is closest to Spinoza's, and belongs to a long line that Lovejoy (1936) named the *principle of plenitude*: whatever is possible must be real. Plotinus (3rd century) had said something similar: the One was not to remain alone, and what flows from it goes on to the limits of the possible (*Enneads* IV.8.6). What this series adds is to apply the idea to *perspectives* within one consciousness. The philosopher Arnold Zuboff (1990) also argued, without appeal to any tradition, that all experience belongs to one subject.
 
 The principle also inherits old objections. The most serious is that it includes every possible suffering. **To say that something is included is not to say that it is good, deserved or acceptable** (C10). The framework may say why suffering exists. It gives no reason to tolerate it.
 
@@ -260,6 +260,8 @@ The framework is stronger for being placed honestly. It belongs to a family with
 - Fichte, J. G. (1794). *Science of Knowledge*. Trans. P. Heath & J. Lachs. Cambridge University Press, 1982.
 - Hegel, G. W. F. (1812). *Science of Logic*. Trans. A. V. Miller. Allen & Unwin, 1969.
 - Heidegger, M. (1929). What is metaphysics? In *Pathmarks*. Cambridge University Press, 1998.
+- Plotinus. *Enneads*, IV.8.6. In K. S. Guthrie (trans.), *Plotinos: Complete Works*, vol. 1. Project Gutenberg, no. 42930.
+- Zuboff, A. (1990). One self: the logic of experience. *Inquiry*, 33(1), 39–68.
 - Īśvarakṛṣṇa. *Sāṃkhya Kārikā*. In G. J. Larson, *Classical Sāṃkhya*. Motilal Banarsidass, 1979.
 - Laozi. *Tao Te Ching*. Trans. D. C. Lau. Penguin, 1963.
 - Leibniz, G. W. (1714). *Monadology*.

@@ -116,7 +116,7 @@ If each perspective is private, how can there be a common world? Perspectives ca
 
 **Facts belong to perspectives, and not to the whole** (C12). In the whole, every outcome is lived, and none is favoured. So there need not be one stage on which everyone stands. The shared world is a web of meetings (T19). It feels solid because most things around us are copied again and again, by light and by everything they touch, so that nearly everyone who looks finds the same answer.
 
-This does not make other people part of *your* dream. No one chooses the facts they find. And what you meet of another person is itself a perspective, which is lived from within (C13).
+This does not make other people part of *your* dream. No one chooses the facts they find. And what you meet of another person is itself a perspective. If that person is a self, it is lived from within (C13), though the framework gives no test for which things are selves.
 
 This explains privacy. It does not fully explain why one path holds these particular selves. That remains one of the hardest problems for any view of this kind (O3).
 
@@ -125,6 +125,8 @@ This explains privacy. It does not fully explain why one path holds these partic
 ## 5. Time
 
 The whole has no time. It did not exist *before* the world, and it is not waiting *after* it. Even "everything happens at once" is misleading, because "at once" is a word about time (C5).
+
+A small calculation shows how this can work. Let the whole contain every reading of a clock, each joined to the matching state of everything else. If everything is moved on by one tick, the whole is exactly as it was. Yet a perspective that reads the clock finds change (T24). This shows that a still whole can contain change. It does not yet show how later moments come to include earlier ones. The idea comes from Page and Wootters (1983).
 
 Time belongs to paths. Each moment includes the ones before it, and that order of inclusion is what time is (D22). Nothing moves along the path. Every moment is lived, and each one appears to itself as *now* (C6, C7).
 
@@ -189,7 +191,9 @@ These are illustrations. Physics neither requires nor rules out the first axiom.
 
 Among present-day philosophers, Miri Albahari (2019) defends a "perennial idealism" in which consciousness without perspective is the ground of all subjects. Bernardo Kastrup (2018) describes individual minds as dissociated parts of one consciousness.
 
-The claim that whatever is possible must be real is also old. Lovejoy (1936) named it the *principle of plenitude*. What this series adds is to use that principle to explain why one consciousness has many limited perspectives, and to give both a formal model. Whether the combination is new has not been established (O7).
+Two writers on the mathematical side come very close. Russell Standish (2006) argued that everything taken together contains no information, and so is nothing. Markus Müller (2020) builds a detailed theory from first-person states weighted by simplicity, and shows how a lawful world would appear in it.
+
+The claim that whatever is possible must be real is also old. Lovejoy (1936) named it the *principle of plenitude*. What this series adds is to use that principle to explain why one consciousness has many limited perspectives, and to give both a formal model. A [first search](foundations/prior-work.md) did not find the combination elsewhere (O7).
 
 ### 8.2 Serious critics
 
@@ -279,13 +283,13 @@ One thing does follow. If the same consciousness lives every life, the pain of o
 
 ## 13. Open problems
 
-1. **Probability (O1).** Why does a 70% chance come up about 70% of the time? A chance is a share of what is open to a perspective (C14). Given the geometry of quantum questions, and the assumption that an answer's share does not depend on what else is asked (H2), only the quantum values are possible (T21). For a single distinction, that geometry follows from completeness and balance (T22). Why shares should guide what we expect remains open.
-2. **Order (O2).** Why is our world lawful, and why expect it to stay so? The simplicity hypothesis gives an answer, but nothing yet explains why simplicity should be the measure, or which kind of rule should define it.
+1. **Probability (O1).** Why does a 70% chance come up about 70% of the time? A chance is a share of the ways things can continue when a question is asked (C14, H7). Given the geometry of quantum questions, and the assumption that an answer's share does not depend on what else is asked (H2), only the quantum values are possible (T21). For a single distinction, that geometry follows from conditions that resemble completeness and balance, but are stronger (T22). Shares can guide what we expect if we favour nothing without a reason (T29). That is an assumption (H6), and it is disputed.
+2. **Order (O2).** Why is our world lawful, and why expect it to stay so? The simplicity hypothesis gives an answer, but nothing yet explains why simplicity should be the measure, or which kind of rule should define it. It must rank laws and not single outcomes, or messages could be sent instantly (T27).
 3. **Selves (O3).** Why does a shared path hold these particular viewpoints? In small simulated worlds, a self can be found only if it is steered mostly from within.
-4. **Qualities (O4).** Why does red look the way it does?
-5. **Quantum theory (O5).** No path can answer every possible question (T18). The model now allows for that, by treating facts as relative to perspectives. For one distinction, completeness and balance lead to the quantum structure (T22). For two, two more hypotheses are needed (T23). Many distinctions, and space, time and energy, are still out of reach.
-6. **Rivals (O6).** What does the first axiom explain that a physicalist cannot?
-7. **Originality (O7).** Which parts are new?
+4. **Qualities (O4).** Why does red look the way it does? Relations can say which quality is meant (T28), but not why it feels as it does.
+5. **Quantum theory (O5).** No path can answer every possible question (T18). The model now allows for that, by treating facts as relative to perspectives. For one distinction, stronger relatives of completeness and balance lead to the quantum structure (T22). For two, two more hypotheses are needed (T23). T24 shows change inside a still whole. Many distinctions, places, matter, forces and gravity are still out of reach.
+6. **Rivals (O6).** What does the first axiom explain that a physicalist cannot? No experiment can answer this if the rival keeps the same structure and the same account of what is lived (T30).
+7. **Originality (O7).** Which parts are new? A [first search](foundations/prior-work.md) found precedents for nearly all of them. The combination was not found elsewhere.
 8. **Forgetting (O8).** Lost memory is now treated as a limit on what a self can reach. How this relates to real minds is open.
 
 ---
@@ -294,9 +298,10 @@ One thing does follow. If the same consciousness lives every life, the pain of o
 
 - A contradiction among the axioms.
 - Clear evidence that weighting by simplicity gives wrong predictions. That would end hypothesis H1, though not axiom 5.
-- Evidence that quantum theory stops at some scale, and that a single outcome is really selected there. That would refute the claim that every outcome is lived.
+- Evidence that quantum theory stops at some scale, and that a single outcome is really selected there. Then the quantum part of the model would not describe our world, and the reason for treating facts as relative would be gone.
 - Reliable reports of losing the sense of self while the line between self and world stays exactly as it was.
-- A lasting failure to say anything that rival views do not. In that case it would remain an interpretation, and should be presented as one.
+
+The first axiom cannot be tested against rivals that share its structure (T30). The framework as a whole is therefore an interpretation with a testable structure, and is presented as one.
 
 ---
 
@@ -322,10 +327,14 @@ One thing does follow. If the same consciousness lives every life, the pain of o
 | Those who meet agree | Theorem, in the model |
 | Widely copied facts look the same to nearly everyone | Calculated from quantum theory |
 | Equally common paths can give any chance | Theorem |
-| For one distinction, the quantum chances follow from completeness and a strong form of balance | Theorem |
+| For one distinction, the quantum chances follow from four conditions, two of them stronger relatives of completeness and balance | Theorem |
 | Two distinctions can be joined only in the way quantum theory describes | Theorem (known), given hypotheses H3 and H4 |
 | Only the quantum values of chance are possible | Theorem, given the geometry of quantum theory and hypothesis H2 |
 | A small memory can produce the golden ratio | Theorem |
+| A whole that never changes can contain time | Theorem, in the model (known) |
+| Expectation should follow shares | Theorem, given hypothesis H6 |
+| Simplicity ranks laws and not outcomes | Theorem, given that no message is instant |
+| The first axiom can be tested | Not against rivals with the same structure (theorem) |
 | Self and boundary dissolve together | Prediction, with early support |
 | The total energy of the universe is zero | Open question in physics |
 | Consciousness can exist without a brain | Not shown by any evidence here |
@@ -354,9 +363,12 @@ The four papers contain the full references. Works cited directly here:
 - Kastrup, B. (2018). The universe in consciousness. *Journal of Consciousness Studies*, 25(5–6), 125–155.
 - Long, C. H. (1963). *Alpha: The Myths of Creation*. George Braziller.
 - Lovejoy, A. O. (1936). *The Great Chain of Being*. Harvard University Press.
+- Müller, M. P. (2020). Law without law: from observer states to physics via algorithmic information theory. *Quantum*, 4, 301. [arXiv:1712.01826](https://arxiv.org/abs/1712.01826)
 - Nave, O., et al. (2021). Self-boundary dissolution in meditation: a phenomenological investigation. *Brain Sciences*, 11(6), 819.
 - Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: dynamics described by stationary observables. *Physical Review D*, 27, 2885–2892.
+- Page, D. N., & Wootters, W. K. (1983). Evolution without evolution: dynamics described by stationary observables. *Physical Review D*, 27, 2885–2892.
 - Ramose, M. B. (1999). *African Philosophy through Ubuntu*. Mond Books.
+- Standish, R. K. (2006). *Theory of Nothing*. [PDF](https://hpcoders.com.au/theory-of-nothing.pdf)
 - Turner, V. (1969). *The Ritual Process*. Aldine.
 - *Zhuangzi*, chapter 7.
 

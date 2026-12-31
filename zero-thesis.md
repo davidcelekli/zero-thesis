@@ -39,15 +39,18 @@ A **perspective** *p* settles one or more two-valued questions, always finitely 
 | **T7** | No system contains every two-valued distinction that can be drawn on it | No self fully contains itself |
 | **T9** | No single path is balanced, but all paths together are | The symmetry is never broken |
 | **T15** | In a balanced whole, everything outside a part is the inverse of that part | You + the rest = 0 |
-| **T22** | If no question is left out and no settled state is favoured, the states of one distinction form a ball | The quantum chances for one question follow from completeness and balance |
+| **T22** | If no question is left out and no settled state is favoured, the states of one distinction form a ball | The quantum chances for one question follow from conditions like completeness and balance, but stronger |
 | **T23** | Two such balls can be gradually joined only in three dimensions (needs hypotheses H3 and H4) | Two distinctions join only if each steers the other equally |
+| **T24** | A whole that joins every clock reading to its matching state is unchanged by one tick of everything | Change within, none for the whole |
+| **T27** | Weights on laws keep the quantum rule. Weights on outcomes can break it | Simplicity may rank laws, not outcomes |
+| **T30** | Two theories with the same structure give every observation the same share | No experiment can test the first axiom against such a rival |
 
 Proofs are in [Foundations](foundations/core.md), and small cases can be checked with [check_model.py](foundations/check_model.py) and [check_worlds.py](foundations/check_worlds.py).
 
 ## What follows from the axioms
 
 - **Every possible perspective is lived** (from completeness and A2).
-- **Facts belong to perspectives.** Every outcome is lived, and the whole favours none. A shared world is a web of meetings, and whoever you meet is lived from within.
+- **Facts belong to perspectives.** Every outcome is lived, and the whole favours none. A shared world is a web of meetings, and if whoever you meet is a self, that self is lived from within.
 - **Separation needs no cause.** Without limited perspectives, the whole would not be complete.
 - **The whole has no time.** Time is the order in which moments on a path include one another.
 - **In a balanced whole, the world is the self's inverse.** Here "world" means everything the self is not. The two add to zero in total. The world balances the self but does not reflect it, and neither creates the other.
@@ -55,9 +58,10 @@ Proofs are in [Foundations](foundations/core.md), and small cases can be checked
 
 ## What is not shown
 
-- That reality is conscious. That is an axiom.
+- That reality is conscious. That is an axiom, and no experiment can test it against a rival with the same structure (T30).
 - Why our world is orderly.
 - The whole structure of quantum theory. Part of it follows: see T22 and T23.
+- That the parts are new. Most have [precedents](foundations/prior-work.md).
 - Why one shared path holds these particular selves.
 - That facts are relative. This fits quantum theory, in which no path can answer every question (T18), but other readings fit too. See the [experiments](foundations/experiments.md).
 - That any of this is needed in physics. Measuring devices record results whether or not anyone is looking.
