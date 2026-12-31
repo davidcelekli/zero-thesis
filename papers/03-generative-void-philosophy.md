@@ -22,7 +22,7 @@ Philosophers and contemplatives in many cultures have written about a reality th
 
 ## 1. Introduction
 
-It is tempting to line up the *apeiron* of Anaximander, the *śūnyatā* of Nāgārjuna and the *wu* of Laozi, and to say that all of them mean "the void". The first edition did that. It then treated the agreement as evidence.
+It is tempting to line up the *apeiron* of Anaximander, the *śūnyatā* of Nāgārjuna and the *wu* of Laozi, and to say that all of them mean the same "generative void". The first edition did that. It then treated the agreement as evidence.
 
 Two things are wrong with that approach. The words do not mean the same thing. And many of these traditions influenced one another, so agreement between them is not always independent.
 
@@ -114,7 +114,7 @@ But Nāgārjuna adds that emptiness is itself empty. It is not a hidden reality 
 
 This is the strongest philosophical objection to the framework. There are three possible replies:
 
-- *The complete state does not stand alone.* It is whole only as all its perspectives, and would not be whole without them (D28, C17). In this respect the framework comes closer to Nāgārjuna than its first edition did: not even the whole exists by itself.
+- *The complete state does not stand alone.* It is whole only as all its perspectives, and would not be whole without them (D28, C17). In this respect the framework comes close to Nāgārjuna: not even the whole exists by itself. The first edition already called nothing and something "co-dependent".
 - *The complete state is not a thing.* It has no boundary, no attributes that set it apart, and nothing outside it. It is not one more independently existing object.
 - *Experience is the one thing that cannot be only a concept.* Things may depend on being described, but describing already takes place in experience.
 

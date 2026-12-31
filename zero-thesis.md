@@ -13,7 +13,7 @@ The complete state is pure consciousness: infinite, balanced and undivided. Ever
 
 It is lived as every perspective, and not as one more beside them. It is whole because none is missing. The perspectives are its limits, not its pieces.
 
-It can be called *nothing*, because no thing is set apart in it. It can be called *everything*, because nothing is left out of it. It is not a void.
+It can be called *nothing*, because no thing is set apart in it. It can be called *everything*, because nothing is left out of it. It is not an empty void, but a fertile completeness.
 
 ## What is assumed
 

@@ -10,7 +10,7 @@
 
 > The complete state is pure consciousness: infinite, balanced and undivided. In it, self and world, aware and unaware, everything and nothing are one. It is lived as every possible perspective, and not as one more beside them. It is whole because none is missing. Like a dreamer, consciousness appears to itself as endless perspectives without ever being divided.
 
-"Nothing" here does not mean a void. It means that no *thing* has been set apart from the rest. Because nothing is set apart, nothing is left out, so the same state is also *everything*.
+"Nothing" here means what it meant in the book *ZERO* and in the first edition: not an empty void, but a fertile completeness. No *thing* has been set apart from the rest. Because nothing is set apart, nothing is left out, so the same state is also *everything*.
 
 This repository develops that idea carefully. It states what is assumed, proves what can be proved, and lists what is still unknown.
 
@@ -74,7 +74,7 @@ python3 foundations/extensions.py
 
 ## What changed in this edition
 
-The first edition argued that many fields converge on a "generative nothingness" and that the world is each person's inverse. This edition withdraws the first claim and limits the second: the world is the self's inverse *in a whole that is balanced*, and in total only. It also corrects factual errors, and presents parallels in physics and philosophy as illustrations and not as evidence. Papers 1 to 4 each end with, or include, a table of changes.
+The first edition argued that many fields converge on a "generative nothingness" and that the world is each person's inverse. What "nothing" means has not changed: it was completeness from the start. This edition withdraws the claim of convergence and limits the claim about the inverse: the world is the self's inverse *in a whole that is balanced*, and in total only. It also corrects factual errors, and presents parallels in physics and philosophy as illustrations and not as evidence. Papers 1 to 4 each end with, or include, a table of changes.
 
 ## How to cite
 

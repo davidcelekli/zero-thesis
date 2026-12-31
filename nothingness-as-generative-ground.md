@@ -31,7 +31,7 @@ This paper proposes that this state is consciousness, and that each of us is tha
 
 ### 1.2 What "nothing" does not mean
 
-"Nothing" here does not mean absence, a void, or an empty container waiting to be filled. The first edition used the phrases "generative nothingness" and "the container of awareness", and both suggest an emptiness from which things emerge. That is not the idea. **The complete state is not empty. It is undivided.** Nothing comes out of it, because nothing was ever outside it.
+"Nothing" here does not mean absence, or an empty container waiting to be filled. It never has in this work. The book *ZERO* and the first edition of this paper both said that the zero nature reaches "is not empty. It is complete", and called it fertile. When they spoke of a "generative void", they meant that completeness. The words "void" and "container" are easily misread, so this edition uses them less. The meaning is the same. **The complete state is not empty. It is undivided.** Nothing comes out of it, because nothing was ever outside it.
 
 ### 1.3 How claims are marked
 
@@ -233,7 +233,7 @@ But reports are evidence about experience, not about what reality is made of. An
 
 ### 10.1 Creation stories
 
-The first edition listed eight traditions in which the world comes from a void, and it treated their agreement as evidence. The picture is more varied. Scholars usually distinguish several types of creation story (for example, Long, 1963):
+The first edition listed eight traditions in which the world comes from a generative void, and it treated their agreement as evidence. The picture is more varied. Scholars usually distinguish several types of creation story (for example, Long, 1963):
 
 - **From nothing**, by the word or thought of a creator.
 - **From chaos**, an undivided or unformed state.

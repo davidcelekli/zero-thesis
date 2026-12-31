@@ -71,7 +71,7 @@ Two words are left undefined, because every definition has to start somewhere.
 
 **D3. Undivided.** No question of the model is settled for the whole. It contains every possibility without any being set apart. Statements *about* the whole, such as "it is complete", are not answers to questions within it.
 
-**D4. Nothing.** The complete state described by what is set apart in it: no thing. It does not mean absence, void or an empty container.
+**D4. Nothing.** The complete state described by what is set apart in it: no thing. It does not mean absence, an empty void or an empty container. It is a completeness, as it was in the first edition.
 
 **D5. Everything.** The same state described by what it includes: all possibilities.
 
@@ -339,7 +339,7 @@ T29 adds little to H6. It turns "expect equal parts equally" into numbers.
 
 **C16. Living is not added to perspectives.** Under A2, a perspective is included in the whole only by being lived. So the question of why it is accompanied by experience does not arise in the usual way. This is an answer only for someone who accepts A1 and A2, so it cannot be used to support them. It is a trade: one mystery is given up, and others are taken on (O3, O4).
 
-**C17. The whole and its perspectives need each other.** No perspective stands alone, because each is a limit of the whole (D10). The whole does not stand alone either, because it is not whole without them (D28, T31). So the complete state is not a source that could have existed by itself and then produced a world. Every perspective is necessary, including those that suffer. Necessary does not mean justified (C10).
+**C17. The whole and its perspectives need each other.** No perspective stands alone, because each is a limit of the whole (D10). The whole does not stand alone either, because it is not whole without them (D28, T31). So the complete state is not a source that could have existed by itself and then produced a world. The first edition already said this, in its own terms: nothing and something are "co-dependent", and neither is prior. Every perspective is necessary, including those that suffer. Necessary does not mean justified (C10).
 
 ## 7. Open problems
 

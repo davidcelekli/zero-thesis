@@ -24,7 +24,7 @@ This paper gives a formal model of one claim: that a complete, undivided conscio
 
 Suppose there is a complete state: one that lacks nothing. It would have no boundary, because a boundary would leave something out. It would favour nothing, because favouring one thing would set it apart from the rest. Described by what it *includes*, it is everything. Described by what is *set apart* in it, it is nothing.
 
-"Nothing" here does not mean absence, a void or an empty container. It means a state in which no thing has been separated from any other.
+"Nothing" here does not mean absence, an empty void or an empty container. It is a completeness, as it was in the first edition. It means a state in which no thing has been separated from any other.
 
 This series takes that state to be consciousness. The assumption is stated openly as an axiom, and this paper does not try to prove it. The question here is narrower: **can the idea be stated precisely, without contradiction, and what follows if it is?**
 
@@ -456,7 +456,7 @@ The first edition listed ten correspondences and said that they matched "precise
 | The empty category represents nothingness | Removed: it represents absence, which is not what "nothing" means here |
 | The measurement problem is dissolved | Withdrawn. The series takes one known position on it: every outcome is lived |
 | Presented as largely original | Close precedents are named: Standish, Müller, Masanes |
-| The whole is a field from which separate things arise | The whole and its perspectives need each other (C17, D28) |
+| Nothing and something are co-dependent, and neither comes first | Kept, and made more exact: the whole and its perspectives need each other (C17, D28, T31) |
 | One world is given to all | A shared world is a web of meetings (T5, T19) |
 | Convergence across fields is the strongest evidence | Analogies suggest where to look; they are not evidence |
 
