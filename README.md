@@ -1,110 +1,98 @@
-# Nothingness as Generative Ground
+# The Complete State
 
-**A cross-disciplinary investigation into the thesis that emptiness is the container of awareness.**
+**What if reality as a whole is one undivided consciousness, and each of us is that consciousness seen from one place?**
 
-*David Celekli, February 2026.*
-
----
-
-## The Thesis
-
-> *Nothingness is the container that allows awareness to become everything.*
-
-Across physics, mathematics, philosophy, neuroscience, and the contemplative traditions of every major civilization, a single structural insight keeps appearing: the boundary between something and nothing is not a boundary at all. Zero is not empty — it is the most fertile state there is. This paper series assembles the evidence.
-
-At the heart of this insight lies a structural mechanism: if the total is zero, then creation is not addition — it is *separation*. To bring anything into existence is to cleave zero into complementary halves: the thing and its inverse. +1 and −1. Self and world. Observer and observed. Each pair sums back to the whole from which it was drawn.
+*David Celekli. First edition February 2026; revised December 2026. Previously titled "Nothingness as Generative Ground".*
 
 ---
 
-## The Evidence
+## The idea
 
-  Sound waves cancel their inverses into silence. Positive and negative charges balance. Matter and antimatter annihilate to within one part per billion. The total energy of the
-  universe may be exactly zero. The same structural insight appears across physics, mathematics, philosophy, neuroscience, and the contemplative traditions of every major
-  civilization.
+> The complete state is pure consciousness: infinite, balanced and undivided. In it, self and world, aware and unaware, everything and nothing are one. It includes every possible perspective and singles out none. Like a dreamer, consciousness appears to itself as endless perspectives without ever being divided.
 
-  Every act of creation is an act of separation: pair production splits the vacuum into particle and antiparticle. The observer separates from the observed. The self distinguishes itself from the world — and in doing so, creates both. Together, every complementary pair completes back to zero.
+"Nothing" here does not mean a void. It means that no *thing* has been set apart from the rest. Because nothing is set apart, nothing is left out, so the same state is also *everything*.
 
-  ## Papers and Reading Guide
+This repository develops that idea carefully. It states what is assumed, proves what can be proved, and lists what is still unknown.
 
-  | # | Title | Focus |
-  |---|-------|-------|
-  | 1 | [Everything Sums to Zero](papers/01-everything-sums-to-zero.md) | Physics, cosmology, ecology |
-  | 2 | [Awareness as Symmetry-Breaking Function](papers/02-awareness-as-symmetry-breaking.md) | Mathematics, formal logic |
-  | 3 | [The Generative Void](papers/03-generative-void-philosophy.md) | Western and Eastern philosophy |
-  | 4 | [The Luminous Void](papers/04-luminous-void-consciousness.md) | Consciousness science, contemplative practice |
+## Where to start
 
-  **[Master Paper](nothingness-as-generative-ground.md)** — the complete cross-disciplinary synthesis (~12,000 words)
+| If you want | Read |
+|---|---|
+| Two pages | [The Complete State in Brief](zero-thesis.md) |
+| The whole argument | [Overview paper](nothingness-as-generative-ground.md) |
+| The axioms, definitions and proofs | [Foundations](foundations/core.md) |
 
-  **[Formal Paper](zero-thesis.md)** — mathematical formalization with category theory and Laws of Form
+### The four papers
 
+| # | Paper | What it covers |
+|---|---|---|
+| 1 | [Balance and Separation in Nature](papers/01-everything-sums-to-zero.md) | Where physics shows balance, and where it does not |
+| 2 | [Completeness and Perspective: A Formal Model](papers/02-awareness-as-symmetry-breaking.md) | The mathematics |
+| 3 | [Fullness and Emptiness: Traditions of the Undivided](papers/03-generative-void-philosophy.md) | Philosophical relatives and critics |
+| 4 | [Awareness Without a Boundary](papers/04-luminous-void-consciousness.md) | Consciousness research and contemplative reports |
 
-### Start here if you want the hook:
+File names are unchanged from the first edition, so that existing links keep working.
 
-**[Paper 1: Everything Sums to Zero](01-everything-sums-to-zero.md)**
-Sound waves cancel. Charges neutralize. Matter and antimatter annihilate. The universe's total energy may be exactly zero. Nature keeps its books balanced — and from that balance, everything arises. (~3,000 words)
+## What is assumed, proved and open
 
-### Then go deeper:
+- **Assumed:** the complete state is consciousness. This is an axiom, and nothing here proves it.
+- **Proved, for a simple formal model:** setting nothing apart includes everything; to distinguish is to limit; the balance of the whole is never broken.
+- **Derived, for one distinction:** the quantum rule for chances follows from completeness and a strong form of balance.
+- **A hypothesis:** simpler rules are more common. A [simulation](foundations/simulation-results.md) shows that this would make an orderly past lead to an orderly future. It does not show that the hypothesis is true.
+- **Tested, with mixed results:** seven [experiments](foundations/experiments.md) on probability, quantum theory, forgetting, selves, shared worlds and the geometry of questions. One version of the hypothesis failed. The first account of a shared world conflicted with quantum theory and has been rebuilt.
+- **A choice:** every outcome is lived, and facts belong to perspectives. This fits quantum theory, but so do other readings.
+- **Open:** why the world is orderly, how to get from one or two distinctions to the whole of physics, and why a shared world holds these particular selves.
 
-**[Paper 2: Awareness as Symmetry-Breaking Function](02-awareness-as-symmetry-breaking.md)**
-A single distinction, drawn in nothingness, generates all of logic. Category theory shows nothing is uniquely related to everything. Self-referential systems have irreducible fixed points. The formal statement: D: U → S. (~4,000 words)
+To check the theorems on small cases (Python 3, no other software needed):
 
-**[Paper 3: The Generative Void — 2,500 Years of Philosophy](03-generative-void-philosophy.md)**
-From Anaximander's *apeiron* to Nagarjuna's *sunyata*, from Eckhart's divine nothingness to Sartre's consciousness-as-void — the philosophical traditions of East and West converge on a shared structural insight. (~4,000 words)
+```bash
+python3 foundations/check_model.py
+python3 foundations/check_worlds.py
+```
 
-**[Paper 4: The Luminous Void — Consciousness Science Meets Contemplative Practice](04-luminous-void-consciousness.md)**
-Meditation neuroscience, Integrated Information Theory, predictive processing, and 40,000 years of contemplative practice converge: contentless awareness is not empty. It is consciousness in its most fundamental mode. (~3,500 words)
+To run the simulation (one to three minutes):
 
-### Or read the unified work:
+```bash
+python3 foundations/simulation.py
+```
 
-**[Master Paper: Nothingness as Generative Ground](../nothingness-as-generative-ground.md)**
-The complete cross-disciplinary synthesis — all four papers woven into a single argument. (~12,000 words)
+To run the first six experiments (about a minute and a half; add a letter from A to F to run one):
 
-**New in this edition:** All papers now incorporate the *Separation Principle* — the insight that creation from zero necessarily produces complementary pairs (self/world, particle/antiparticle, figure/ground), and that the outer world is the inverse reflection of the observer. This perspective is traced across physics (pair production, Hawking radiation), mathematics (set complements, group inverses), philosophy (Spinoza, Fichte, Hegel), Eastern thought (Yin/Yang, Samkhya, Kashmir Shaivism), and cultural traditions (Kabbalistic *tzimtzum*, Ubuntu, Jungian Shadow).
+```bash
+python3 foundations/experiments.py
+```
 
----
+To run the seventh, on geometry (a few seconds; needs numpy):
 
-## How to Cite
+```bash
+python3 foundations/geometry.py
+```
+
+## What changed in this edition
+
+The first edition argued that many fields converge on a "generative nothingness" and that the world is each person's inverse. This edition withdraws the first claim and limits the second: the world is the self's inverse *in a whole that is balanced*, and in total only. It also corrects factual errors, and presents parallels in physics and philosophy as illustrations and not as evidence. Papers 1 to 4 each end with, or include, a table of changes.
+
+## How to cite
 
 ```bibtex
-@misc{celekli2026nothingness,
-  author       = {Celekli, David},
-  title        = {Nothingness as Generative Ground: A Cross-Disciplinary
-                  Investigation into the Thesis That Emptiness Is the
-                  Container of Awareness},
-  year         = {2026},
-  month        = {2},
-  url          = {https://github.com/davidcelekli/zero-thesis}
+@misc{celekli2026completestate,
+  author = {Celekli, David},
+  title  = {The Complete State: Consciousness, Balance and Perspective},
+  year   = {2026},
+  month  = {12},
+  note   = {Revised edition of "Nothingness as Generative Ground". With AI-assisted research and synthesis},
+  url    = {https://github.com/davidcelekli/zero-thesis}
 }
 ```
 
-Or in prose: Celekli, D. (2026). *Nothingness as Generative Ground: A Cross-Disciplinary Investigation into the Thesis That Emptiness Is the Container of Awareness.*
+## How this was made
 
----
+The author directed the work and holds the views in it. AI tools helped with literature search, checking, drafting and the formal model. The publication details of the references were checked in December 2026, but not every source was read in full. If you find a mistake, please open an issue.
 
-## Epistemic Commitment
+## Licence
 
-- All citations refer to publicly accessible, verifiable sources
-- No references have been fabricated
-- Structural analogies between domains are identified as analogies, not causal connections
-- Epistemic status is distinguished throughout: established science, frontier research, philosophical analysis, and contemplative phenomenology are never conflated
-- Research was AI-assisted: the author directed the investigation; AI tools performed literature search, synthesis, and drafting under human editorial oversight
-
----
-
-## License
-
-This work is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — you are free to share, adapt, and build upon it, provided you give attribution and share adaptations under the same license.
-
-See [LICENSE](LICENSE) for full terms.
-
----
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You may share and adapt this work if you give credit and use the same licence. See [LICENSE](LICENSE).
 
 ## Contributing
 
-Corrections, additional citations, translations, and scholarly responses are welcome. Please open an issue or pull request.
-
-If you find an error in a citation, a misrepresentation of a philosophical position, or a factual mistake, please flag it — epistemic integrity is the foundation of this work.
-
----
-
-*"The fish does not know it is in water. The eye cannot see itself. What is looking through your eyes right now?"*
+Corrections, objections, better sources and translations are welcome. Objections are especially useful: the [open problems](foundations/core.md#7-open-problems) are a good place to start.

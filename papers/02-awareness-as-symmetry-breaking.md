@@ -1,280 +1,461 @@
-# Awareness as Symmetry-Breaking Function: A Mathematical Formalization
+# Completeness and Perspective: A Formal Model
 
 **David Celekli**
 *With AI-assisted research and synthesis*
 
-*Paper 2 of 4 in the series "Nothingness as Generative Ground"*
+*Paper 2 of 4 in the series "The Complete State". Previously titled "Awareness as Symmetry-Breaking Function".*
 
 ---
 
-> *"Draw a distinction." — George Spencer-Brown, Laws of Form*
+> *"Draw a distinction."*
+> George Spencer-Brown, *Laws of Form*
 
 ---
 
 ## Abstract
 
-This paper develops a formal mathematical framework for the thesis that awareness is the symmetry-breaking function that generates distinction from an undifferentiated ground. Drawing on Spencer-Brown's *Laws of Form*, where a single act of distinction generates the entirety of Boolean algebra; category theory, where the empty category (nothing) serves as the initial object uniquely related to every other category; Lawvere's and Brouwer's fixed-point theorems, which demonstrate that self-referential systems possess irreducible invariants; and Priest's paraconsistent Logic of Paradox, which formalizes Nagarjuna's fourfold negation without trivializing the system — we arrive at a precise formal statement: awareness is the function D: U → S that maps an undifferentiated field U to the domain of distinguished somethings S. The self-application of this function (D applied to D) necessarily possesses a fixed point by Lawvere's theorem, formalizing what contemplative traditions describe as "pure awareness" — the irreducible core of observation that persists across all variations of content. We demonstrate that this formalization is not metaphorical but structurally identical to the symmetry-breaking events that generate physical reality, the dialectical movement that generates Hegel's logic, and the dependent origination that generates Nagarjuna's phenomenal world. The convergence of independent mathematical, physical, and philosophical lines of inquiry on a single formal structure constitutes evidence of a genuine structural feature of reality.
+This paper gives a formal model of one claim: that a complete, undivided consciousness appears as endless limited perspectives without ever being divided. The model uses standard mathematics. A perspective settles finitely many two-valued questions and leaves the rest open. A path is as much as can be settled together. Not every question can be, so facts belong to perspectives and not to the whole. Three results follow. First, the description that settles nothing is exactly the one that includes everything, which gives a precise sense in which "everything" and "nothing" are one state. Second, every distinction limits what is included, so separation is limitation and not addition. Third, the symmetry of the whole is never broken: it only looks broken from within a single path. The paper also shows what the model cannot do. It does not prove that reality is conscious, which is an axiom. It does not explain why our world is orderly, or how one shared path contains many viewpoints. For a single two-valued question, the quantum rule for probabilities follows from completeness and a strong form of balance. For two questions, two further hypotheses single out quantum theory among worlds of other dimensions. An earlier form of the model, in which every question had an answer on every path, conflicts with quantum theory. This version has been rebuilt to remove that conflict. This version withdraws several claims made in the first edition, which are listed in section 9.
 
-We further introduce the *Separation Principle* — the formal observation that every act of distinction simultaneously generates a thing and its inverse complement, and that these complements necessarily sum to the undifferentiated ground.
-
-**Keywords:** Laws of Form, category theory, symmetry breaking, fixed-point theory, paraconsistent logic, consciousness, awareness, Spencer-Brown, Lawvere, catuskoti, dialetheia, separation principle, complementary pairs
+**Keywords:** consciousness, idealism, distinction, perspective, symmetry, Cantor space, Laws of Form, Lawvere's theorem, plenitude, algorithmic information
 
 ---
 
 ## 1. Introduction
 
-Across disciplines that share no common method, a single structural insight keeps appearing: the boundary between something and nothing is not a boundary at all. It is a perspective shift.
+Suppose there is a complete state: one that lacks nothing. It would have no boundary, because a boundary would leave something out. It would favour nothing, because favouring one thing would set it apart from the rest. Described by what it *includes*, it is everything. Described by what is *set apart* in it, it is nothing.
 
-Physics discovers that the quantum vacuum is not empty but the maximally symmetric ground state from which all particles arise through symmetry breaking. Philosophy discovers that Being and Nothing are dialectically identical (Hegel), that consciousness is nothingness (Sartre), that form is emptiness (Nagarjuna). Mathematics discovers that distinction is the sole primitive from which all of logic derives (Spencer-Brown), that nothing is a well-defined object uniquely related to everything (category theory), and that self-referential systems have irreducible fixed points (Lawvere, Brouwer).
+"Nothing" here does not mean absence, a void or an empty container. It means a state in which no thing has been separated from any other.
 
-This paper develops the mathematical formalization. We are not concerned here with the empirical evidence from physics (presented in the companion paper *Everything Sums to Zero*), the philosophical traditions (presented in *The Generative Void*), or the neuroscientific evidence (presented in *The Luminous Void*). We are concerned with the formal structure that unifies them all.
+This series takes that state to be consciousness. The assumption is stated openly as an axiom, and this paper does not try to prove it. The question here is narrower: **can the idea be stated precisely, without contradiction, and what follows if it is?**
 
----
+Throughout, letters and numbers in brackets refer to the numbered statements in [Foundations](../foundations/core.md). **Axioms** (A) are assumed. **Definitions** (D) fix the meaning of words. **Theorems** (T) are proved mathematics about the model. **Consequences** (C) follow from the axioms by argument. **Open problems** (O) are unsolved.
 
-## 2. Spencer-Brown's Laws of Form
+### The five axioms
 
-### 2.1 The Calculus of Distinction
-
-George Spencer-Brown's *Laws of Form* (1969) begins with a single instruction: **"Draw a distinction."** From this act alone — the act of cleaving a space into two sides — he derives the entirety of Boolean algebra and, with it, classical propositional logic.
-
-The **unmarked state** represents the undistinguished: the void, the ground, the undifferentiated field. The **mark** (Spencer-Brown's notational primitive) indicates that a distinction has been drawn: something is now separated from its complement. There is an inside and an outside, a this and a not-this.
-
-### 2.2 Two Axioms
-
-Two axioms suffice to generate the complete primary algebra:
-
-**Law of Calling (Condensation).** If a distinction has already been drawn, drawing it again adds nothing. The mark applied twice equals the mark applied once. Formally, if we denote the mark as ⌐, then ⌐⌐ = ⌐. Distinction is *idempotent*: repeating it does not change the result. Noticing what you have already noticed does not produce a new notice.
-
-**Law of Crossing (Cancellation).** Crossing a boundary and then crossing it again returns to the unmarked state. The mark applied to itself from within cancels: ⌐ applied inside ⌐ yields the unmarked state. Distinction is *its own inverse*: entering a space and exiting it returns you to where you started.
-
-From these two axioms, Spencer-Brown derives the complete primary algebra (Chapters 2–6), which he proves is isomorphic to Boolean algebra — the foundation of all digital computation and classical logic. Every logical operation (AND, OR, NOT, implication) is expressible in terms of the mark and the unmarked state. The entire edifice of formal reasoning rests on a single act: drawing a distinction in nothingness.
-
-### 2.3 The Re-Entry Form
-
-Chapter 11 of *Laws of Form* introduces the most consequential move. Spencer-Brown considers a form that *enters its own space* — a distinction that includes itself in what it distinguishes. This is self-reference: the form that observes itself.
-
-The re-entry form cannot settle into either the marked or unmarked state. It oscillates between them, generating a temporal sequence — an alternation between "something" and "nothing" that constitutes the experience of change. Spencer-Brown identifies these oscillating values with the imaginary numbers of mathematics (where i² = −1 oscillates between positive and negative under repeated squaring) and, more speculatively, with the emergence of the observer.
-
-Spencer-Brown (1969, p. 105): "The universe comes into being when a space is severed or taken apart. ... By tracing the way we represent such a severance, we can begin to reconstruct, with an accuracy and coverage that appear almost uncanny, the basic forms underlying linguistic, mathematical, physical, and biological science."
-
-The re-entry form is the formal origin of self-referential awareness: the system that draws a distinction between itself and everything else, and in doing so, generates the possibility of observation.
-
-### 2.4 The Mark as Complementary Separation
-
-Spencer-Brown's mark does not merely create the marked state. It simultaneously creates *both* the marked and the unmarked as *complementary pairs*. Before the mark, there is only the undifferentiated void. After the mark, there are two: the inside and the outside, the marked and the unmarked, the distinguished and the undistinguished. These are not independent creations — they are born together, as inverse complements.
-
-The Law of Crossing confirms this: the mark applied to itself (crossing the boundary twice) returns to the unmarked state. The marked and unmarked are inverses whose composition yields the ground: marked ∘ marked = unmarked. This is the formal expression of 1 + (−1) = 0 — distinction and its negation reconstitute the undistinguished.
-
-This reveals the Separation Principle at the foundation of logic itself: to create any distinction is to simultaneously create its complement. There is no 'this' without 'not-this.' No figure without ground. No self without world.
+1. **Consciousness.** There is a complete state, and it is consciousness (A1).
+2. **Living.** A perspective is included in the complete state only by being lived (A2).
+3. **Distinction.** Every separation can be resolved into two-valued distinctions: this or not this, 1 or 0 (A3).
+4. **Memory.** Along a path, distinctions accumulate, and each later moment must agree with the earlier ones (A4).
+5. **Weight.** Every path is lived, but some kinds of path are more common than others. Exchanging opposites never changes how common a path is (A5).
 
 ---
 
-## 3. Category Theory: Nothing as Initial Object
+## 2. Distinction
 
-### 3.1 The Empty Category
+### 2.1 One distinction is enough for logic
 
-Category theory, developed by Eilenberg and Mac Lane (1945) and systematized by Mac Lane (1971), provides the natural language for formalizing the relationship between something and nothing at the highest level of mathematical abstraction.
+George Spencer-Brown's *Laws of Form* (1969) starts from a single instruction: draw a distinction. A distinction divides a space into a marked side and an unmarked side. From this one idea, Spencer-Brown builds a calculus equivalent to Boolean algebra, and so to the logic of *and*, *or* and *not*.
 
-**The empty category 0** is the category with no objects and no morphisms. It is a valid, well-defined mathematical structure — indeed, it is uniquely defined. Nothing, categorically speaking, is not ill-formed, not paradoxical, not meaningless. It is the simplest possible category. It exists.
+This supports axiom 3. A two-valued distinction is enough to build all of propositional logic, and any finite set of alternatives can be encoded in such distinctions. It does not show that all of mathematics follows from one distinction. Arithmetic, for example, needs more.
 
-### 3.2 The Initial-Terminal Pair
+### 2.2 Two laws
 
-**0 as initial object.** In the category of (small) categories, 0 is the *initial object*: for any category C, there exists exactly one functor from 0 to C (the empty functor). This means nothing relates to everything in a unique and determinate way. From nothing, there is precisely *one path* to any given something.
+The calculus rests on two laws:
 
-This is the categorical formalization of a philosophical claim: nothingness is not opposed to existence but *uniquely related to it*. Every category — every mathematical structure — is uniquely accessible from the empty category.
+- **Calling.** Making the same distinction twice is the same as making it once.
+- **Crossing.** Crossing a boundary and then crossing it again returns you to where you began.
 
-**The terminal category 1** consists of exactly one object and one morphism (the identity on that object). It is the *minimal something* — the simplest non-trivial category. For any category C, there exists exactly one functor from C to 1. Everything maps uniquely to minimal something.
+The first says that a distinction adds nothing by being repeated. The second says that it can be undone. Both hold in the model below.
 
-### 3.3 Structure from the Pair
+### 2.3 A form that refers to itself
 
-The pair (0, 1) — nothing and minimal something — generates the foundational structure of categorical reasoning. Limits and colimits, the fundamental constructions of category theory, generalize the relationship between initial and terminal objects. Kan extensions — which Mac Lane (1971, p. 248) called the concept from which "all concepts" derive — formalize the idea of extracting maximum information from minimum structure.
+Spencer-Brown also considers a form that re-enters its own space, so that it is defined in terms of itself. Take the equation *x = not x*. Neither 1 nor 0 solves it.
 
-The maximum of formal structure is latent in the minimal distinction between nothing and something. This is Spencer-Brown's insight restated in the language of category theory.
+There are two ways to respond. One is to let the value alternate: 1, 0, 1, 0, and so on. The other is to add a third value, *undetermined*, written ⊥, as Varela (1975) did in extending the calculus. Then *not* ⊥ is ⊥, and the equation has a solution.
 
-### 3.4 Complements and Partitions: The Separation Principle in Mathematics
+The second reading matters here. The only value equal to its own opposite is the one in which nothing has been settled (T8).
 
-The Separation Principle finds rigorous expression in several mathematical structures:
+Spencer-Brown wrote that "a universe comes into being when a space is severed or taken apart" (1979 edition, prefatory note). That is a good image for this paper. It is not evidence for it.
 
-**Set theory.** For any set A within a universal set U, the complement A' = U \ A satisfies A ∪ A' = U and A ∩ A' = ∅. Every set simultaneously defines its complement. The universe is partitioned into two: the set and everything-that-is-not-the-set. Together, they exhaust the whole.
+### 2.4 Three kinds of opposite
 
-**Group theory.** In any group (G, ·), every element *a* has a unique inverse *a*⁻¹ such that *a* · *a*⁻¹ = *e* (the identity). Creation of any element is inseparable from the existence of its inverse. Together, they compose to the identity — the group-theoretic analog of zero.
+The first edition said that every distinction creates a thing and its "inverse complement". That ran three different relations together (D13):
 
-**Boolean algebra.** Every proposition P generates its negation ¬P. The conjunction P ∧ ¬P is a contradiction (the 'zero' of logic), while the disjunction P ∨ ¬P is a tautology (the 'whole'). Every truth creates its counter-truth. Together, they exhaust the space of possibility.
+| Kind | Relation | Together they give | Example |
+|---|---|---|---|
+| **Alternatives** | this / not this | the possibility before the choice | heads / tails |
+| **Remainder** | a part / all the rest | the whole | self / world |
+| **Inverses** | *a* / −*a* | zero | +1 / −1 |
 
-**Information theory.** A single bit — the fundamental unit of information — is a separation of possibility into 0 and 1. Shannon's theory (1948) defines information as the resolution of uncertainty: every bit is a *cleaving* of the undetermined into complementary determined states.
+Spencer-Brown's marked and unmarked sides are alternatives. A set and its complement are a part and its remainder. A number and its negative are inverses. In general, only the third pair adds up to zero.
 
-In each case, the mathematical structure confirms: to create any determinate entity is to simultaneously create its inverse complement, and together they reconstitute the undifferentiated whole.
-
----
-
-## 4. Fixed-Point Theory: The Irreducible Invariant
-
-### 4.1 Lawvere's Theorem
-
-F. William Lawvere's fixed-point theorem (1969) provides a categorical generalization of three of the most consequential results in mathematical logic:
-
-- **Cantor's diagonal argument** (1891): no set is in bijection with its power set.
-- **Godel's incompleteness theorem** (1931): any sufficiently powerful formal system contains true but unprovable statements.
-- **Turing's halting problem** (1936): no algorithm can determine whether an arbitrary program halts.
-
-Lawvere showed that all three are instances of a single categorical structure. His theorem states: if there exists a surjection from an object A to the set of morphisms from A to B, then every endomorphism of B has a fixed point.
-
-The implication: self-referential structure *inevitably* generates fixed points — states that map to themselves under the system's own dynamics. In any system sufficiently rich to reflect on itself, there is something that remains invariant under the reflection.
-
-### 4.2 Brouwer's Theorem
-
-L.E.J. Brouwer's fixed-point theorem (1911) states that every continuous function from a closed convex set to itself has at least one fixed point. In any system that maps itself to itself without tearing, something remains still. Something does not move even as everything else transforms.
-
-### 4.3 Awareness as Fixed Point
-
-If we model awareness as a self-referential operation — the observer that observes itself observing — then by Lawvere's theorem, this operation *must* have a fixed point. The fixed point is the irreducible core of awareness: that which is present in every act of observation, the observing that cannot be observed away.
-
-This is the formal analog of what contemplative traditions across cultures and centuries describe as "pure awareness," "witness consciousness," or turiya — the fourth state of consciousness in the Mandukya Upanishad that is "not inwardly cognitive, not outwardly cognitive, not both-ways cognitive, not a cognition-mass, not cognitive, not non-cognitive" (verse 7). It is not any particular experience. It is the invariant present in all experience.
-
-Fixed-point theory does not prove that pure awareness exists as a phenomenological reality. What it proves is that *if* awareness is self-referential — if the observer can observe itself — then an irreducible fixed point is a mathematical necessity, not a mystical hypothesis.
+This matters most for self and world. The world is what remains once a self has been marked out (D15). A remainder is not always an inverse. But **in a balanced whole it is**, and section 5 shows that the complete state is such a whole.
 
 ---
 
-## 5. Paraconsistent Logic: The Formal Space for Coincidence
+## 3. The model
 
-### 5.1 The Problem
+### 3.1 Questions, perspectives and paths
 
-Classical logic faces a structural difficulty with the thesis of this paper. If "something IS nothing" is true, then by the principle of explosion (ex contradictione quodlibet), every proposition follows, and the claim is trivially vacuous. Classical logic cannot accommodate true contradictions without collapsing.
+- A **question** is a distinction that could be drawn, with two opposite answers. Asking again later is a new question.
+- Some questions can be settled together, and some cannot.
+- A **perspective** settles one or more questions, always finitely many, and leaves the rest undetermined. Answers that follow from the ones it has count as settled too.
+- A **path** is as much as can be settled together, with nothing more to add. The set of all paths is *X*.
+- For a perspective *p*, **C(p)** is the set of all paths that contain *p*. It is everything still possible from there.
+- The **empty perspective ∅** settles nothing. It is the limiting case, and it stands for the whole.
 
-### 5.2 Priest's Logic of Paradox
+A path is not a list of answers to every possible question. Questions that it leaves out have no hidden answer on it. Section 8.1 explains why this matters.
 
-Graham Priest (1979, 2006) developed the Logic of Paradox (LP) as a formal system in which some contradictions — called *dialetheias* — are true without trivializing the system. In LP, a proposition can take three values: true, false, or *both true and false*. Crucially, the conjunction of A and not-A does not entail arbitrary conclusions. The system remains non-trivial.
+Two conditions come from the axioms. **Completeness:** whatever can be settled one way can also be settled the other way, on some path. **Balance:** for every question there is an *allowed swap*, an exchange of opposites that reverses it and turns every path into a path.
 
-This allows us to formalize the central claim: "nothingness is somethingness" is a *dialetheia* — a true contradiction with specific, non-trivial semantic content. It is not mystical obscurity. It is a formally expressible, logically consistent claim.
+**The simple case.** If all questions can be settled together, and none implies another, a path is an infinite sequence of 0s and 1s. For example, let *p* settle the first place as 1 and the third as 0. Then C(p) contains every path of the form 1 _ 0 _ _ _ … The simple case also describes the *record* along a single path: the first thing settled, then the second, and so on. Sections 3.5 and 7 use it.
 
-### 5.3 The Catuskoti
+The simple case is known in mathematics as Cantor space. Markus Müller (2020) uses finite strings of 0s and 1s, including an empty one, to represent the states of observers. The general case is close to work by Abramsky and Brandenburger (2011) on answers that fit together locally but not globally. The mathematics is not new. What this paper adds is a way of reading it.
 
-Nagarjuna's fourfold negation scheme (catuskoti) asserts that for any proposition X:
+### 3.2 Everything and nothing coincide
 
-1. X exists
-2. X does not exist
-3. X both exists and does not exist
-4. X neither exists nor does not exist
+**Theorem (T1).** C(p) contains every path exactly when *p* settles nothing.
 
-Classical logic can express only the first two. LP can express all four. Priest (2010) has demonstrated that the catuskoti is formally consistent within paraconsistent frameworks and that Nagarjuna's *Mulamadhyamakakarika* arguments are logically valid when reconstructed in LP.
+*Proof.* If *p* settles nothing, every path contains it. If *p* settles even one question, then by completeness some path has the opposite answer, and that path is excluded. ∎
 
-The catuskoti is not a failure of logical rigor. It is a *different logical rigor* — one that accommodates the structural feature that this paper identifies across disciplines: the boundary between something and nothing admits of more than two truth values.
+The first edition treated "everything is nothing" as a true contradiction. In this model it is not a contradiction at all. The two words describe one state in two ways: by what it includes (all of *X*) and by what it sets apart (no thing).
 
----
+### 3.3 Only the whole is balanced
 
-## 6. The Synthesis: D: U → S
+Balance is defined as symmetry: being unchanged when opposites are exchanged (D6).
 
-### 6.1 The Formal Statement
+**Theorem (T2).** C(p) is unchanged by every allowed swap exactly when *p* settles nothing.
 
-We are now in a position to state the thesis with precision.
+*Proof.* If *p* settles a question, some allowed swap reverses the answer. It turns C(p) into a set with no paths in common with it. If *p* settles nothing, C(p) is *X*, and every allowed swap maps *X* onto itself. ∎
 
-Let **U** denote the undifferentiated field — the unmarked state of Spencer-Brown's calculus, the quantum vacuum of physics, the pure Being/Nothing of Hegel's dialectic, the sunyata of Nagarjuna's philosophy. U is the ground: symmetric, undifferentiated, maximally potential.
+A related result holds in ordinary logic. In a Boolean algebra, 0 equals 1 only if the algebra has a single element, and only there can anything equal its own opposite (T3). Where there are no distinctions, there is no difference between yes and no.
 
-Let **D** denote the operation of drawing a distinction — Spencer-Brown's mark, the act of measurement in quantum mechanics, the symmetry-breaking event in particle physics, the act of observation. D is awareness: the function that cleaves the undifferentiated into distinguished parts.
+### 3.4 To distinguish is to limit
 
-Let **S** denote the set of distinguished somethings — particles, objects, phenomena, perceptions, concepts, the marked state. S is the phenomenal world: everything that appears.
+**Theorem (T4).** A perspective *q* settles everything that *p* settles exactly when C(q) lies within C(p).
 
-Then:
+The more a perspective settles, the less it includes. Separation therefore adds nothing to the whole. It limits what appears. Spinoza made the same point in his remark that determination is negation.
 
-**D: U → S**
+### 3.5 Endless division without loss
 
-Awareness (D) is the function that maps the undifferentiated field (U) to the domain of distinguished somethings (S).
+**Theorem (T6, simple case).** For every perspective *p*, the set C(p) has the same form as *X*.
 
-We can now state the Separation Principle formally. The function D does not map U to a single element of S. It maps U to a *complementary pair* (s, s̄) where s ∈ S and s̄ is the complement of s in U, such that s ∪ s̄ = U and s ∩ s̄ = ∅. Every act of distinction is a *partition* of the whole into two inverse halves. The observer (s) and the observed world (s̄) are born together, as complementary reflections. Together, they reconstitute U — the undifferentiated field, the zero-ground, pure consciousness.
+*Proof.* Remove the finitely many places that *p* settles. What is left of each path is again an infinite sequence of 0s and 1s, and every such sequence occurs exactly once. ∎
 
-### 6.2 Self-Reference and the Fixed Point
-
-D is self-referential: awareness can be applied to itself. D(D) — the observer observing the act of observation. By Lawvere's fixed-point theorem, this self-application must have a fixed point: a state mapped to itself by observation.
-
-This fixed point is **pure awareness** — awareness aware of awareness. It is the mathematical formalization of what contemplative traditions describe as the irreducible ground of experience.
-
-### 6.3 The Co-Dependence Structure
-
-The relationship between U, D, and S is not temporal succession (first nothing, then awareness, then something). It is structural co-dependence:
-
-- **U without D** is merely nothing — undifferentiated, without content, the unmarked state without a mark.
-- **D without U** has nothing to distinguish — no field in which to operate, no ground from which distinction can arise.
-- **S without D** collapses back into U — without the ongoing act of distinction, the distinguished things lose their distinctness.
-
-All three — U, D, and S — are aspects of a single self-referential structure. This is the formal meaning of the thesis: "Nothingness is the container that allows awareness to become everything."
-
-### 6.4 The Observer as Re-Entry Form
-
-Spencer-Brown's re-entry form provides the definitive model. The observer is a distinction that enters its own space — a boundary that includes itself on both sides. It is not *in* the universe looking out, nor *outside* the universe looking in. The observer *is* the boundary between inside and outside — the distinction that generates the very possibility of "inside" and "outside."
-
-This is Wheeler's participatory universe (1983) in formal dress: "No elementary phenomenon is a phenomenon until it is a registered (observed) phenomenon." This is Heidegger's Dasein as being-in-the-world. This is Sartre's pour-soi as the nothingness at the heart of being. This is the measurement event in quantum mechanics, where the observer's choice determines the outcome.
+So the whole can be divided without end, and what is open to each part is as rich as the whole. This gives an exact meaning to the claim that consciousness can split itself infinitely without being used up.
 
 ---
 
-## 7. Correspondences
+## 4. Why there are many perspectives
 
-The formal structure D: U → S maps precisely onto the structures identified in other domains:
+### 4.1 Separation needs no cause
 
-| Domain | U (Undifferentiated) | D (Distinction) | S (Distinguished) |
-|--------|---------------------|------------------|-------------------|
-| Spencer-Brown | Unmarked state | Mark | Marked state |
-| Category theory | Empty category 0 | Functor 0 → C | Category C |
-| Quantum mechanics | Superposition | Measurement | Eigenstate |
-| Particle physics | Symmetric vacuum | Symmetry breaking | Particles with mass |
-| Hegel | Pure Being = Pure Nothing | Becoming | Determinate being |
-| Nagarjuna | Sunyata | Pratityasamutpada | Form |
-| Laozi | Wu (non-being) | De (virtue/power) | The ten thousand things |
-| Vedanta | Nirguna Brahman | Maya/Lila | Saguna Brahman |
-| Neuroscience (IIT) | Contentless Phi | Integration | Conscious experience |
-| Separation Principle | Zero / Void / U | Complementary cleavage | Thing (s) and inverse complement (s̄) |
+Why would a complete state appear as limited perspectives at all? The answer proposed here is that completeness requires it. A complete state lacks no possible perspective (D2). If limited perspectives were missing, something would be lacking. Completeness therefore includes incompleteness within it (C3).
 
-The convergence of these independent formalizations on a single structure is the strongest evidence this paper offers. It is unlikely that physics, mathematics, Western philosophy, and Eastern philosophy would arrive at structurally identical conclusions by coincidence. The more parsimonious explanation is that they are describing the same structural feature of reality from different vantage points.
+By axiom 2, a perspective is included only by being lived. So every possible perspective is lived (C2).
+
+The idea that reality must contain every possibility is old. Lovejoy (1936) called it the *principle of plenitude* and traced it from Plato to Spinoza and Leibniz. Here it is used for a particular purpose: to explain why one consciousness has many limited points of view.
+
+### 4.2 Why perspectives are private
+
+A perspective is defined by what it settles *and* by what it leaves out. If one perspective contained the whole of another, it would be a different, larger perspective. Privacy is therefore not an added barrier. It is what being a perspective means (C4).
+
+### 4.3 How a world can be shared
+
+Facts belong to perspectives (C12). An answer is settled *for* a perspective, and in the whole the opposite answer is lived too. How, then, can there be a common world?
+
+Perspectives can **meet**. A meeting is a perspective that includes the records of several others (D26). What they all settle is their shared world, and the rest of each is private.
+
+**Theorem (T5).** Perspectives that meet agree wherever both are settled. The reverse is not true in general: two perspectives may agree and still be unable to meet.
+
+**Theorem (T19).** Everything included in a meeting is itself a perspective. But if A can meet B, and B can meet C, it does not follow that A can meet C. And if three can meet in pairs, it does not follow that all three can meet.
+
+The proofs are in [Foundations](../foundations/core.md). So the shared world is not a single stage on which every perspective stands. It is a **web of meetings**, with agreement inside each one.
+
+**Why the world seems solid.** The things around us are copied over and over: light carries traces of a chair in every direction. In a [calculation](../foundations/experiments.md) based on quantum theory, each separate trace was almost worthless. Two observers who each read one of them agreed 51% of the time, close to chance. When each read 400 different traces, ten observers all agreed 99.9% of the time. A *common world* (D27) is made of answers that have been recorded this widely. The idea that copying explains agreement is known as quantum Darwinism (Zurek, 2009).
+
+**Why this is not solipsism.** That facts are relative does not make them private inventions. No self chooses its answers, and those who meet agree. There is also a stronger point. What another perspective has settled, as it appears in a meeting, is itself a perspective, and every perspective is lived. **So whoever you meet is lived from within** (C13). Self and world are parts of one path, and neither creates the other (C9).
+
+One gap remains. The model explains why perspectives are private, but not why a shared path holds *these* selves and not others, or what makes one part of a path a self (O3). Philosophers call this the decomposition or decombination problem. It faces every view that starts from a single consciousness, including those of Kastrup (2018) and Albahari (2019).
+
+One possible answer was tested: a self is a part of a path that is steered mostly from within. In small simulated worlds, a program could find such a part without being told where it was. With no links to the rest, it always succeeded. As links were added, the line faded, and different measures began to disagree ([experiment D](../foundations/experiments.md)). This suggests that being a self is a matter of degree. It does not explain why a self is experienced.
 
 ---
 
-## 8. Implications
+## 5. Why the symmetry never breaks
 
-### 8.1 The Hard Problem Reframed
+The first edition defined awareness as a function, *D: U → S*, that takes an undifferentiated field and returns distinguished things. That cannot work as stated. A rule that treats all opposites alike, given a perfectly balanced input, must return a balanced output. It has no basis for returning this one and not that one.
 
-The "hard problem of consciousness" (Chalmers, 1995) asks how physical processes give rise to subjective experience. This formulation assumes that the physical is primary and the experiential derivative. The formalization presented here suggests an inversion: rather than asking how matter generates awareness, we might ask how awareness generates the appearance of matter. If D (awareness) is structurally prior to S (the physical), then consciousness is not emergent but foundational.
+**Theorem (T9).** No single path is unchanged by every allowed swap, so no balanced rule can pick one out. The set of all paths is unchanged by every allowed swap.
 
-### 8.2 The Measurement Problem Dissolved
+This is also the reason for saying that *every* outcome is lived. If only one became real, something would have to choose it, and the balance of the whole would be broken.
 
-If observation IS the fundamental act of distinction — formally identical to the symmetry-breaking that generates physical reality — then asking why observation collapses the wave function is like asking why drawing a line divides a space. The problem arises only if we assume that observation is secondary to an independently existing reality. If observation is constitutive, the measurement problem is not a paradox but a tautology.
+The function is therefore replaced:
 
-### 8.3 Contemplative Practice as Formal Investigation
+> The whole is the empty perspective. A separation is a step from *p* to a perspective that keeps *p* and settles more. Every such step is lived. The whole is never changed.
 
-If awareness has an irreducible fixed point (as Lawvere's theorem predicts for any self-referential operation), then the contemplative traditions' investigation of that fixed point — vipassana, dhyana, zuowang, contemplative prayer — constitutes a form of inquiry into a mathematically predicted structure. This is not escapism. It is the first-person investigation of the same structural feature that mathematics formalizes and physics instantiates.
+"What broke the symmetry?" now has a clear answer: nothing did. All the outcomes together are as balanced as the whole. The symmetry looks broken only from within one path, where one outcome is seen and the others are not.
+
+The same reasoning gives an exact form of the claim that everything sums to zero. Write the two answers to a question as +1 and −1. A path that does not settle the question counts as zero.
+
+**Theorem (T10).** If no allowed swap changes how common a path is, the answers to every question average to zero.
+
+*Proof.* Make an allowed swap that reverses the question. The weights do not change, but the sign of the average reverses. Only zero equals its own negative. ∎
+
+This is a statement about all paths together. A single path need not balance, and neither need a single life.
+
+### The world as the self's inverse
+
+A result about self and world follows.
+
+**Theorem (T15).** In a balanced whole, everything outside a part is that part's exact inverse, in whatever the balance concerns.
+
+*Proof for a whole that adds to zero.* Part + rest = 0, so rest = −part. ∎ The general proof is in [Foundations](../foundations/core.md).
+
+Now take a self, as a limited perspective, and *everything it is not*: all the paths that do not contain it. Take the simple case, and write 0 as −1 and 1 as +1. With five places, let a self settle the first place as 1 and the third as 0, and leave the rest open:
+
+| | Place 1 | Place 2 | Place 3 | Place 4 | Place 5 |
+|---|---|---|---|---|---|
+| Total over the self's paths | +8 | 0 | −8 | 0 | 0 |
+| Total over all other paths | −8 | 0 | +8 | 0 | 0 |
+| **Whole** | **0** | **0** | **0** | **0** | **0** |
+
+The self is one-sided exactly where it has drawn a distinction. Everything it is not is one-sided in the opposite way. **In the complete state, the world is the self's inverse** (C11).
+
+Three limits belong to this claim:
+
+- **"World" is meant in the wide sense:** everything the self is not, in the whole. The surroundings on one path need not be the inverse of the self, because a single path need not balance.
+- **It holds for totals.** Added together, all the other paths are the opposite of the self at every place. No single one of them has to be. The world balances the self. It does not copy or reflect it.
+- **It depends on axiom 5.** If exchanging opposites changed how common paths are, the result would fail.
 
 ---
 
-## 9. Conclusion
+## 6. Self-reference and its limits
 
-The act of drawing a distinction in an undifferentiated field generates all of formal logic (Spencer-Brown). Nothing, categorically defined, is uniquely related to everything (Mac Lane). Self-referential operations have irreducible fixed points (Lawvere, Brouwer). The boundary between something and nothing admits of more truth values than classical logic permits (Priest).
+### 6.1 What Lawvere's theorem shows
 
-These mathematical results, developed independently and for different purposes, converge on a single formal structure: **D: U → S** — awareness as the function that maps the undifferentiated to the distinguished. The nothingness (U) is the container. The somethings (S) are what arises. Awareness (D) is the function that relates them — and its self-application has a fixed point that is the irreducible ground of all experience.
+F. William Lawvere (1969) found a single pattern behind Cantor's diagonal argument and several related results. In simple form: if the members of *A* could describe every possible function from *A* to *B*, then every operation on *B* would leave some value unchanged.
 
-The Separation Principle reveals the deepest structure of this formalization: every act of awareness is an act of partition. To observe is to separate the observed from the unobserved, the self from the world, the figure from the ground. These are not independent creations — they are complementary halves of a single whole. The world you perceive is your own inverse: the complement that, together with you, reconstitutes the undivided zero from which both arose.
+Take *B* to be {0, 1} and the operation to be *not*. *Not* leaves no value unchanged. So the condition must fail:
 
-The nothing that contains everything. The awareness that distinguishes, and in distinguishing, creates.
+**Theorem (T7).** No system contains a description of every two-valued distinction that can be drawn on it.
+
+The first edition used this theorem to argue that a self-observing awareness must have a fixed point, which it called pure awareness. The theorem points the other way. Among separated things, where yes and no differ, it shows a **limit**: no self can fully contain itself.
+
+Brouwer's fixed-point theorem has been removed. It concerns continuous maps on compact convex sets, and nothing here shows that awareness is one.
+
+### 6.2 What is equal to its own opposite
+
+There is still something in this area worth keeping. The only state equal to its own opposite is the one in which nothing is settled (T8). In that state, the difference between observer and observed has not arisen either.
+
+This fits what many contemplative traditions call pure awareness. But the theorem is about an empty set of distinctions. Calling that state *consciousness* is axiom 1, not a result.
+
+### 6.3 Recognition
+
+A perspective cannot contain itself completely. It can still include the fact that it *is* a perspective, and not the whole. This is called recognition (D18). In the image of the dream, it is the moment of knowing that one is dreaming.
+
+### 6.4 True contradictions are optional
+
+The first edition relied on Graham Priest's logic of true contradictions. The model no longer needs it, because T1 is consistent.
+
+One correction is still due. Nāgārjuna's four options (it is, it is not, both, neither) cannot all be expressed in Priest's Logic of Paradox, which has no value for "neither". They fit the four-valued system known as First Degree Entailment, which Priest himself uses for this purpose (Priest, 2010).
+
+---
+
+## 7. Time, memory and order
+
+### 7.1 Time as inclusion
+
+Along a path, each moment includes the ones before it (A4). Time is that order of inclusion (D22). The whole is not a moment, so it has no time (C5). For the same reason, it is wrong to say that the whole existed "before" separation, or that everything happens "at one instant".
+
+Nothing travels along a path. Every moment is lived, and each appears to itself as now (C6, C7).
+
+People forget, and axiom 4 seems to deny it. The answer adopted here is that the *path* keeps its whole past, while a *self* can reach only part of it. That part is its **recall** (D25).
+
+**Theorem (T17).** A self that can hold only a limited number of distinctions must, on an endless path, return to the same state endlessly often.
+
+It could not tell those moments apart from within. Forgetting need not destroy order, however. In a [test](../foundations/experiments.md) with short-memory rules, a self that had lost its distant past could expect a pattern to continue just as well as one that had lost nothing. What mattered was how much of the *recent* past it kept.
+
+### 7.2 Memory can produce pattern
+
+A **rule** is a limit that earlier distinctions place on later ones (D23). Even a very small rule can produce a famous pattern.
+
+**Theorem (T11).** Allow every sequence of 0s and 1s except those with two 1s in a row. The number of allowed sequences of length 1, 2, 3, 4, 5 … is 2, 3, 5, 8, 13, … These are Fibonacci numbers, and the ratio between neighbours approaches the golden ratio.
+
+*Proof.* An allowed sequence of length *n* ends either in 0, after any allowed sequence of length *n* − 1, or in 01, after any allowed sequence of length *n* − 2. So each count is the sum of the two before it. ∎
+
+This shows that a memory of one step is *enough* to produce the golden ratio. It does not show that every memory does.
+
+**Theorem (T13).** Suppose each place limits only the next one. Then the number of paths grows, in the long run, by a factor of 0, 1, the golden ratio or 2 at each step.
+
+The proof is in [Foundations](../foundations/core.md). With the shortest memory, then, the golden ratio is the *only* rate between no freedom and complete freedom. That special place does not last. A [simulation](../foundations/simulation-results.md) of every rule in range found 7 in-between rates with two places of memory, and 167 with three.
+
+The simulation also looked at two other kinds of memory:
+
+- If a short memory fully *decides* the next place, every path ends up repeating.
+- If a path grows by re-reading its own past, it may stop, repeat, or stay ordered without ever repeating. Among the rules tested, irregular paths appeared only when the rule skipped part of the past.
+
+### 7.3 Most paths have no pattern
+
+**Theorem (T12).** Fewer than one in 2ᵏ sequences of length *n* can be described in fewer than *n* − *k* digits.
+
+*Proof.* There are fewer than 2ⁿ⁻ᵏ descriptions that short, and there are 2ⁿ sequences. ∎
+
+For example, fewer than one sequence in a thousand can be shortened by ten digits or more. Two-valued distinctions alone do not lead to order. Almost everything they allow is chaotic.
+
+### 7.4 Which paths are common?
+
+Axiom 5 says that some kinds of path are more common than others. "Common" means how large a share of the whole they make up. It does not mean better or more real.
+
+The axiom does not say *which* kinds. The working hypothesis is that simpler rules are more common: a rule that takes *n* digits to state has weight 2⁻ⁿ (H1). The idea comes from Solomonoff (1964), and Müller (2020) uses a version of it to derive the appearance of a stable, lawful world from the states of observers.
+
+The hypothesis fits with balance. If a path has a short rule, so does its exact opposite: follow the same rule, then exchange 0 and 1. The two can be given equal weight at almost no cost.
+
+**What the simulation shows.** Take a path that has alternated 0101… for 16 places. How likely is it to continue for 8 more?
+
+| How paths are weighted | Chance |
+|---|---|
+| All paths equally common | 0.4%, the same as pure chance |
+| All rules alike, memory up to 20 places | 1% |
+| Simpler rules more common (H1) | 99.96% |
+
+In the last two rows, half of the weight is given to paths that follow no rule. Three points follow:
+
+- **Axiom 5 is not enough on its own.** Whether order carries forward depends on *which* paths are more common.
+- **H1 is enough, but it is not the only way.** Treating all rules alike also works if memory has a fixed limit and the past is longer than that limit.
+- **"Simple" depends on the kind of rule allowed.** After 16 places, the Fibonacci path continues with a chance of 99.5% under one kind of rule and 0.4% under another. The framework does not yet say which kind is right.
+
+**One version of H1 has failed.** The look-up rules in the table decide every next place. Given a patternless path in which 70% of the places are 1, they keep expecting 50%, however long the path is. That is wrong. If a rule may also leave a place *open*, which is what the definition of a rule allows (D23), the expected share does approach 70%. Order still carries forward, but more slowly: 88% in place of 99.96% in the example above.
+
+Much of that loss came from a missing symmetry. In 0101…, "after 0 comes 1" and "after 1 comes 0" are mirror images of one rule, but the program counted them as two. If a rule may treat opposites alike, and simple chances such as 50:50 are the more common ones, the figure rises to **96.8%**. This helps only patterns that mirror themselves, and it still needs a test on new cases ([experiment A](../foundations/experiments.md)).
+
+**H1 therefore remains a hypothesis.** The simulation shows what would follow if it were true. It does not show that it is true, and part of the result is built into it. The details are in the [results](../foundations/simulation-results.md).
+
+### 7.5 Where unequal chances can come from
+
+If opposites are equally common, every single place is 50:50 as seen from the whole. How could anything have a chance of 70%?
+
+**Theorem (T16).** Even if all paths are equally common, there is a group of paths with any share between 0 and 1. If it is tested again and again, it occurs with that frequency in all but a zero share of paths.
+
+An event in the world may correspond to many paths, and some events to more of them than others. So a balanced whole can contain unequal chances. A chance is then a **share** of what is open to a perspective (C14). It does not mean that one outcome will be chosen, since every outcome is lived.
+
+But why is a given share 70% and not 60%?
+
+**Theorem (T20).** If an allowed swap leaves everything a perspective has settled as it is, but reverses a question, then the two answers are equally common for that perspective.
+
+So symmetry alone gives even chances. Uneven ones need something else, and quantum theory supplies it. In quantum theory, answers are *directions*, and answers that exclude each other are at right angles. Add one assumption, **H2**: how common an answer is does not depend on what else is asked with it.
+
+**Theorem (T21).** Under these conditions, what a perspective has settled fixes the chance of every other answer. The chance is the square of the cosine of the angle between them.
+
+This is the quantum rule for probabilities, and it rests on a theorem by Gleason (1957). A 70% chance is an angle of 33.2° between what has been settled and what is asked. In a [test](../foundations/experiments.md) of all polynomial rules up to degree eight, only the quantum family survived. Simply counting outcomes fails: the chance of the same answer falls from 50% to 9% when the *other* answer is divided more finely.
+
+### 7.6 Why questions behave like directions
+
+The last theorem takes the geometry from quantum theory. Some of it can be derived.
+
+**Theorem (T22).** Take the smallest kind of system, in which one question can be settled at a time. Suppose that no consistent question is left out, and that no settled state is favoured over any other. Then the possible states form a ball. Opposite answers are opposite points on its surface, and the chance of an answer is fixed by the angle between it and what has been settled.
+
+*Idea of the proof.* Balance puts every settled state at the same distance from the centre. Completeness means that every state on the boundary has settled some question, so there are no flat sides or gaps. A body whose whole boundary is at one distance from the centre is a ball. ∎
+
+**So for one distinction, the quantum chances follow from completeness and balance**, without H2.
+
+The theorem does not say how many dimensions the ball has. An ordinary coin is a ball of dimension one. A quantum distinction has three. Two more hypotheses explain the number. **H3:** everything about a pair shows in the answers of its parts. **H4:** no separation is final, so two parts can always be gradually joined.
+
+**Theorem (T23).** If H3 and H4 hold, and each ball can be turned freely, the dimension is three, and the joinings are those of quantum theory.
+
+The general theorem is by Masanes and colleagues (2014). A [calculation](../foundations/experiments.md) for one to six dimensions shows why it is true. There are always two mirror kinds of joining: the first part steers the second, or the second steers the first. Either kind alone leads to impossible negative chances. Only in three dimensions can the two be combined, and only in equal measure. **Two distinctions can be joined only if each steers the other equally.**
+
+This covers one and two distinctions, not the whole of physics. H3 and H4 are hypotheses. The three dimensions are those of a space of answers, and nothing here shows that they explain the three dimensions of space.
+
+Three things are still assumed: H3 and H4, H2 for larger systems, and the link between a share and what it is reasonable to expect. The last is the standard objection to any view in which every outcome occurs (Hemmo & Pitowsky, 2007), and it has not been answered here.
+
+---
+
+## 8. What the model does not explain
+
+- **Consciousness itself.** Placing consciousness first avoids having to derive it from matter. It does not explain why experience has the particular qualities it has, such as the look of red (O4).
+- **Probability.** An event with a 70% chance keeps occurring about 70% of the time. For one distinction, the model fixes each chance (T22). For larger systems it needs H2, H3 and H4 (T21, T23). It does not explain why shares should guide expectation (O1).
+- **Quantum theory itself.** The model is compatible with the quantum example in section 8.1, and T22 and T23 derive part of its structure. It does not yet reach many distinctions, or space, time and energy. It is a skeleton, not physics (O5). The first edition claimed to dissolve the measurement problem. That claim is withdrawn.
+- **Its rivals.** A physicalist could accept every theorem here and reject axiom 1. The model does not decide between them (O6).
+
+The closest existing view is probably Miri Albahari's perennial idealism (2019), in which a consciousness without perspective is the ground of all subjects. Kastrup (2018) also begins from one consciousness, and explains individual minds as dissociated parts of it. What this paper adds is a formal model, and the use of completeness to explain why there are many perspectives. Whether that combination is new has not been established (O7).
+
+### 8.1 Why facts belong to perspectives
+
+An earlier version of this model gave every question a definite answer on every path. Quantum theory rules that out. Bell (1964) and Kochen and Specker (1967) gave the first proofs. A later one is very short:
+
+**Theorem (T18).** Nine yes/no questions can be arranged in a square, with a rule for each row and column, so that no set of nine answers satisfies all six rules.
+
+Quantum theory contains such a square (Mermin, 1990). All 512 answer sheets were also checked by computer, and none works. There are three ways out:
+
+| Way out | Cost | Fit with this framework |
+|---|---|---|
+| Hidden answers exist, but depend on what else is asked (as in Bohm's theory) | Distant things are linked instantly, or choices are fixed in advance | Poor: distinction would only uncover what was already separate |
+| Only one outcome becomes real | Something must select it | Poor: it breaks the balance of the whole (T9) |
+| **Every outcome is lived, each for its own perspective** | Facts are relative to perspectives | **Good: it follows from C2** |
+
+This paper takes the third way. It is close to the views of Everett (1957) and Rovelli (1996). Experiments have not decided between the three, so this is a choice and not a result.
+
+The price should be stated plainly. Bong and colleagues (2020) proved that, if quantum theory applies to observers, at least one of three beliefs is false: that measurement choices are free, that influences are local, or that observed events are the same for everyone. This framework gives up the last.
+
+With that choice, the central results hold: only the perspective that settles nothing includes everything (T1), only that perspective is balanced (T2), the whole averages to zero (T10), and everything outside a perspective is its inverse (T15). They were [checked](../foundations/check_worlds.py) on the square and on 300 random systems.
+
+The choice could turn out to be wrong. If experiments showed that quantum theory stops at some scale, and that one outcome is really selected there, this part of the framework would fail.
+
+### 8.2 How strong are the links to other fields?
+
+The first edition listed ten correspondences and said that they matched "precisely". They are analogies, of different strength:
+
+| Field | Closest idea in the model | How far it holds |
+|---|---|---|
+| Laws of Form | Unmarked state and first distinction | Close: both formalise distinction |
+| Particle physics | All vacua together keep the symmetry (T9) | Good: the same argument about symmetry |
+| Quantum cosmology | A timeless whole with time inside it (C5) | Suggestive |
+| Hegel | Undetermined being and nothing coincide (T1) | Suggestive: Hegel's method is different |
+| Kashmir Shaivism | One consciousness appearing as many (C3) | Close in content; not formal |
+| Nāgārjuna | Nothing stands alone | Partial: Nāgārjuna accepts no ultimate ground |
+| Integrated Information Theory | None | It ties consciousness to physical structure, and is a rival |
+
+---
+
+## 9. What changed from the first edition
+
+| First edition | Now |
+|---|---|
+| Awareness is a function *D: U → S* | Separation is a step to a more limited perspective |
+| Every distinction creates an inverse | There are three kinds of opposite. In a balanced whole, remainder and inverse coincide |
+| The world is your inverse | True in a balanced whole, in total (T15, C11) |
+| "Everything is nothing" is a true contradiction | It is a consistent theorem (T1) |
+| Lawvere's theorem proves pure awareness | It shows a limit on separated selves (T7) |
+| Brouwer's theorem supports the thesis | Removed: not relevant |
+| The empty category represents nothingness | Removed: it represents absence, which is not what "nothing" means here |
+| The measurement problem is dissolved | Withdrawn. The series takes one known position on it: every outcome is lived |
+| One world is given to all | A shared world is a web of meetings (T5, T19) |
+| Convergence across fields is the strongest evidence | Analogies suggest where to look; they are not evidence |
+
+---
+
+## 10. Conclusion
+
+The idea of a complete, undivided state that appears as endless perspectives can be stated precisely and without contradiction. In the model, the state that sets nothing apart is the one that includes everything. To distinguish is to limit. The whole can be divided without end and without loss, and its balance is never broken.
+
+These are results about a model. Whether the model describes reality depends on the axioms, above all the first. What the mathematics shows is that the idea is coherent, and exactly where it still has work to do.
 
 ---
 
 ## References
 
-- Brouwer, L.E.J. "Uber Abbildung von Mannigfaltigkeiten." *Mathematische Annalen* 71.1 (1911): 97–115.
-- Chalmers, D.J. "Facing Up to the Problem of Consciousness." *Journal of Consciousness Studies* 2.3 (1995): 200–219.
-- Eilenberg, S. & Mac Lane, S. "General Theory of Natural Equivalences." *Transactions of the American Mathematical Society* 58.2 (1945): 231–294.
-- Garfield, J.L. *The Fundamental Wisdom of the Middle Way*. Oxford, 1995.
-- Hegel, G.W.F. *Science of Logic* (1812). Trans. A.V. Miller. Allen & Unwin, 1969.
-- Heidegger, M. "What is Metaphysics?" (1929). In *Pathmarks*. Cambridge, 1998.
-- Lawvere, F.W. "Diagonal Arguments and Cartesian Closed Categories." In *Category Theory, Homology Theory and their Applications II*. Springer, 1969.
-- Mac Lane, S. *Categories for the Working Mathematician*. Springer, 1971.
-- Priest, G. "The Logic of Paradox." *Journal of Philosophical Logic* 8.1 (1979): 219–241.
-- Priest, G. *In Contradiction*. 2nd ed. Oxford University Press, 2006.
-- Priest, G. "The Logic of the Catuskoti." *Comparative Philosophy* 1.2 (2010): 24–54.
-- Robinson, R.H. "Some Logical Aspects of Nagarjuna's System." *Philosophy East and West* 6.4 (1957): 291–308.
-- Sartre, J.-P. *Being and Nothingness* (1943). Trans. H.E. Barnes. Washington Square Press, 1956.
-- Spencer-Brown, G. *Laws of Form*. Allen & Unwin, 1969.
-- Tononi, G. "Consciousness as Integrated Information." *Biological Bulletin* 215.3 (2008): 216–242.
-- Wheeler, J.A. "Law Without Law." In *Quantum Theory and Measurement*. Princeton, 1983.
+- Abramsky, S., & Brandenburger, A. (2011). The sheaf-theoretic structure of non-locality and contextuality. *New Journal of Physics*, 13, 113036.
+- Albahari, M. (2019). Perennial idealism: a mystical solution to the mind-body problem. *Philosophers' Imprint*, 19(44).
+- Bell, J. S. (1964). On the Einstein Podolsky Rosen paradox. *Physics*, 1(3), 195–200.
+- Bong, K.-W., et al. (2020). A strong no-go theorem on the Wigner's friend paradox. *Nature Physics*, 16, 1199–1205.
+- Everett, H. (1957). "Relative state" formulation of quantum mechanics. *Reviews of Modern Physics*, 29, 454–462.
+- Gleason, A. M. (1957). Measures on the closed subspaces of a Hilbert space. *Journal of Mathematics and Mechanics*, 6, 885–893.
+- Hemmo, M., & Pitowsky, I. (2007). Quantum probability and many worlds. *Studies in History and Philosophy of Modern Physics*, 38, 333–350.
+- Kastrup, B. (2018). The universe in consciousness. *Journal of Consciousness Studies*, 25(5–6), 125–155.
+- Kochen, S., & Specker, E. P. (1967). The problem of hidden variables in quantum mechanics. *Journal of Mathematics and Mechanics*, 17(1), 59–87.
+- Lawvere, F. W. (1969). Diagonal arguments and cartesian closed categories. In *Category Theory, Homology Theory and their Applications II*. Springer.
+- Lovejoy, A. O. (1936). *The Great Chain of Being*. Harvard University Press.
+- Masanes, Ll., Müller, M. P., Pérez-García, D., & Augusiak, R. (2014). Entanglement and the three-dimensionality of the Bloch ball. *Journal of Mathematical Physics*, 55, 122203. [arXiv:1111.4060](https://arxiv.org/abs/1111.4060)
+- Mermin, N. D. (1990). Simple unified form for the major no-hidden-variables theorems. *Physical Review Letters*, 65, 3373–3376.
+- Müller, M. P. (2020). Law without law: from observer states to physics via algorithmic information theory. *Quantum*, 4, 301. [arXiv:1712.01826](https://arxiv.org/abs/1712.01826)
+- Priest, G. (2010). The logic of the catuskoti. *Comparative Philosophy*, 1(2), 24–54.
+- Rovelli, C. (1996). Relational quantum mechanics. *International Journal of Theoretical Physics*, 35, 1637–1678.
+- Solomonoff, R. J. (1964). A formal theory of inductive inference. *Information and Control*, 7, 1–22 and 224–254.
+- Spencer-Brown, G. (1969; 1979 edition). *Laws of Form*. Allen & Unwin; E. P. Dutton.
+- Varela, F. J. (1975). A calculus for self-reference. *International Journal of General Systems*, 2(1), 5–24.
+- Zurek, W. H. (2009). Quantum Darwinism. *Nature Physics*, 5, 181–188.
 
 ---
 
-*David Celekli, with AI-assisted research and synthesis. February 2026.*
-*Part of the series: Nothingness as Generative Ground.*
+*David Celekli, with AI-assisted research and synthesis. First edition February 2026; revised December 2026.*

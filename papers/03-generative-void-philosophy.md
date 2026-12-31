@@ -1,237 +1,288 @@
-# The Generative Void: 2,500 Years of Philosophy on Nothingness and Awareness
+# Fullness and Emptiness: Traditions of the Undivided
 
 **David Celekli**
 *With AI-assisted research and synthesis*
 
-*Paper 3 of 4 in the series "Nothingness as Generative Ground"*
+*Paper 3 of 4 in the series "The Complete State". Previously titled "The Generative Void".*
 
 ---
 
-> *"If the soundbox is stuffed full of anything, no music." — Rumi*
+> "That is full, this is full. From fullness, fullness proceeds."
+> Invocation of the *Isha Upanishad*; also *Brihadaranyaka Upanishad* 5.1.1
 
 ---
 
 ## Abstract
 
-This paper traces the philosophical investigation of generative nothingness across twenty-five centuries and two hemispheres — from Anaximander's indeterminate *apeiron* and Plato's receptive *khora*, through Eckhart's divine nothingness and Hegel's dialectical identity of Being and Nothing, to Heidegger's productive *Nichts* and Sartre's consciousness-as-nothingness; and from Nagarjuna's *sunyata* (emptiness as dependent origination), through Zen's *mu*, Laozi's functional *wu*, Sankara's quality-less Brahman, and Rumi's self-emptying *fana*, to the Kyoto School's synthesis in Nishida's *zettai mu* (absolute nothingness as consciousness itself). We demonstrate that across these radically different traditions — using different languages, methods, and metaphysical commitments — a shared structural insight emerges: the ground of phenomenal reality is not itself a phenomenon. Nothingness, in every case, is not absence but the enabling condition for all presence. Where the traditions differ is in the ontological character of this ground (non-substantialist, theistic, Absolute, impersonal), and these differences are genuine and must not be collapsed. But the structural convergence — that awareness stands in an intimate, constitutive relation to a generative void — constitutes evidence that this is not a culturally relative projection but a feature of reality encountered independently from multiple directions.
+Philosophers and contemplatives in many cultures have written about a reality that comes before every division. The first edition of this paper treated them as describing one thing under many names. They were not. This edition sorts them into five types: fullness, emptiness as relation, emptiness as receptivity, negation as method, and irreducible duality. The framework of this series is a *fullness* view: the ultimate is complete, undivided and conscious. Its closest relatives are Kashmir Shaivism and Advaita Vedānta, with important links to Nicholas of Cusa, Spinoza and Schelling. Some traditions disagree with it directly, above all Nāgārjuna's Buddhism and Sāṃkhya, and their objections are set out here. The paper also asks how far these traditions developed independently, and compares their answers to one question: why does the one appear as many?
 
-We further identify a previously underemphasized structural principle: *creation as complementary separation* — the insight that every act of determination simultaneously generates a thing and its inverse, and that self and world arise as complementary halves of an undivided whole.
-
-**Keywords:** nothingness, apeiron, sunyata, wu, khora, Hegel, Heidegger, Sartre, Nagarjuna, Zen, Taoism, Advaita Vedanta, Sufism, Kyoto School, apophatic theology, separation principle, Fichte, Spinoza, Yin-Yang, Samkhya, Kashmir Shaivism
+**Keywords:** nonduality, fullness, emptiness, śūnyatā, Kashmir Shaivism, Advaita Vedānta, Sāṃkhya, Nicholas of Cusa, Spinoza, Schelling, plenitude, comparative philosophy
 
 ---
 
-## Part I: The Western Tradition
+## 1. Introduction
 
-### 1. The Pre-Socratics
+It is tempting to line up the *apeiron* of Anaximander, the *śūnyatā* of Nāgārjuna and the *wu* of Laozi, and to say that all of them mean "the void". The first edition did that. It then treated the agreement as evidence.
 
-Western philosophy's engagement with nothingness begins with its first thinkers.
+Two things are wrong with that approach. The words do not mean the same thing. And many of these traditions influenced one another, so agreement between them is not always independent.
 
-**Anaximander of Miletus** (c. 610–546 BCE) proposed the *apeiron* — the boundless, indefinite, indeterminate — as the *arche* (origin) of all things. The *apeiron* is not any particular element (not water, not fire, not air) but the indeterminate source from which all determinate things emerge and to which they return: "things make reparation to one another for their injustice according to the ordinance of time" (DK 12 B1; Internet Encyclopedia of Philosophy, "Anaximander"). This is the first Western articulation of a generative void: that which has no particular nature but gives rise to all particular natures.
+This edition therefore begins with the differences.
 
-**Heraclitus of Ephesus** (c. 535–475 BCE) insisted that reality is constituted by the dynamic tension between opposites: "The road up and the road down is one and the same" (DK 22 B60). His *Logos* — the rational structure governing all flux — is itself invisible and imperceptible, known only through its effects. It is the relational structure *between* things, the invisible pattern that makes all visible change intelligible (Stanford Encyclopedia of Philosophy, "Heraclitus").
+### The position being compared
 
-**Parmenides of Elea** (c. 515–450 BCE) established the prohibition that would dominate Western metaphysics: "It is necessary to say and to think that what-is is; for it is to be, but nothing is not" (Fragment B6). Yet Parmenides, by defining Being through absolute opposition to non-being, implicitly granted nothingness the power to define the most fundamental category of all.
+This series holds that the complete state is pure consciousness: infinite, balanced and undivided. It can be called *nothing* because no thing is set apart in it, and *everything* because nothing is left out. Limited perspectives exist because a complete state could not lack them. The definitions and axioms are in [Foundations](../foundations/core.md), and codes in brackets refer to it.
 
-**Spinoza** (1632–1677) articulated the principle that would become central to subsequent German Idealism: *Omnis determinatio est negatio* — "All determination is negation" (Letter 50 to Jarig Jelles, 1674; elaborated by Hegel in the *Science of Logic*). To determine something — to define it, to give it boundaries — is to negate everything it is not. To say "this is an apple" is simultaneously to say "this is not everything-that-is-not-an-apple." Every positive assertion carries within it the shadow of its negation. Spinoza thus identifies the structural logic of the Separation Principle: determination is the act of separating something from its inverse, and both are born in the same stroke.
+### Five types
 
-**The Atomists** — Leucippus and Democritus — broke Parmenides' prohibition by asserting the reality of the void (*kenon*). Atoms move, combine, and form the visible world *only because empty space exists between them*. "The full and the void are the material causes of things" (Aristotle, *Metaphysics* 985b). The void is not merely permitted but necessary: without it, nothing moves, nothing changes, nothing arises.
+| Type | What is ultimate | Main examples |
+|---|---|---|
+| **Fullness** | One complete, undivided reality | Advaita Vedānta, Kashmir Shaivism, Cusa, Spinoza, Schelling |
+| **Emptiness as relation** | Nothing. Things exist only through one another | Nāgārjuna |
+| **Emptiness as receptivity** | An openness in which things appear | Plato's *khôra*, Taoist *wu*, Nishida's "place" |
+| **Negation as method** | Something beyond every description | Pseudo-Dionysius, Eckhart, *neti neti* |
+| **Irreducible duality** | Two principles that were never one | Sāṃkhya |
 
-### 2. Plato's Khora
-
-In the *Timaeus* (c. 360 BCE), Plato introduces *khora* — a "third kind" alongside Being and Becoming: "the receptacle of all becoming — its wetnurse, as it were" (*Timaeus* 49a). Khora is "invisible and formless, all-embracing, possessed in a most puzzling way of intelligibility, yet very hard to grasp" (*Timaeus* 51a–b). It is the space or room for something to exist in — a featureless receptivity that receives all forms without being any form itself. Derrida's reading extends the analysis: khora is "neither this nor that, at times both this and that" — a non-concept that "gives place" to being without participating in ontology (*Khora*, 1993).
-
-### 3. Medieval Mysticism: The Divine Nothing
-
-**Pseudo-Dionysius the Areopagite** (c. 500 CE) describes God through systematic negation — the *via negativa*: "not soul or mind... not darkness, not light, not error, not truth" (*The Mystical Theology*, Chapter 5). This is not atheism but *hyper-theism*: God transcends every category, including the categories of being and non-being.
-
-**Meister Eckhart** (c. 1260–1328) pushed further: "in order to understand God as the true ground of Being, God cannot himself have being. Rather, God must first and foremost be a 'nothing' — i.e., a no(n)-thing" (Stanford Encyclopedia of Philosophy). His *Gelassenheit* (releasement) describes the practice of emptying so the "ground" of the soul — identical with God's ground — may be revealed. The divine nothingness is not deficiency but superabundance.
-
-**Nicholas of Cusa** (1401–1464) articulated the *coincidentia oppositorum*: in the infinite, the maximum and minimum coincide. "Learned ignorance teaches us that God, who is the maximum and the minimum, transcends all opposition" (*De Docta Ignorantia*, 1440). Finite knowledge must empty itself to approach the infinite.
-
-### 4. Modern Philosophy: Consciousness in the Void
-
-**Descartes** (1596–1650) enacted the thesis structurally. The *cogito* emerges from systematic annihilation of all certainty. When everything has been doubted — the world, the body, mathematics — what remains is the act of doubting: *cogito ergo sum*. Consciousness discovers itself precisely in the void of universal negation.
-
-**Hegel** (1770–1831) demonstrates in the *Science of Logic* (1812) that pure Being — "indeterminate, immediate, equal only to itself" — is logically indistinguishable from pure Nothing: "There is nothing to be intuited in it... It is just this empty intuiting itself." The truth is neither Being nor Nothing taken separately but their restless movement into each other — *Becoming*. This is not temporal but logical: Being and Nothing are internally related such that neither can be thought without passing into the other.
-
-**Heidegger** (1889–1976), in "What is Metaphysics?" (1929), asks whether we can encounter Nothing directly. The answer comes through *Angst* (anxiety), which differs from fear in having no determinate object. In anxiety, beings as a whole slip away, and what remains is Nothing itself: "*Das Nichts selbst nichtet*" — "The Nothing itself nihilates." This is phenomenological report, not logical absurdity. The Nothing is the *ground* against which beings appear. Without it, there is no "standing out" — no ek-sistence.
-
-**Sartre** (1905–1980), in *Being and Nothingness* (1943), identifies consciousness (*pour-soi*) with nothingness itself: "Consciousness is not a thing, it is a Nothing... a hole of being at the heart of Being." Because consciousness is no-thing, it is free — "condemned to be free." The nothingness of consciousness is what allows awareness to orient itself toward anything at all.
-
-### 4.5 Fichte and Schelling: The I and the Not-I
-
-**Johann Gottlieb Fichte** (1762–1814), in the *Wissenschaftslehre* (Science of Knowledge, 1794), placed the Separation Principle at the very foundation of philosophy. His three foundational principles are:
-
-1. *The I posits itself* — consciousness asserts its own existence.
-2. *The I posits the Not-I* — in the same act, consciousness posits everything that it is not. The world.
-3. *The I and Not-I mutually limit each other within the Absolute I* — self and world are complementary, born together, contained within the whole.
-
-Fichte's insight is precisely the Separation Principle applied to consciousness: to create a self is simultaneously to create a world. The "I" and the "Not-I" are inverse complements — together they exhaust the Absolute. Neither can exist without the other. The world is not an independent reality that the self discovers; it is the self's own inverse, generated in the same act of self-positing.
-
-**Friedrich Schelling** (1775–1854) extended Fichte's analysis in the *System of Transcendental Idealism* (1800). For Schelling, the Absolute is the "identity of identity and difference" — the undifferentiated ground that *separates itself* into subject and object, mind and nature. These are not two substances but two poles of a single reality, complementary aspects of a self-differentiating whole. Nature is "visible Spirit"; Spirit is "invisible Nature." Together they reconstitute the Absolute — the zero from which they separated.
-
-**Husserl's** *epoché* — the bracketing of assumptions about the world's existence — is the methodological enactment of generative emptiness. **Merleau-Ponty's** "tacit cogito" functions as pre-reflective subjectivity — no-thing, yet the ground of all experience. **Wittgenstein's** final proposition — "Whereof one cannot speak, thereof one must be silent" — points to a constitutive void at the boundary of language. **Derrida's** *différance* names the productive nothingness between signs that generates meaning through deferral.
+A tradition can belong to more than one type. Advaita, for example, uses negation as a method and holds a fullness view.
 
 ---
 
-## Part II: The Eastern Traditions
+## Part I: Traditions of fullness
 
-### 5. Nagarjuna and Madhyamaka Buddhism
+## 2. Kashmir Shaivism
 
-Nagarjuna (c. 150–250 CE) developed the most rigorous philosophical treatment of emptiness in any tradition. His *Mulamadhyamakakarika* demonstrates that all phenomena lack *svabhava* (inherent, independent self-nature). Everything arises in dependence on conditions — *pratityasamutpada* (dependent origination) — and this dependence IS emptiness: "Whatever is dependently arisen, that is explained to be emptiness. That, being a dependent designation, is itself the middle way" (MMK 24.18; Garfield, 1995).
+This is the closest tradition to the present framework. Its "Recognition" school was developed by Utpaladeva and Abhinavagupta in Kashmir in the tenth and early eleventh centuries (Dyczkowski, 1987; Lawrence, 2005).
 
-The *Heart Sutra* crystallizes: "Form is emptiness, emptiness is form." Emptiness is not void. It is the *way things are*: dependently originated, lacking independent self-existence. "Thanks to emptiness, everything is possible" — because if anything possessed fixed being, it could never change, relate, or give rise to anything new. It is precisely emptiness that functions as the container allowing all phenomena to arise.
+It teaches that there is one consciousness, called Śiva. The world is not separate from it and is not an illusion. It is consciousness freely appearing to itself as many. The power by which it does so is called Śakti, which is not a second thing. The two are as inseparable as fire and heat.
 
-Crucially, emptiness is itself empty (MMK 22:11). Sunyata does not reify itself into a metaphysical ground. This is what distinguishes Madhyamaka from Advaita Vedanta: there is no ultimate Being underlying appearances. There is only the dependent arising of appearances, all the way down.
+Liberation is *recognition*: a limited self sees that it was never anything other than that one consciousness.
 
-### 6. Zen Buddhism: Direct Encounter
+Three points match this series closely:
 
-Zen transmits this insight through direct experience. The foundational koan — Case 1 of the *Mumonkan* — presents Zhaozhou's *Mu* ("No/Nothing") as a response that exhausts conceptual grasping. Shunryu Suzuki: "In the beginner's mind there are many possibilities, but in the expert's there are few." And: "Nothingness is always there, and from it everything appears" (*Zen Mind, Beginner's Mind*, 1970).
+- Consciousness comes first (A1).
+- Separation is an appearance within it, and does not divide it (D10).
+- What changes in awakening is recognition, not reality (D18).
 
-Dogen Zenji (1200–1253) develops *uji* (Being-Time): "Mountains are time and seas are time... the 'right now' of a certain time is all of time" — collapsing the distinction between temporal emptiness and temporal fullness.
+There is one important difference. For these thinkers, consciousness appears as many out of its own *freedom*. In this series, it does so because *completeness requires it* (C3). The first is closer to an act, and the second is closer to a logical necessity.
 
-### 7. Taoism: The Usefulness of What Is Not
+## 3. Advaita Vedānta
 
-The *Tao Te Ching* opens at the threshold of language: "The Tao that can be told is not the eternal Tao" (Chapter 1). Chapter 2 states the structural principle: "Being and non-being produce each other." Chapter 11 provides the most concrete illustration in the world's philosophical literature: "Thirty spokes share the wheel's hub; it is the center hole that makes it useful. Shape clay into a vessel; it is the space within that makes it useful." Chapter 40: "All things come from being. And being comes from non-being (*wu*)."
+For Śaṅkara, the ultimate reality is Brahman: consciousness, one without a second. The many things of the world do not have the same reality. In a favourite image, a rope is mistaken for a snake in poor light. When the light improves, only the rope is there, and it was never anything else.
 
-The *Zhuangzi* develops *xinzhai* (heart-fasting): "The Way gathers in emptiness alone. Emptiness is the fasting of the heart" (Fraser, 2008). This is consciousness-as-emptiness: awareness characterized by its receptive capacity to "wait for all things."
+The *Māṇḍūkya Upanishad* describes a "fourth" that is present through waking, dreaming and deep sleep. It is reached by negation: not this, not this.
 
-### 7.5 Yin and Yang: The Archetype of Complementary Separation
+Agreement with this series is strong: the whole is undivided consciousness, and it is never actually split. The difference concerns the many. In Advaita, multiplicity is something to be seen through. In this series, every perspective is a real part of what completeness means.
 
-The Taoist concept of Yin and Yang is perhaps the most explicit cultural expression of the Separation Principle. The *Taijitu* (the Yin-Yang symbol) depicts the primal unity (*Wuji*, the empty circle) differentiating into two complementary halves — dark and light, receptive and active, yielding and firm. Crucially:
+### Fullness in the Upanishads
 
-- Yin and Yang arise *together* from the undifferentiated *Wuji*. Neither precedes the other.
-- Each contains the seed of the other (the dots in the symbol).
-- Together they reconstitute the whole (*Taiji*).
-- They are not opposites in conflict but *complements in harmony*.
+The invocation at the head of this paper says that when fullness is taken from fullness, fullness remains. The word is *pūrṇa*, which means full or complete.
 
-The *Yijing* (*I Ching*, c. 9th century BCE) formalizes this through 64 hexagrams, each composed of broken (Yin) and unbroken (Yang) lines. Every hexagram contains its inverse — its complement when all lines are reversed. The entire system is a map of complementary separation.
+The formal model has a similar result. The whole can be divided without end, and what is open to each part is as rich as the whole (T6). The verse is not a theorem, and the theorem does not prove the verse. But the idea is recognisably related.
 
-### 8. Advaita Vedanta: The Unobjectifiable Ground
+## 4. Western relatives
 
-In Sankara's Advaita Vedanta, ultimate reality (Brahman) is *nirguna* — without qualities. It is described through *neti neti* ("not this, not this"). The *Mandukya Upanishad* identifies *turiya* — the "fourth state" of consciousness, ground of waking, dreaming, and deep sleep — as "not inwardly cognitive, not outwardly cognitive, not both-ways cognitive" (verse 7). Pure consciousness can never become an object of knowledge. It is the unobjectifiable ground of all objectification.
+**Anaximander** (sixth century BCE) taught that all things come from the *apeiron*, the boundless or indefinite. It is not any particular thing, and particular things arise from it by separating out. It is an early relative of the undivided state, though nothing suggests that he took it to be conscious.
 
-### 8.5 Samkhya: Purusha and Prakriti
+**Nicholas of Cusa** (1401–1464) argued that opposites coincide in the infinite. God is both the greatest and the least, because nothing stands outside God to be compared with. This is very close to the claim that everything and nothing are one state (T1).
 
-The Samkhya school of Hindu philosophy (attributed to Kapila, c. 4th century BCE; systematized in the *Samkhya Karika* of Ishvarakrishna, c. 350 CE) presents the most explicit dualistic expression of the Separation Principle in Indian thought. Reality consists of two complementary principles:
+**Spinoza** (1632–1677) wrote in a letter that determination is negation: to be a particular thing is to be limited. That is the clearest precedent for the central principle of this series, that to distinguish is to limit (T4). In the *Ethics* he also argued that infinitely many things must follow from God's nature (Part I, Proposition 16). For Spinoza, however, thought is only one of God's attributes. The ultimate is not simply consciousness.
 
-- **Purusha** — pure consciousness, the witness, the knower, passive and unchanging.
-- **Prakriti** — nature, the known, active and ever-changing.
+**Leibniz** (1646–1716) gave a famous image of many perspectives on one reality. A single town looks different from every side, and in the same way each mind mirrors the one universe from its own point of view (*Monadology*, §57). Unlike this series, he held that the minds are truly separate substances. There is a second difference. For Leibniz there is one town. In this series there need not be a single view that contains all the others: the shared world is a web of meetings (T19).
 
-Creation occurs when Purusha and Prakriti — which together constitute the undifferentiated whole — *separate*. Purusha "looks upon" Prakriti, and this act of observation sets Prakriti into motion, generating the manifest world. Liberation (*moksha*) is the recognition that Purusha and Prakriti are complementary — and that their apparent separation is the mechanism of manifestation, not a fundamental fracture.
+**Fichte** (1762–1814) argued that a self becomes definite only by being limited by what is not itself. Self and not-self arise together. This supports the definition of self and world as parts of one path (D14, D15). The first edition took him to mean that the world is the self's inverse. That goes beyond what he said. For Fichte, the relation is one of mutual *limitation*. This series does hold that the world is the self's inverse in a balanced whole (C11), but that is its own claim and not Fichte's.
 
-### 8.6 Kashmir Shaivism: Shiva and Shakti
+**Schelling** (1775–1854), in his philosophy of identity, described an absolute in which subject and object are not yet distinguished. This is close to the undivided state.
 
-Kashmir Shaivism (c. 9th century CE; Abhinavagupta's *Tantraloka*) offers the most sophisticated non-dual treatment of complementary separation in Indian philosophy. The Absolute (*Paramashiva*) is undifferentiated consciousness. It *separates itself* into:
+**Hegel** (1770–1831) began his *Science of Logic* with pure being, which has no determination at all and is therefore indistinguishable from pure nothing. That step resembles T1. But Hegel rejected the idea of an absolute in which all difference simply vanishes. For him, truth lies in the development through differences.
 
-- **Shiva** — the static principle of awareness, the witness.
-- **Shakti** — the dynamic principle of creative power, the witnessed.
+## 5. Jewish and Islamic mysticism
 
-This is not a fall or an error but a *creative act* — the universe is Paramashiva's self-expression through self-differentiation. Crucially, Shiva and Shakti are never truly separate. They are described as inseparable, "like fire and its heat." Together they are the Absolute. The world is not illusion (*maya* in the Advaita sense) but the Absolute's own creative self-separation — and recognition of this is liberation.
+**Kabbalah** speaks of *Ein Sof*, "without end", the infinite before any attribute. In the teaching of Isaac Luria in the sixteenth century, the infinite contracts (*tzimtzum*) to make room for a world. Creation is therefore a *limitation* of fullness, not an addition to emptiness. That is close to the principle that separation limits.
 
-### 9. Sufi Mysticism: The Fullness of Emptying
-
-*Fana* (annihilation) and *baqa* (subsistence): the passing away of human consciousness in the divine (Encyclopaedia Iranica). Rumi: "We are lutes, no more, no less. If the soundbox is stuffed full of anything, no music." And: "Emptiness brings peace to your loving. Everything else, disease." Ibn Arabi's *barzakh* (isthmus): all created reality exists "between Being and nonexistence" — "each thing is simultaneously an image of Being and an image of nothingness" (Stanford Encyclopedia of Philosophy, "Ibn Arabi").
-
-### 9.5 The Hermetic Tradition: Microcosm and Macrocosm
-
-The Hermetic axiom *"As above, so below; as below, so above"* (from the *Emerald Tablet*, attributed to Hermes Trismegistus) expresses a version of the Separation Principle: the individual (microcosm) and the cosmos (macrocosm) are complementary reflections of each other. The human being is not separate from the universe but its concentrated inverse — a miniature whole reflecting the greater whole. Together, microcosm and macrocosm reconstitute the All.
-
-### 10. The Kyoto School: East Meets West
-
-Nishida Kitaro (1870–1945) developed *basho* (place) or *zettai mu* (absolute nothingness): "an unobjectifiable reality transcending both being and nonbeing" that is "the 'place' of all objectification and predication" — and "this was none other than the self or consciousness" (Stanford Encyclopedia of Philosophy, "Nishida Kitaro"). Nishitani Keiji (1900–1990) distinguished nihilistic *nihility* from *sunyata*: "the self-emptying emptiness that allows things to become manifest in their own 'suchness'" (*Religion and Nothingness*, 1982).
+**Ibn ʿArabī** (1165–1240) held that there is one Being, and that all things are its self-disclosures. He placed the created world between being and non-being. Sufis also speak of *fanāʾ*, the passing away of the self, and *baqāʾ*, what remains afterwards. In most Sufi thought, a personal God remains central, which this framework does not assume.
 
 ---
 
-## Part III: The Structure of the Convergence
+## Part II: Traditions that disagree
 
-### 11. What Converges
+## 6. Nāgārjuna
 
-Across twenty-five centuries, in Greek, Latin, German, Sanskrit, Pali, Chinese, Japanese, Arabic, and English — using dialectical logic, phenomenological description, meditation practice, poetic image, and systematic negation — these traditions arrive at a shared structural insight:
+Nāgārjuna (around the second century CE) is often quoted as a philosopher of the void. He was arguing for something else. All things are *empty* of independent existence, because each depends on causes, parts and concepts. Emptiness and dependence are the same fact (*Mūlamadhyamakakārikā* 24.18).
 
-**The ground of phenomenal reality is not itself a phenomenon. Nothingness is not the negation of being but its enabling condition. And this condition is intimately, constitutively related to awareness.**
+Up to this point, the framework agrees: no separate thing exists on its own.
 
-The structural pattern has five features:
+But Nāgārjuna adds that emptiness is itself empty. It is not a hidden reality behind things. **He would reject axiom 1.** To say that the complete state *is* consciousness turns the ultimate into something that exists in its own right, which is the very mistake he set out to cure.
 
-1. **Indeterminacy.** The ground has no fixed qualities. (*Apeiron*, *sunyata*, *wu*, *nirguna*, *khora*, Hegel's pure Being/Nothing.)
-2. **Receptivity.** It receives all determinations without being determined by any. (*Khora*, Eckhart's "desert," *turiya*, *fana*.)
-3. **Productivity.** It generates, enables, or constitutes all that appears. (Hegel's Becoming, *pratityasamutpada*, Laozi's "being comes from non-being," Rumi's lute.)
-4. **Withdrawal.** It cannot be directly grasped, only encountered through its effects. (Heidegger's nihilating Nothing, *neti neti*, Wittgenstein's silence, the Logos known only through flux.)
-5. **Intimacy with consciousness.** In every case, the investigation leads back to awareness itself. (Descartes' *cogito* in the void, Sartre's consciousness-as-nothing, Nishida's *zettai mu* as consciousness, the contemplative traditions' meditation practices.)
-6. **Complementary separation.** Creation from the ground always produces *pairs* — thing and inverse, self and world, observer and observed — that together reconstitute the whole. (Fichte's I/Not-I, Spinoza's determination-as-negation, Yin/Yang, Purusha/Prakriti, Shiva/Shakti, Schelling's subject/object, Rumi's lute-and-silence.)
+This is the strongest philosophical objection to the framework. There are two possible replies:
 
-### 12. What Diverges
+- *The complete state is not a thing.* It has no boundary, no attributes that set it apart, and nothing outside it. It is not one more independently existing object.
+- *Experience is the one thing that cannot be only a concept.* Things may depend on being described, but describing already takes place in experience.
 
-The traditions differ on the ontological character of the ground:
+Neither reply is decisive. A follower of Nāgārjuna can answer that "consciousness" is still being treated as a foundation. The disagreement is real, and it stays open.
 
-| Tradition | Ground | Ontological Claim |
-|-----------|--------|-------------------|
-| Madhyamaka | *Sunyata* | Non-substantialist: no underlying being |
-| Vedanta | *Nirguna Brahman* | Pure being without qualities |
-| Taoism | *Wu/Tao* | Impersonal, generative non-being |
-| Sufism | *Fana/Al-Haqq* | Self-annihilation before personal God |
-| Eckhart | *Gottheit* (Godhead) | Divine superabundance beyond being |
-| Hegel | Being/Nothing | Dialectical identity resolved in Becoming |
-| Sartre | *Neant* | Consciousness as radical freedom |
-| Kyoto School | *Zettai mu* | Synthesis: absolute nothingness as consciousness |
-| Samkhya | *Purusha/Prakriti* | Complementary dualism: consciousness and nature |
-| Kashmir Shaivism | *Shiva/Shakti* | Non-dual self-separation of the Absolute |
-| Hermeticism | *As above, so below* | Microcosm mirrors macrocosm |
-| Fichte | *Ich/Nicht-Ich* | Self posits world as its own inverse |
+## 7. Sāṃkhya
 
-Buddhist *sunyata* denies ultimate being. Vedantic Brahman *is* ultimate being. Sufi *fana* presupposes a personal God. Buddhist emptiness is impersonal. Hegel resolves the opposition in dialectical logic. Sartre locates it in existential freedom. These are genuinely different metaphysical commitments and must not be collapsed into comfortable syncretism.
+Classical Sāṃkhya teaches that there are two basic realities. *Puruṣa* is consciousness, and there are many of them. *Prakṛti* is nature, which is active but unconscious. The world unfolds when the two come together. Liberation is knowing that they were always distinct, and it is described as isolation (*kaivalya*) (Īśvarakṛṣṇa, *Sāṃkhya Kārikā*; "Sankhya", *Internet Encyclopedia of Philosophy*).
 
-### 13. Why the Convergence Matters
+The first edition had this backwards. It said that the two form one whole, that separation creates the world, and that liberation is seeing their unity.
 
-The convergence matters precisely *because* the traditions diverge on so much else. When investigators using radically different methods, languages, metaphysical frameworks, and cultural assumptions arrive at the same structural insight, the most parsimonious explanation is that they are encountering a genuine feature of reality — not projecting a culturally inherited assumption.
+Sāṃkhya is therefore a **counterexample**. It is a serious contemplative tradition that investigated consciousness deeply and concluded that reality is *not* one. Any claim that contemplation always leads to unity has to account for it.
 
-The companion papers in this series show that the same structural pattern appears in physics (*Everything Sums to Zero*), mathematics (*Awareness as Symmetry-Breaking Function*), and neuroscience (*The Luminous Void*). The philosophical traditions surveyed here are neither the first nor the last to encounter it. They are, however, the most sustained and rigorous first-person investigations of it — and their testimony, accumulated across millennia, constitutes irreplaceable evidence.
+## 8. Plain absence
+
+Two early Greek positions are also different:
+
+- **The atomists** held that reality is atoms and void. Their void is empty space, an absence in the ordinary sense. The word "nothing" in this series does not mean that (D4).
+- **Parmenides** denied that nothing can exist or even be thought. If "nothing" means sheer absence, the framework can agree with him. What there is has no gaps.
+
+A modern rival comes from Graham Priest, who has argued that nothing itself is the ground of reality (Priest & Gabriel, 2022). In his account the ground is truly nothing, and paradoxical. In this series, it is complete, and the paradox disappears once the terms are defined (T1).
 
 ---
 
-## 14. Conclusion
+## Part III: Openness and method
 
-Anaximander called it *apeiron*. Plato called it *khora*. Nagarjuna called it *sunyata*. Eckhart called it the desert of the Godhead. Laozi called it *wu*. Sartre called it *neant*. Nishitani called it *zettai mu*. Rumi compared it to the hollow of a lute: "If the soundbox is stuffed full of anything, no music."
+## 9. Emptiness as receptivity
 
-What these thinkers share is not a metaphysics but a structure: the generative void that is the condition for all fullness, the nothingness that is the container for all that arises, the emptiness that — precisely because it is empty — can receive everything.
+**Plato**, in the *Timaeus*, describes *khôra*: a receptacle that takes on all forms and has none of its own.
 
-The question they bequeath is not "Which tradition got it right?" but rather: what is it about reality that makes this structural insight discoverable from so many independent directions?
+**Taoism** values what is not there. A wheel turns because its hub is hollow, and a pot is useful because of the space inside it (*Tao Te Ching*, chapter 11). The *Zhuangzi* recommends a "fasting of the heart" that makes the mind open (Fraser, 2008). The *Tao Te Ching* also says that being comes from non-being (chapter 40). In this respect it gives non-being a priority that the present framework does not.
+
+**Yin and yang** are complementary phases, and each contains the beginning of the other. In terms of the three kinds of opposite (D13), they are closest to *alternatives* that need each other. They are not inverses that cancel to zero.
+
+**Nishida Kitarō**, the founder of the Kyoto School, described an absolute nothingness that is the "place" in which all things and all opposites appear (Davis, "The Kyoto School"). This stands between receptivity and the undivided state. **Nishitani Keiji** distinguished it from nihilism: emptiness, for him, is where things show themselves as they are.
+
+These accounts share one feature with this series: the ultimate is not a thing among things. They differ about what it is. Receptivity suggests a container that waits to be filled. In this framework, nothing arrives from outside. **The complete state does not receive its contents, because it already includes them.**
+
+## 10. Negation as method
+
+**Pseudo-Dionysius** (around 500 CE) denied every name of God, including "being" and "non-being". **Meister Eckhart** (c. 1260–1328) spoke of God as a nothing, meaning no particular thing, and taught a letting-go in which the soul finds the same ground.
+
+**Zen** often uses practice and paradox in the same spirit. The answer *mu* is not a theory of emptiness. It is meant to stop the habit of looking for a theory.
+
+Negation as a method fits well here. Every description is a distinction, and every distinction leaves something out. No description can capture the whole (C8). That applies to the descriptions in this paper too.
+
+## 11. Modern approaches
+
+- **Descartes** doubted everything and found the one who doubts. This is a discovery about a thinking self, not about a void.
+- **Husserl** set aside assumptions about the world in order to describe how it appears. This is a method for studying experience.
+- **Heidegger** described anxiety as an experience in which things lose their meaning as a whole, and "the nothing" shows itself. For him it is part of how beings appear to us, not an ultimate consciousness.
+- **Sartre** called consciousness a nothingness because it is never identical with what it is conscious of. This concerns the individual mind and its freedom.
+- **Wittgenstein** drew a limit to what can be said, and left what lies beyond it in silence.
+
+Each uses "nothing" in a different sense. None of them is evidence for an undivided consciousness.
+
+## 12. The Hermetic tradition
+
+The saying "as above, so below" expresses the idea that the small resembles the large. The formal model has a precise version: in the simple case, what is open to any perspective has the same form as the whole (T6). The resemblance is in *structure*. It does not support magical influence of one on the other.
+
+---
+
+## Part IV: Comparison
+
+## 13. Why does the one appear as many?
+
+Every view that begins with one reality has to answer this question. The answers differ:
+
+| Tradition | Why the many? |
+|---|---|
+| Advaita Vedānta | Ignorance. The many are not finally real, and the question loses its point on awakening |
+| Kashmir Shaivism | Freedom. Consciousness expresses itself |
+| Neoplatonism | Overflow. What is perfect gives of itself |
+| Ibn ʿArabī and many Sufis | To be known. A traditional saying has God call Himself a hidden treasure that wished to be known |
+| Lurianic Kabbalah | Contraction. The infinite makes room |
+| Spinoza | Necessity. Infinitely many things follow from an infinite nature |
+| **This series** | **Completeness. A state that lacked limited perspectives would not be complete (C3)** |
+
+The answer given here is closest to Spinoza's, and belongs to a long line that Lovejoy (1936) named the *principle of plenitude*: whatever is possible must be real. What this series adds is to apply it to *perspectives* within one consciousness.
+
+The principle also inherits old objections. The most serious is that it includes every possible suffering. **To say that something is included is not to say that it is good, deserved or acceptable** (C10). The framework may say why suffering exists. It gives no reason to tolerate it.
+
+## 14. How independent are these traditions?
+
+If people who had never met reached the same conclusion, that would be interesting. But many of these traditions are connected:
+
+- **Neoplatonism** influenced Pseudo-Dionysius, and through him Eckhart and Cusa. It also shaped Islamic and Jewish thought.
+- **German Idealism** drew on Spinoza and on earlier mysticism.
+- **The Kyoto School** studied Zen and German philosophy together. **Heidegger** read Taoist and Zen texts in translation and knew several Japanese philosophers (Parkes, 1996).
+- **Indian schools** debated one another for centuries. Early Advaita shows Buddhist influence, and Kashmir Shaivism developed its arguments partly in reply to Buddhists.
+- **Zen** grew out of Indian Buddhism in a China shaped by Taoism.
+
+There are perhaps three broad families here, Mediterranean, Indian and Chinese, with contact between them. That is far fewer independent witnesses than a long list of names suggests.
+
+There is also a selection effect. A paper that sets out to find traditions of nonduality will find them. Sāṃkhya, Theravāda Buddhism, and the many theologies in which God and the world remain distinct are reminders of what such a list leaves out.
+
+## 15. What the comparison shows
+
+**What is shared by many, though not all:**
+
+- The ultimate is not one thing among others.
+- Concepts divide, so no concept captures it.
+- The ordinary sense of being a separate self is not the last word.
+
+**What is not shared:**
+
+- Whether there is an ultimate reality at all.
+- Whether it is consciousness.
+- Whether the many are real, unreal or something in between.
+- Whether reality is one.
+
+The first list is a reason to look more closely. It is not proof. Similar minds may produce similar ideas, whether or not the ideas are true.
+
+---
+
+## 16. Conclusion
+
+The traditions examined here do not all say the same thing. Those of fullness, above all Kashmir Shaivism, come close to the view of this series. Nāgārjuna and Sāṃkhya reject central parts of it. Others offer images and methods that can be used without agreeing about what is ultimate.
+
+The framework is stronger for being placed honestly. It belongs to a family with a long history. It takes a definite side in old arguments, and it owes answers to those on the other side.
+
+---
+
+## What changed from the first edition
+
+| First edition | Now |
+|---|---|
+| All traditions describe one generative void | Five types, with real disagreements |
+| Convergence is evidence of a feature of reality | It is a resemblance worth examining |
+| Nāgārjuna supports the thesis | He rejects axiom 1 |
+| Sāṃkhya: separation creates, unity liberates | Conjunction creates, isolation liberates |
+| Fichte: the world is the self's inverse | Self and world limit each other |
+| Yin and yang are inverse halves | They are complementary phases |
+| Spinoza among the Pre-Socratics | Moved to the modern thinkers |
+| Traditions treated as independent | Lines of influence are described |
+| Several quotations with wrong or loose attributions | Removed or paraphrased |
 
 ---
 
 ## References
 
-- Derrida, J. *Khora* (1993). In *On the Name*. Stanford, 1995.
-- Dogen Zenji. *Shobogenzo* (1231–1253). Fascicle "Uji."
-- Eckhart, Meister. *German Sermons*. Stanford Encyclopedia of Philosophy, "Meister Eckhart."
-- Fraser, C. "Psychological Emptiness in the Zhuangzi." *Asian Philosophy* 18.2 (2008): 123–147.
-- Garfield, J.L. *The Fundamental Wisdom of the Middle Way*. Oxford, 1995.
-- Hegel, G.W.F. *Science of Logic* (1812). Trans. A.V. Miller. Allen & Unwin, 1969.
-- Heidegger, M. "What is Metaphysics?" (1929). In *Pathmarks*. Cambridge, 1998.
-- Ibn Arabi. Stanford Encyclopedia of Philosophy, "Ibn Arabi."
-- Laozi. *Tao Te Ching*. Trans. D.C. Lau. Penguin, 1963.
-- Merleau-Ponty, M. *Phenomenology of Perception* (1945).
-- Nagarjuna. *Mulamadhyamakakarika*. Trans. Garfield. Oxford, 1995.
-- Nicholas of Cusa. *De Docta Ignorantia* (1440).
-- Nishitani, K. *Religion and Nothingness*. UC Press, 1982.
-- Plato. *Timaeus*. 49a, 51a–b.
+**Primary texts**
+
+- Fichte, J. G. (1794). *Science of Knowledge*. Trans. P. Heath & J. Lachs. Cambridge University Press, 1982.
+- Hegel, G. W. F. (1812). *Science of Logic*. Trans. A. V. Miller. Allen & Unwin, 1969.
+- Heidegger, M. (1929). What is metaphysics? In *Pathmarks*. Cambridge University Press, 1998.
+- Īśvarakṛṣṇa. *Sāṃkhya Kārikā*. In G. J. Larson, *Classical Sāṃkhya*. Motilal Banarsidass, 1979.
+- Laozi. *Tao Te Ching*. Trans. D. C. Lau. Penguin, 1963.
+- Leibniz, G. W. (1714). *Monadology*.
+- Nāgārjuna. *Mūlamadhyamakakārikā*. In J. L. Garfield, *The Fundamental Wisdom of the Middle Way*. Oxford University Press, 1995.
+- Nicholas of Cusa (1440). *On Learned Ignorance*.
+- Nishitani, K. (1982). *Religion and Nothingness*. University of California Press.
+- Plato. *Timaeus*.
 - Pseudo-Dionysius. *The Mystical Theology*.
-- Rumi, Jalal al-Din. *Masnavi*. Trans. Barks; Nicholson.
-- Sankara. Stanford Encyclopedia of Philosophy, "Shankara."
-- Sartre, J.-P. *Being and Nothingness* (1943). Trans. Barnes. 1956.
-- Shunryu Suzuki. *Zen Mind, Beginner's Mind* (1970).
-- Stanford Encyclopedia of Philosophy: "Heraclitus," "Parmenides," "Nishida Kitaro."
-- Internet Encyclopedia of Philosophy: "Anaximander."
-- Encyclopaedia Iranica: "Baqa wa Fana."
-- Fichte, J. G. *Wissenschaftslehre* (1794). Trans. P. Heath & J. Lachs. Cambridge, 1982.
-- Ishvarakrishna. *Samkhya Karika* (c. 350 CE). Trans. G. J. Larson. Motilal Banarsidass, 1979.
-- Schelling, F. W. J. *System of Transcendental Idealism* (1800). Trans. P. Heath. University Press of Virginia, 1978.
-- Spinoza, B. *Letters* (1674). Letter 50 to Jarig Jelles.
-- Thich Nhat Hanh. *The Other Shore*. Parallax Press, 2017.
-- Wittgenstein, L. *Tractatus Logico-Philosophicus* (1921).
+- Sartre, J.-P. (1943). *Being and Nothingness*. Trans. H. E. Barnes. Washington Square Press, 1956.
+- Schelling, F. W. J. (1800). *System of Transcendental Idealism*. Trans. P. Heath. University Press of Virginia, 1978.
+- Spinoza, B. *Ethics*; Letter 50 to Jarig Jelles (1674).
+
+**Secondary sources**
+
+- Davis, B. W. The Kyoto School. *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/kyoto-school)
+- Dyczkowski, M. S. G. (1987). *The Doctrine of Vibration*. State University of New York Press.
+- Fraser, C. (2008). Psychological emptiness in the Zhuangzi. *Asian Philosophy*, 18(2), 123–147.
+- Lawrence, D. P. (2005). Kashmiri Shaiva philosophy. *Internet Encyclopedia of Philosophy*. [iep.utm.edu](https://iep.utm.edu/kashmiri)
+- Lovejoy, A. O. (1936). *The Great Chain of Being*. Harvard University Press.
+- Parkes, G. (1996). Rising sun over Black Forest: Heidegger's Japanese connections. In R. May, *Heidegger's Hidden Sources*. Routledge.
+- Priest, G., & Gabriel, M. (2022). *Everything and Nothing*. Polity.
+- Sankhya. *Internet Encyclopedia of Philosophy*. [iep.utm.edu](https://iep.utm.edu/sankhya)
 
 ---
 
-*David Celekli, with AI-assisted research and synthesis. February 2026.*
-*Part of the series: Nothingness as Generative Ground.*
+*David Celekli, with AI-assisted research and synthesis. First edition February 2026; revised December 2026.*

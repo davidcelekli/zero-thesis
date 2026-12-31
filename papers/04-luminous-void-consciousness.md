@@ -1,273 +1,303 @@
-# The Luminous Void: Consciousness Science Meets Contemplative Practice
+# Awareness Without a Boundary
 
 **David Celekli**
 *With AI-assisted research and synthesis*
 
-*Paper 4 of 4 in the series "Nothingness as Generative Ground"*
-
----
-
-> *"Neuroscience still cannot explain why red looks red."*
+*Paper 4 of 4 in the series "The Complete State". Previously titled "The Luminous Void".*
 
 ---
 
 ## Abstract
 
-This paper examines the empirical and theoretical evidence from consciousness science that bears on the thesis that nothingness is the generative ground of awareness. We survey four converging lines of research: (1) the "hard problem" of consciousness and its implications for the something/nothing boundary; (2) meditation neuroscience demonstrating measurable neural correlates of contentless awareness, self-boundary dissolution, and altered time-space perception; (3) Integrated Information Theory's formal prediction that a "nearly silent" cortex may be conscious — specifying its state through purely negative concepts, a mathematical formalization of "luminous emptiness"; and (4) predictive processing and nondual awareness research, where "minimal phenomenal experience" represents wakeful, contentless consciousness. We then connect these findings to the cross-cultural contemplative record — from Paleolithic cave ritual through Hesychasm, the Dark Night of the Soul, and Quaker silence to Buddhist vipassana and Advaita self-inquiry — documenting 40,000 years of deliberate entry into experiential voids that practitioners consistently report as the ground of expanded awareness. Throughout, we maintain strict epistemic distinctions between established empirical results, frontier theoretical frameworks, and phenomenological reports. The convergence of third-person neuroscience and first-person contemplative phenomenology on the existence and significance of contentless awareness constitutes evidence that this is a genuine phenomenon, not a cultural artifact — and that the investigation of emptiness-as-awareness may be the oldest empirical research program in human history.
+Some people report states in which the ordinary sense of self fades, thoughts fall quiet, and awareness remains. This paper asks what such reports, and the brain research that goes with them, can tell us about the idea that consciousness is undivided at its root. The reports are real evidence about experience. They are not evidence, on their own, about what reality is made of. Research shows that these states can be studied, that they come with measurable changes in the brain, and that several features of self-experience tend to dissolve together. It does not show that consciousness exists without a brain. The paper also withdraws claims from the first edition, including that mathematics "predicts" pure awareness and that pain and pleasure cancel out. It ends with a test that the framework could fail.
 
-We additionally examine how the Separation Principle — creation through complementary cleavage into inverse pairs — manifests in the psychology of self and shadow, the neuroscience of self-models and world-models, and the experiential complementarity of pleasure and pain.
-
-**Keywords:** consciousness, hard problem, meditation neuroscience, Integrated Information Theory, predictive processing, nondual awareness, minimal phenomenal experience, contemplative practice, apophatic theology, default mode network, Jungian shadow, separation principle, self-world complementarity
+**Keywords:** consciousness, meditation, nondual awareness, self-boundary, minimal phenomenal experience, default mode network, predictive processing, integrated information theory, idealism
 
 ---
 
 ## 1. Introduction
 
-The sciences of consciousness face a structural puzzle that mirrors the philosophical traditions surveyed in the companion paper (*The Generative Void*): the closer one looks at awareness, the more it resembles emptiness.
+This series starts from an axiom: the complete state is consciousness (A1). It holds that self and world are parts of one path, and that the line between them belongs to a limited perspective and not to the whole (D11, D14, D15). Codes in brackets refer to [Foundations](../foundations/core.md).
 
-The "hard problem" reveals that consciousness cannot be located among the objects it illuminates. Meditation neuroscience measures brain states in practitioners who report the dissolution of all content — and finds not silence but highly organized neural activity. Integrated Information Theory predicts that a cortex specifying only what it is *not* may be maximally conscious. Predictive processing suggests that the brain's baseline state is a generative model that fabricates experience from expectations — and that stripping away those expectations in contemplative practice reveals not blankness but a "minimal phenomenal experience" of pure wakefulness.
+If that is right, it should be possible for the line to fade in experience. Many contemplatives say that it does. This paper asks what follows.
 
-This paper assembles the evidence.
+### Terms
 
----
-
-## 2. The Hard Problem of Consciousness
-
-### 2.1 The Explanatory Gap
-
-David Chalmers, in "Facing Up to the Problem of Consciousness" (1995), distinguished the "easy problems" of consciousness — explaining cognitive functions, behavioral responses, neural correlates — from the "hard problem": why is all this processing accompanied by an experienced inner life? Why does information processing feel like something?
-
-Thomas Nagel established the stakes in "What Is It Like to Be a Bat?" (1974): "the fact that an organism has conscious experience at all means, basically, that there is something it is like to be that organism." Frank Jackson's knowledge argument (1982) crystallized the intuition through Mary, the color scientist who knows every physical fact about color perception yet learns something new upon seeing red for the first time.
-
-### 2.2 Relevance to the Thesis
-
-The hard problem establishes that consciousness — the "what-it-is-likeness" of experience — is not straightforwardly reducible to physical processes. This is relevant because it suggests that awareness may require its own explanatory framework — one that accommodates the structural features of generative nothingness identified across philosophical traditions.
-
-If awareness is the symmetry-breaking function D: U → S (as formalized in the companion paper *Awareness as Symmetry-Breaking Function*), then the hard problem is not a problem to be solved but a structural feature to be understood: the function of distinction cannot itself be a distinguished thing. The eye cannot see itself. The instrument of measurement cannot be measured by the same act.
+- **Contentless experience:** an experience reported as having little or no particular content.
+- **Self-dissolution:** a reported loss of the sense of being a separate self.
+- **Boundary dissolution:** a reported loss of the *line* between self and world, whether or not the world stays vivid.
+- **First-person report:** a person's account of an experience. It is evidence about that experience, not about the nature of reality.
+- **Neural correlate:** brain activity that accompanies an experience. To accompany is not to explain.
 
 ---
 
-## 3. Meditation Neuroscience: The Empirical Evidence
+## 2. The hard problem
 
-### 3.1 Gamma Synchrony in Long-Term Meditators
+### 2.1 The gap
 
-Lutz et al. (2004), in a landmark study published in *PNAS*, demonstrated that long-term Buddhist meditators exhibited "high-amplitude gamma-band oscillations" (25–42 Hz) during compassion meditation — levels of neural synchrony "that have never been reported before in the neuroscience literature." The gamma activity was not a response to external stimuli but was self-generated by the meditators and correlated with subjective reports of non-referential, open awareness.
+Science has made great progress in explaining what brains *do*: how they detect, remember, decide and act. David Chalmers (1995) called these the easy problems. The hard problem is why any of this is accompanied by experience. Why does seeing red feel like something?
 
-**Epistemic status: Established empirical science.**
+Thomas Nagel (1974) put the point in terms of a bat. We could know everything about its echolocation and still not know what it is like to be one.
 
-### 3.2 Default Mode Network Deactivation
+### 2.2 What starting from consciousness does and does not solve
 
-Brewer et al. (2011), also in *PNAS*, demonstrated that experienced meditators showed decreased activity in the default mode network (DMN) — the brain network associated with self-referential processing, mind-wandering, and the narrative self. The DMN, sometimes called the brain's "me network," generates the ongoing internal monologue and autobiographical sense of self.
+If consciousness is the starting point, it does not have to be derived from something without experience. That is an advantage.
 
-Its deactivation during meditation provides neural evidence for what contemplative traditions describe as the quieting or dissolution of the ordinary sense of self. The "self" goes quiet — and awareness does not disappear. Something persists: a knowing without a knower-narrative.
+It is also a trade. Two other problems take its place:
 
-**Epistemic status: Established empirical science.**
+- **Why these selves?** If there is one consciousness, why does a shared path hold these particular viewpoints? Which parts of a path are selves? In small simulated worlds, a part that is steered mostly from within can be found without being told where it is, but the line fades as links to the rest grow ([experiment D](../foundations/experiments.md)). (O3)
+- **Why these qualities?** Why does red look like this, and not some other way? (O4)
 
-### 3.3 Altered Time and Space Perception
+There is also a direct challenge. Anaesthetics remove experience. Damage to particular parts of the brain changes it in particular ways. Any view that puts consciousness first has to explain why experience depends so closely on the brain.
 
-Berkovich-Ohana et al. (2013), using magnetoencephalography (MEG), documented altered temporal and spatial processing in meditators experiencing "timelessness" and "spacelessness" — finding reduced activity in the right inferior parietal lobule, a region associated with spatial self-representation (*Frontiers in Psychology*, 2013).
-
-A 2021 review identified "self-boundary dissolution" during meditation as associated with decreased DMN activity and reduced parietal activation (PMC, 2021). The experienced boundaries of the self — in both time and space — become permeable or dissolve entirely.
-
-**Epistemic status: Established empirical science, though sample sizes remain small and replication is ongoing.**
+The framework's reply is that a brain is how a limited perspective appears within a shared world. A change in one is then a change in the other. That is consistent with the facts, but so is the view that brains produce consciousness. **The evidence does not decide between them** (O6).
 
 ---
 
-## 4. Integrated Information Theory: The Mathematics of Emptiness
+## 3. Meditation and the brain
 
-### 4.1 Consciousness as Integrated Information
+### 3.1 Gamma activity
 
-Giulio Tononi's Integrated Information Theory (IIT), comprehensively formalized as IIT 4.0 (Albantakis et al., 2023, *PLOS Computational Biology*), proposes that consciousness is identical to integrated information, quantified as Phi (Φ). A system is conscious to the degree that it is both differentiated (capable of distinguishing many states) and integrated (unified, not decomposable into independent parts).
+Lutz and colleagues (2004) recorded the brain activity of eight long-term Buddhist practitioners. During meditation they produced unusually strong and coordinated gamma waves.
 
-### 4.2 The Prediction of "Naked Awareness"
+The practice was a form of *objectless compassion*: a general readiness to help, not aimed at anyone in particular. That is not the same as awareness without content. The study shows that long training goes with striking brain activity. It does not identify a brain signature of pure awareness.
 
-IIT makes a remarkable prediction: "a system such as the cerebral cortex may be conscious even if it is nearly silent, because it would still be specifying a conceptual structure, though one composed purely of negative concepts" (Internet Encyclopedia of Philosophy, "Integrated Information Theory"). Such a state "is perhaps approximated through certain meditative practices that aim at reaching 'naked awareness' without content."
+### 3.2 The default mode network
 
-This is a formal scientific prediction that contentless awareness — the "luminous emptiness" described by contemplative traditions — is not a mystical metaphor but a mathematically describable state. A cortex that is awake but produces no particular perceptual, emotional, or cognitive content still possesses integrated information. The "nothingness" of contentless awareness is consciousness specifying what it is *not* — and this specification, according to IIT, is itself a form of conscious experience.
+Brewer and colleagues (2011) compared twelve experienced meditators with a matched group of beginners. Parts of the default mode network, which is linked to mind-wandering and to thinking about oneself, were less active in the experienced group during meditation.
 
-The nothingness is not the absence of consciousness. It is consciousness in its most fundamental mode: pure specification of a space of possibilities.
+The authors related this to less mind-wandering. It fits with reports of a quieter sense of self. It does not show that awareness continues when the self is gone.
 
-**Epistemic status: Frontier theory with growing but contested empirical support. An adversarial collaboration published in *Nature* (April 2025) confirmed two of three pre-registered IIT predictions.**
+### 3.3 Time, space and body
 
----
+Berkovich-Ohana and colleagues (2013) studied meditators who could bring about a sense of timelessness or spacelessness. The changes involved regions connected with the body and its position in space.
 
-## 5. Predictive Processing and Minimal Phenomenal Experience
+### 3.4 The boundary itself
 
-### 5.1 The Brain as Inference Engine
+The most relevant work for this series studies the self/world boundary directly. Nave and colleagues (2021) trained experienced meditators to let that boundary dissolve, and then interviewed them in detail.
 
-Karl Friston's free energy principle (*Nature Reviews Neuroscience*, 2010) proposes that the brain is a "inference engine" that constantly generates predictions about sensory inputs and updates its models based on prediction errors. Anil Seth extends this: perception is a "controlled hallucination" — "what we experience is not the readout of sensory signals, but the content of the predictions themselves" (*Being You*, 2021).
+They looked at several features of experience, including location, agency, the first-person perspective, attention and body sensations. These did not come apart into separate types. They tended to change *together*: a single dimension accounted for 58% of the variation. Whether the state felt pleasant was largely unrelated. Letting go, rather than making an effort, went with deeper dissolution.
 
-### 5.2 Meditation Through the Predictive Lens
+This fits the framework, in which a self and its boundary are one and the same distinction, seen from two sides.
 
-Lutz et al. (2019) explicitly connected meditation to predictive processing: "The theory of predictive processing, especially in its free-energy minimization formulation by Friston, possesses particular appeal for understanding meditation" (*Progress in Brain Research*, 2019).
-
-In this framework, contemplative practices progressively attenuate the brain's predictive models. Layer by layer, the predictions are silenced — first the narrative self (deactivation of the DMN), then the spatial self (reduced parietal activity), then temporal processing, then perhaps even the basic interoceptive self-model. What remains, when all predictions are stilled, is not blankness but the generative capacity itself — the prior that generates all priors.
-
-### 5.3 Nondual Awareness
-
-Zoran Josipovic defined nondual awareness as "a background awareness that precedes conceptualization and intention and that can contextualize various perceptual, affective, or cognitive contents without fragmenting the field of experience into habitual dualities" (*Annals of the New York Academy of Sciences*, 2014). His neuroimaging identified the central precuneus as a likely neural correlate — a region capable of bridging the normally anti-correlated default mode and executive control networks.
-
-### 5.4 Minimal Phenomenal Experience
-
-Thomas Metzinger proposed "minimal phenomenal experience" (MPE) as the simplest form of consciousness — "wakeful but contentless (non-intentional) consciousness" whose phenomenological prototype is "a Bayesian representation of tonic alertness" — sheer readiness-to-know, without any particular thing being known (*Philosophy and the Mind Sciences*, 2020).
-
-A large-scale survey (MPE-92M) by Gamma and Metzinger identified twelve factors characterizing pure awareness experiences, including "Emptiness and Non-egoic Self-awareness," "Luminosity," and "Witness Consciousness" (*PLOS ONE*, 2021). These factors were reported consistently across meditators from different traditions, suggesting a tradition-independent phenomenological structure.
-
-**Epistemic status: Active empirical and philosophical research program at the frontier of consciousness studies.**
+There is an important caution. The participants were *asked and trained* to dissolve the boundary, so it is not surprising that they described it dissolving. Studies of this kind are also small, and the people in them have usually practised for years within a tradition that gives them words for what to expect.
 
 ---
 
-## 6. The Contemplative Record: 40,000 Years of Investigating the Void
+## 4. Integrated Information Theory
 
-### 6.1 Paleolithic Cave Ritual
+### 4.1 What the theory says
 
-J. David Lewis-Williams, in *The Mind in the Cave* (2002), proposed that Upper Paleolithic caves — Lascaux, Chauvet, Altamira — functioned not merely as canvases for art but as spaces for deliberate sensory deprivation and altered consciousness. The "cold, humidity, darkness, and the absence of sensory cues facilitate optical and auditory hallucinations" (Google Arts & Culture). As far back as 40,000 years ago, humans were entering physical environments of sensory void to access expanded states of awareness.
+Integrated Information Theory (IIT) holds that consciousness is the integrated cause-and-effect structure of a physical system (Albantakis et al., 2023). It has one striking implication for this paper. A cortex that is almost silent might still be conscious, because what it *could* do is still specified. Its defenders have linked this to reports of "naked awareness".
 
-### 6.2 Hesychasm: Inner Stillness
+### 4.2 Why it is a rival
 
-The Eastern Orthodox contemplative tradition cultivates *hesychia* (inner stillness) through the Jesus Prayer ("Lord Jesus Christ, Son of God, have mercy on me") and the discipline of inner silence. Gregory Palamas (1296–1359) defended the Hesychast claim that practitioners could experience the "uncreated light" of God — not through thought but through the stilling of thought.
+The first edition treated IIT as support. It is better seen as a **rival**. In IIT, consciousness depends on the physical structure of a particular system. In this framework, it depends on nothing.
 
-### 6.3 The Dark Night of the Soul
-
-St. John of the Cross (1542–1591) articulated four progressive "nights" in which the soul is stripped of attachments, capacities, and familiar modes of knowing. The darkness is not absence but excess: "The more clear and self-evident Divine things are, the more obscure and hidden they are to the soul naturally" (CCEL). The void that John describes is not a failure of spiritual practice but its fulfillment — the point where all conceptual content is exhausted and awareness encounters its own ground.
-
-### 6.4 Quaker Silence
-
-George Fox and early Quakers "believed that silence and stillness would enable people to apprehend the presence of the Inward Light" (Quaker.org). Quaker Meeting for Worship is structured around collective silence — a shared void from which speech may or may not arise. The silence is not a preliminary. It is the practice. The communal emptiness is the container for shared awareness.
-
-### 6.5 Buddhist Vipassana and Samatha
-
-Vipassana ("insight") meditation systematically observes the arising and passing of all phenomena — sensations, emotions, thoughts — without identifying with any. The endpoint described in the Theravada tradition is *nibbana* (nirvana): the cessation of all conditioned phenomena, experienced not as annihilation but as the "unconditioned" — awareness freed from all content.
-
-Samatha ("calm abiding") meditation progressively stills the mind through concentration on a single object, moving through the *jhanas* (absorption states) toward formless states: infinite space, infinite consciousness, nothingness, and finally "neither perception nor non-perception."
-
-### 6.6 Advaita Self-Inquiry
-
-Ramana Maharshi (1879–1950) taught a method of radical simplicity: continuously ask "Who am I?" and observe that every answer — every identification — can be negated. The body? No — I observe it. Thoughts? No — I observe them. Emotions? No — they pass. What remains when all content is negated is *the observer itself* — pure awareness, prior to all content.
-
-### 6.7 The Cross-Cultural Pattern
-
-Across forty millennia, across every major civilization, humans have deliberately entered experiential voids — through darkness, silence, fasting, solitude, prayer, meditation, and radical inquiry — and consistently reported that the void is not empty. It is the ground of a different quality of awareness: more spacious, more alert, more "luminous" (a term that appears independently in Buddhist, Christian, and Hindu accounts).
-
-This consistency across independent traditions and centuries is evidence that the phenomenon is not a cultural artifact. It is a discoverable feature of awareness itself — the same feature that IIT predicts, that predictive processing models, and that the formal mathematics of fixed-point theory requires.
+The theory is also contested. In 2025, a large collaboration tested IIT and a competing theory against each other. The results agreed with some predictions of each, and substantially challenged key claims of both (Cogitate Consortium, 2025). The first edition described this as confirmation. That was wrong.
 
 ---
 
-## 7. Synthesis: Third Person Meets First Person
+## 5. Prediction and the simplest experience
 
-The neuroscience and the contemplative record converge on the same phenomenon from opposite directions:
+### 5.1 The predicting brain
 
-| Feature | Third-Person (Neuroscience) | First-Person (Contemplative) |
-|---------|----------------------------|------------------------------|
-| Self-dissolution | DMN deactivation | "No-self," *anatta*, *fana* |
-| Contentless awareness | IIT's "negative concepts" prediction | "Naked awareness," *turiya*, "luminosity" |
-| Altered time/space | Reduced parietal activity | "Timelessness," "spacelessness" |
-| Irreducible ground | Metzinger's MPE, Josipovic's nondual awareness | "Witness consciousness," *sakshi*, "Inward Light" |
-| Self-referential invariant | Fixed-point theory prediction | "That which observes cannot be observed away" |
-| Complementary separation | Self-model + world-model | Ego + Shadow; self and world as inverse reflections |
+On one influential view, the brain does not passively receive the world. It constantly predicts what its senses will report and corrects itself when it is wrong (Friston, 2010; Seth, 2021). What we experience is shaped by those predictions.
 
-The convergence does not prove that contemplative phenomenology is "correct" in every detail. Contemplative traditions embed their reports in metaphysical frameworks (God, Brahman, Buddha-nature) that differ and may be partially or wholly mistaken. But the *structural* report — that there exists a form of awareness that is contentless, self-luminous, and irreducible — is corroborated by independent neuroscientific evidence and predicted by formal mathematical theory.
+### 5.2 Loosening the predictions
 
----
+Some researchers suggest that meditation loosens the predictions, including those that build the sense of self (Lutz et al., 2019; Laukkonen & Slagter, 2021). As they relax, experience becomes simpler.
 
-## 8. The Observer Paradox and the Self
+In the terms of this series, a perspective that settles less includes more (T4). The parallel is attractive. It is an interpretation, not a finding: nobody has shown that the two mean the same thing.
 
-### 8.1 The Self That Recedes
+### 5.3 Nondual awareness
 
-David Hume: "I never can catch myself at any time without a perception, and never can observe any thing but the perception" (*Treatise*, I.IV.VI). The self is "nothing but a bundle of different perceptions."
+Zoran Josipovic (2014) studies awareness that is not divided into a subject and an object. He describes it as a background that is present with or without particular contents. Agreement with this series is close at the level of *description*. His brain research does not settle what that awareness ultimately is.
 
-Thomas Metzinger, in *Being No One* (MIT Press, 2003): "No such things as selves exist in the world." What exists is a "phenomenal self-model" — a transparent representation the brain generates for self-regulation. The illusion of selfhood arises because the model is transparent: we cannot see it *as* a model.
+### 5.4 Minimal phenomenal experience
 
-Douglas Hofstadter, in *I Am a Strange Loop* (2007): the psychological "I" emerges from self-referential loops — "a narrative fiction created from the brain's ability to create stories about itself."
+Thomas Metzinger (2020) asks what the simplest form of conscious experience is. He and Alex Gamma collected responses from meditators about "pure awareness". Of 3,627 responses, 1,403 could be used. Twelve factors gave the best description. Among them were luminosity, wakeful presence, and "emptiness and non-egoic self-awareness" (Gamma & Metzinger, 2021).
 
-### 8.2 The Contemplative Response
+The authors are careful. The twelve factors account for 44% of the variation and fit the data moderately well. Most participants were regular meditators, and their traditions may have shaped their answers.
 
-The Indian tradition distinguishes the seer (*drashta*) from the seen (*drishya*): pure awareness is real but can never be found *among* the objects of awareness (Yoga Sutras 1.3, 2.20). Rather than concluding the observer does not exist (as Hume and Metzinger do), this tradition asserts its *transcendence*: the observer is irreducible to any observed content.
-
-The formal resolution proposed in this series: by Lawvere's fixed-point theorem, if awareness is self-referential (the observer observing itself), the operation must have a fixed point — an invariant that persists across all variations of content. This fixed point is what the contemplative traditions call "pure awareness" and what Metzinger's MPE research characterizes empirically.
-
-The self is indeed a model (Metzinger is correct). But the *awareness in which the model appears* is not itself a model. It is the fixed point of the self-referential operation — the ground that does not move.
+Metzinger does not conclude that consciousness is fundamental. He treats these states as the simplest model a brain can have of its own wakefulness. The same reports are compatible with both views.
 
 ---
 
-## 8.5 The Separation Principle in Consciousness: Self, Shadow, and World
+## 6. The contemplative record
 
-### 8.5.1 The Jungian Shadow: The Inverse Self
+### 6.1 A question about prehistory
 
-Carl Jung (1875–1961) identified the *Shadow* as the unconscious complement of the conscious personality — everything the ego does not identify with, represses, or denies (*Aion*, 1951; *The Archetypes and the Collective Unconscious*, 1959). The Shadow is not merely "the bad parts" of the self. It is the *inverse* of the conscious identity: every quality the ego claims generates a counter-quality in the Shadow, and together they constitute the whole psyche.
+David Lewis-Williams (2002) proposed that Ice Age cave art was connected with altered states of consciousness. Other researchers strongly dispute this (for example, Helvenston & Bahn, 2003). The first edition spoke of "40,000 years of investigating the void". The evidence does not support that claim.
 
-Jung's process of *individuation* — the integration of Shadow and ego — is structurally the reversal of the Separation Principle: the reunification of complementary halves that were separated when the ego first distinguished itself from the unconscious. The goal is not the elimination of the Shadow but the recognition that self and Shadow are complementary inverses: together, they sum to the whole — to the *Self* (capitalized in Jungian terminology), which is the psychic analog of zero, the totality.
+### 6.2 Practices of stillness
 
-### 8.5.2 Lacan's Mirror Stage: Identity Through Separation
+Traditions with written records describe many ways of quieting the mind:
 
-Jacques Lacan (1901–1981) described the *mirror stage* (*Écrits*, 1966) as the moment when the infant first recognizes itself as separate from the world — and thereby simultaneously creates both "self" and "other." Before the mirror stage, there is undifferentiated experience. After it, there is the *moi* (the ego-image) and everything that is not the ego — the *Other* (*Autre*). This is the Separation Principle applied to psychological development: identity is born through separation, and the Other is the self's inverse complement.
+- **Hesychasm**, in Eastern Christianity, uses inner stillness and the Jesus Prayer. Gregory Palamas defended the monks' reports of an "uncreated light".
+- **John of the Cross** described a dark night in which the soul loses its supports. For him, the darkness comes from an excess of light.
+- **Quakers** sit together in silence and wait for the Inward Light.
+- **Buddhist practice** includes calming the mind and observing how experience comes and goes. Some of its deep states have very little content. Early Buddhism does not usually present these states as a true self or as an ultimate consciousness.
+- **Ramana Maharshi** taught a single question: who am I? Whatever can be observed, such as body, thoughts and feelings, is not the one who observes.
 
-### 8.5.3 Self-Model and World-Model: Complementary Constructions
+### 6.3 What the pattern shows
 
-In predictive processing (Friston, 2010; Seth, 2021), the brain simultaneously constructs a *self-model* and a *world-model*. These are not independent representations — they are complementary partitions of the total field of experience. The self-model defines everything that is "me" (interoceptive signals, body schema, agency); the world-model defines everything that is "not-me" (exteroceptive signals, objects, other agents). Together, they exhaust the field. Neither can exist without the other.
+There are real similarities here: quiet, clarity, and a loosening of the self. There are also real differences in what people say they found: God, no-self, the true Self, or simply peace.
 
-Thomas Metzinger's *self-model theory of subjectivity* (*Being No One*, 2003) makes this explicit: the phenomenal self is a *boundary* — a distinction drawn in the field of experience, separating inner from outer, self from world. The boundary does not merely divide — it *constitutes* both sides simultaneously.
+The likeness has more than one possible explanation:
 
-### 8.5.4 Pain and Pleasure: The Experiential Complement
+1. People are meeting the same feature of reality.
+2. Human brains respond alike to silence, stillness and sustained attention.
+3. Traditions have borrowed from one another.
+4. Writers, including this one, have picked out the reports that agree.
 
-The Separation Principle extends to the experiential domain. Pain and pleasure are not independent phenomena but complementary poles of a single hedonic axis. Opponent-process theory (Solomon & Corbit, 1974, *Psychological Review*) demonstrates that every affective state generates its opposite: the cessation of pain produces pleasure; the cessation of pleasure produces discomfort. The hedonic system is *zero-sum*: every departure in one direction creates the capacity for an equal departure in the other.
-
-This has profound implications for the thesis. If the total is zero, then every experience of suffering simultaneously creates an equal capacity for joy. Pain and pleasure are inverse complements — separated from the neutral zero-point, they are born together, and together they reconstitute the balanced ground. The contemplative traditions' emphasis on equanimity (*upekkha* in Buddhism, *vairagya* in Yoga) can be understood as the recognition that the hedonic poles are complementary aspects of a single whole — and that the zero-point of balance is not absence but fullness.
-
----
-
-## 9. Implications
-
-### 9.1 Contemplative Practice as Empirical Research
-
-If awareness has the structure formal mathematics predicts (a self-referential operation with an irreducible fixed point), then the contemplative traditions' investigation of that structure — across 40,000 years, in every civilization — constitutes the oldest empirical research program in human history. It is first-person investigation of the same phenomenon that neuroscience measures in the third person and mathematics formalizes abstractly.
-
-### 9.2 The World as Inverse Mirror
-
-If self and world are complementary halves separated from zero, then the world the observer perceives is not an independent reality — it is the observer's own inverse reflection. This is not solipsism (the claim that only the self exists). It is the claim that self and world *co-arise* as inverse complements, and that neither is prior. The world reflects the self, and the self reflects the world, because they are two faces of a single undivided reality — the zero-ground of pure consciousness.
-
-This reframes the relationship between inner and outer experience. The external world is not "out there" independent of awareness. It is the complementary half of awareness itself — the antiparticle to the particle of selfhood. Together, observer and observed, subject and object, self and world, constitute the complete zero: the luminous void from which both emerged.
-
-### 9.3 The Meaning Crisis
-
-John Vervaeke's analysis of the contemporary "meaning crisis" (2019) identifies a civilizational failure to integrate the participatory, perspectival, and procedural dimensions of knowing with the propositional. The evidence assembled here suggests that the experience of meaninglessness may arise from a specific conceptual error: the assumption that awareness is a byproduct of matter, rendering consciousness either epiphenomenal (meaningless) or supernatural (inaccessible to reason). The demonstration that awareness is structurally fundamental — not supernatural, not epiphenomenal, but the symmetry-breaking function at the heart of reality — reframes the meaning crisis entirely.
+The first explanation is the one this series finds attractive. The other three cannot be excluded, and more than one may be true.
 
 ---
 
-## 10. Conclusion
+## 7. Setting the two sides together
 
-Neuroscience measures what contemplatives describe. Mathematics predicts what neuroscience measures. And contemplatives have been investigating what mathematics predicts for forty thousand years.
+| Reported in experience | Measured in the brain | What can be concluded |
+|---|---|---|
+| The sense of self fades | Less activity in self-related networks | They go together in some studies |
+| The self/world line dissolves | Changes in regions linked to body and position | Features of self-experience tend to change together |
+| Time seems to stop | Altered activity in related regions | The *sense* of time depends on brain activity |
+| Awareness remains without content | No agreed signature | Open |
+| Consciousness is fundamental | Cannot be measured this way | A matter of interpretation |
 
-The luminous void — contentless awareness, the knowing that persists when all content dissolves — is not a mystical fantasy. It is a neuroscientific observation (Lutz, Brewer, Berkovich-Ohana, Josipovic), a mathematical prediction (IIT's negative concepts, Lawvere's fixed point), a theoretical construct (Metzinger's MPE, Friston's priors-before-priors), and a cross-cultural phenomenological report of remarkable consistency.
+---
 
-It is also the oldest human discovery: that the void at the center of experience is not empty but luminous, not dead but generative, not the absence of awareness but its ground.
+## 8. The self
+
+### 8.1 The self that cannot be found
+
+David Hume looked for his self and found only perceptions. Metzinger (2003) argues that no such things as selves exist. What exists is a model that the brain makes and that we do not notice as a model.
+
+The Indian traditions make a similar observation and draw a different conclusion. The observer cannot be found among the things observed, because it is not one of them.
+
+This framework takes something from each. A separate self is a limited perspective, not a thing in its own right (D14). In this respect it agrees with Metzinger. But the experience in which the self appears is not itself a model. That is axiom 1, and Metzinger does not accept it.
+
+### 8.2 A limit, not a proof
+
+The first edition argued that Lawvere's fixed-point theorem proves the existence of pure awareness. It does not. In the formal model, the theorem shows that **no separate self can contain a complete account of itself** (T7).
+
+That may be one reason why the self slips away when we look for it. The one who looks is always a little more than what is found.
+
+---
+
+## 9. Self and what it leaves out
+
+The first edition described the world as each person's "inverse mirror". Part of that can be kept. **In a balanced whole, everything a self is not is that self's exact inverse** (T15, C11). This is a result about the total. It says that the world *balances* a self. It does not say that the world *reflects* one. The sections below concern what a person experiences, where a part and its remainder (D13) are the better description.
+
+### 9.1 The shadow
+
+Carl Jung used the word *shadow* for what people do not recognise in themselves. It is not the exact opposite of the conscious personality. It is what has been *left out* of the picture: a remainder.
+
+### 9.2 The mirror stage
+
+Jacques Lacan suggested that infants form a self-image partly by identifying with an image outside themselves, such as a reflection. This is a theory, and it has been much debated. It illustrates how a sense of self can form by drawing a line.
+
+### 9.3 Two models, one boundary
+
+The brain appears to model both the body it belongs to and the world around it. Each is defined partly by the other: to mark something as *me* is to mark the rest as *not me*.
+
+This is the closest link between the framework and cognitive science. In experience, self and world are **two sides of one boundary**.
+
+### 9.4 Pain and pleasure
+
+After a strong feeling, an opposite one often follows, such as relief after fear (Solomon & Corbit, 1974). The first edition concluded that pain and pleasure are created in equal amounts and add up to zero.
+
+Research does not show that. Some lives contain far more suffering than others. In the framework, balance holds for all possibilities together (T10), and never for a single life. **Nobody's pain is cancelled by a pleasure somewhere else.**
+
+---
+
+## 10. What this might mean
+
+### 10.1 Contemplation as inquiry
+
+Trained attention can reveal features of experience that are easily missed. It therefore deserves to be taken seriously as a source of careful reports. It is not a way of testing a theorem, and it cannot by itself show what reality is.
+
+### 10.2 An inverse is not a reflection
+
+If the framework is right, self and world appear together in one consciousness, and in the balanced whole each is the inverse of the other. That does not make the world your creation, your reflection or your responsibility. What happens to you is not a mirror of who you are. Other people are not figures in your dream. **They are as real as you are, because the same consciousness is living as them.** The model supports this directly: what you meet of another person is itself a perspective, and every perspective is lived (C13).
+
+### 10.3 Meaning and suffering
+
+Some readers will find meaning in this picture. That is not evidence for it.
+
+It should not be used to explain suffering away. A complete state includes every possible suffering. To be included is not to be justified (C10). If anything, the idea that one consciousness lives every life is a reason to take another person's pain as seriously as one's own.
+
+---
+
+## 11. A test that could fail
+
+The framework makes one claim about experience that can be checked.
+
+**Prediction.** When the sense of being a separate self dissolves, the *boundary* between self and world dissolves with it, even if the world remains vivid.
+
+**What would count against it.** Reliable reports of no sense of self with an unchanged line between self and world.
+
+**Where things stand.** The interviews by Nave and colleagues (2021) point in the predicted direction, but the participants had been trained to dissolve the boundary. A better test would:
+
+1. ask separately about the *self*, the *boundary*, and the *vividness of the world*;
+2. include people who have not been told what to expect;
+3. include self-loss that comes from other causes, such as illness, anaesthesia or psychedelic drugs;
+4. set out the analysis in advance.
+
+The public data from the pure awareness survey (Gamma & Metzinger, 2021) might allow a first look. It includes a question about the sense of self. Whether it also asks separately about the boundary has not yet been checked.
+
+**What a positive result would mean.** It would support the framework's *description* of self and world. It would not show that consciousness is fundamental, because rival views could accept the same result.
+
+---
+
+## 12. Conclusion
+
+People do report awareness with little content and without a clear line around it. Such states can be studied, and they come with changes in the brain. These are good reasons to take them seriously.
+
+They do not prove that the complete state is consciousness. They show something more modest: the line between self and world is less fixed than it usually seems. The framework gives one account of why. Whether it is the right one is still open.
+
+---
+
+## What changed from the first edition
+
+| First edition | Now |
+|---|---|
+| Neuroscience, mathematics and contemplation converge on pure awareness | They address different questions |
+| Lawvere's theorem predicts pure awareness | It shows a limit on self-knowledge |
+| The 2025 study confirmed two of three IIT predictions | It challenged key claims of IIT |
+| IIT supports the thesis | IIT is a rival |
+| 40,000 years of contemplative practice | Not established |
+| The world is your inverse mirror | Inverse in total, in a balanced whole (C11). Not a reflection |
+| The shadow is the inverse of the self | It is what the self leaves out |
+| Pain creates an equal amount of pleasure | Not supported |
 
 ---
 
 ## References
 
-- Albantakis, L. et al. "Integrated Information Theory (IIT) 4.0." *PLOS Computational Biology* (2023). doi:10.1371/journal.pcbi.1011465
-- Berkovich-Ohana, A. et al. "Alterations in the Sense of Time, Space, and Body." *Frontiers in Psychology* (2013). PMC3847819.
-- Brewer, J.A. et al. "Meditation Experience and Default Mode Network Activity." *PNAS* 108 (2011): 20254–20259.
-- Chalmers, D.J. "Facing Up to the Problem of Consciousness." *Journal of Consciousness Studies* 2.3 (1995): 200–219.
-- Friston, K. "The Free-Energy Principle." *Nature Reviews Neuroscience* 11 (2010): 127–138.
-- Gamma, A. and Metzinger, T. "The Minimal Phenomenal Experience Questionnaire." *PLOS ONE* (2021). doi:10.1371/journal.pone.0253694
-- Hofstadter, D. *I Am a Strange Loop*. Basic Books, 2007.
-- Jackson, F. "Epiphenomenal Qualia." *Philosophical Quarterly* 32 (1982): 127–136.
-- Josipovic, Z. "Neural Correlates of Nondual Awareness in Meditation." *Annals of the New York Academy of Sciences* (2014). doi:10.1111/nyas.12261
-- Lewis-Williams, J.D. *The Mind in the Cave*. Thames & Hudson, 2002.
-- Lutz, A. et al. "Long-Term Meditators Self-Induce High-Amplitude Gamma Synchrony." *PNAS* 101 (2004): 16369–16373.
-- Lutz, A. et al. "Contemplative Exercise Through Predictive Processing." *Progress in Brain Research* (2019).
-- Metzinger, T. *Being No One*. MIT Press, 2003.
-- Metzinger, T. "Minimal Phenomenal Experience." *Philosophy and the Mind Sciences* (2020). doi:10.33735/phimisci.2020.I.46
-- Nagel, T. "What Is It Like to Be a Bat?" *Philosophical Review* 83 (1974): 435–450.
-- Seth, A.K. *Being You: A New Science of Consciousness*. Faber and Faber, 2021.
-- Jung, C. G. *Aion: Researches into the Phenomenology of the Self*. Princeton University Press, 1951.
-- Lacan, J. *Écrits*. Trans. B. Fink. W.W. Norton, 2006.
-- Solomon, R. L. & Corbit, J. D. "An Opponent-Process Theory of Motivation." *Psychological Review* 81.2 (1974): 119–145.
-- Vervaeke, J. *Awakening from the Meaning Crisis*. University of Toronto lecture series, 2019.
+- Albantakis, L., et al. (2023). Integrated information theory (IIT) 4.0. *PLOS Computational Biology*, 19(10), e1011465. [doi:10.1371/journal.pcbi.1011465](https://doi.org/10.1371/journal.pcbi.1011465)
+- Berkovich-Ohana, A., et al. (2013). Alterations in the sense of time, space, and body in the mindfulness-trained brain: a neurophenomenologically-guided MEG study. *Frontiers in Psychology*, 4, 912. [doi:10.3389/fpsyg.2013.00912](https://doi.org/10.3389/fpsyg.2013.00912)
+- Brewer, J. A., et al. (2011). Meditation experience is associated with differences in default mode network activity and connectivity. *PNAS*, 108, 20254–20259. [doi:10.1073/pnas.1112029108](https://doi.org/10.1073/pnas.1112029108)
+- Chalmers, D. J. (1995). Facing up to the problem of consciousness. *Journal of Consciousness Studies*, 2(3), 200–219.
+- Cogitate Consortium (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. *Nature*, 642, 133–142. [doi:10.1038/s41586-025-08888-1](https://doi.org/10.1038/s41586-025-08888-1)
+- Friston, K. (2010). The free-energy principle: a unified brain theory? *Nature Reviews Neuroscience*, 11, 127–138.
+- Gamma, A., & Metzinger, T. (2021). The Minimal Phenomenal Experience questionnaire (MPE-92M). *PLOS ONE*, 16(7), e0253694. [doi:10.1371/journal.pone.0253694](https://doi.org/10.1371/journal.pone.0253694). Correction (2024): [doi:10.1371/journal.pone.0314290](https://doi.org/10.1371/journal.pone.0314290)
+- Helvenston, P. A., & Bahn, P. G. (2003). Testing the "three stages of trance" model. *Cambridge Archaeological Journal*, 13(2), 213–224.
+- Hume, D. (1739). *A Treatise of Human Nature*, I.iv.6.
+- Josipovic, Z. (2014). Neural correlates of nondual awareness in meditation. *Annals of the New York Academy of Sciences*, 1307, 9–18. [doi:10.1111/nyas.12261](https://doi.org/10.1111/nyas.12261)
+- Jung, C. G. (1951). *Aion*. Princeton University Press.
+- Lacan, J. (1966). *Écrits*. Trans. B. Fink. W. W. Norton, 2006.
+- Laukkonen, R. E., & Slagter, H. A. (2021). From many to (n)one: meditation and the plasticity of the predictive mind. *Neuroscience & Biobehavioral Reviews*, 128, 199–217.
+- Lewis-Williams, J. D. (2002). *The Mind in the Cave*. Thames & Hudson.
+- Lutz, A., et al. (2004). Long-term meditators self-induce high-amplitude gamma synchrony during mental practice. *PNAS*, 101, 16369–16373. [doi:10.1073/pnas.0407401101](https://doi.org/10.1073/pnas.0407401101)
+- Lutz, A., et al. (2019). The epistemic and pragmatic value of non-action: a predictive coding perspective on meditation. *Current Opinion in Psychology*, 28, 166–171.
+- Metzinger, T. (2003). *Being No One*. MIT Press.
+- Metzinger, T. (2020). Minimal phenomenal experience. *Philosophy and the Mind Sciences*, 1(I), 1–44. [doi:10.33735/phimisci.2020.I.46](https://doi.org/10.33735/phimisci.2020.I.46)
+- Nagel, T. (1974). What is it like to be a bat? *Philosophical Review*, 83, 435–450.
+- Nave, O., Trautwein, F.-M., Ataria, Y., et al. (2021). Self-boundary dissolution in meditation: a phenomenological investigation. *Brain Sciences*, 11(6), 819. [doi:10.3390/brainsci11060819](https://doi.org/10.3390/brainsci11060819)
+- Seth, A. K. (2021). *Being You*. Faber & Faber.
+- Solomon, R. L., & Corbit, J. D. (1974). An opponent-process theory of motivation: I. Temporal dynamics of affect. *Psychological Review*, 81(2), 119–145.
 
 ---
 
-*David Celekli, with AI-assisted research and synthesis. February 2026.*
-*Part of the series: Nothingness as Generative Ground.*
+*David Celekli, with AI-assisted research and synthesis. First edition February 2026; revised December 2026.*
