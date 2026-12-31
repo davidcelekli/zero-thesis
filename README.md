@@ -10,7 +10,7 @@
 
 > The complete state is pure consciousness: infinite, balanced and undivided. In it, self and world, aware and unaware, everything and nothing are one. It is lived as every possible perspective, and not as one more beside them. It is whole because none is missing. Like a dreamer, consciousness appears to itself as endless perspectives without ever being divided.
 
-"Nothing" here means what it meant in the book *ZERO* and in the first edition: not an empty void, but a fertile completeness. No *thing* has been set apart from the rest. Because nothing is set apart, nothing is left out, so the same state is also *everything*.
+"Nothing" here means what it meant in the book [*ZERO*](book/ZERO-revised-edition.pdf) and in the first edition: not an empty void, but a fertile completeness. No *thing* has been set apart from the rest. Because nothing is set apart, nothing is left out, so the same state is also *everything*.
 
 This repository develops that idea carefully. It states what is assumed, proves what can be proved, and lists what is still unknown.
 
@@ -21,6 +21,7 @@ This repository develops that idea carefully. It states what is assumed, proves 
 | Two pages | [The Complete State in Brief](zero-thesis.md) |
 | The whole argument | [Overview paper](nothingness-as-generative-ground.md) |
 | The axioms, definitions and proofs | [Foundations](foundations/core.md) |
+| The book, for general readers | [*ZERO*, revised edition (PDF)](book/ZERO-revised-edition.pdf) |
 
 ### The four papers
 
@@ -96,6 +97,8 @@ The author directed the work and holds the views in it. AI tools helped with lit
 ## Licence
 
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You may share and adapt this work if you give credit and use the same licence. See [LICENSE](LICENSE).
+
+The book in [`book/`](book/) is the exception. *ZERO* is copyright (c) 2026 David Mizrahi Celekli, all rights reserved, and is not covered by the Creative Commons licence. You may read it here.
 
 ## Contributing
 
