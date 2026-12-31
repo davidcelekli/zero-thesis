@@ -4,7 +4,7 @@
 
 ## The thesis
 
-> The complete state is pure consciousness: infinite, balanced and undivided. In it, self and world, aware and unaware, everything and nothing are one. It includes every possible perspective and singles out none. Like a dreamer, consciousness appears to itself as endless perspectives without ever being divided. Time, space and opposites belong to that appearance, not to the whole.
+> The complete state is pure consciousness: infinite, balanced and undivided. In it, self and world, aware and unaware, everything and nothing are one. It is lived as every possible perspective, and not as one more beside them. It is whole because none is missing. Like a dreamer, consciousness appears to itself as endless perspectives without ever being divided. Time, space and opposites belong to that appearance, not to the whole.
 
 ## How to read the labels
 
@@ -32,6 +32,8 @@ Two words are left undefined, because every definition has to start somewhere.
 ## 2. Axioms
 
 **A1. Consciousness.** There is a complete state, and it is consciousness.
+
+*How the whole is lived.* A1 leaves a choice open: is the whole one more experiencer, or is it only a name for all the perspectives together? This framework takes neither view (D28).
 
 **A2. Living.** A perspective is included in the complete state only by being lived. An experience that no one has is not an experience. This makes a substantive claim: that whatever counts as a perspective here (D9) is an experience. The model does not show it.
 
@@ -83,11 +85,11 @@ Two words are left undefined, because every definition has to start somewhere.
 
 **D9. Perspective.** One or more distinctions that are settled, always finitely many, with everything else undetermined.
 
-**D10. Separation.** The appearing of the whole as perspectives. It adds nothing to the whole and removes nothing from it. It limits what appears.
+**D10. Separation.** The appearing of the whole as perspectives. It adds nothing to the whole and removes nothing from it. It limits what appears. Perspectives are limits of the whole, not pieces from which it is assembled.
 
 **D11. Boundary.** The line between what a perspective settles and what it leaves open.
 
-**D12. Return.** The dropping of all distinctions. It leads to the whole, not to another perspective.
+**D12. Return.** The dropping of all distinctions. It leads to the whole, not to another perspective. So it does not lead to *an experience of being everything*. A state with very few distinctions, however open, is still a perspective (D28, T31).
 
 **D13. Opposites.** The papers use one word for three different relations. They must be kept apart:
 
@@ -98,6 +100,8 @@ Two words are left undefined, because every definition has to start somewhere.
 | **Inverses** | *a* / −*a* | zero | charge +1 / −1 |
 
 The old Separation Principle treated these as one. In general they differ. **In a balanced whole, remainder and inverse coincide** (T15): everything outside a part is that part's exact inverse.
+
+**D28. One living.** The complete state is one consciousness, lived *as* every perspective and not as one more beside them. "Needs" is meant in this sense: the whole would not be whole if any perspective were missing, and no perspective is lived apart from it. It does not mean that the whole waits for them or is made by them, because the whole has no time (C5).
 
 ### Self, world and awareness
 
@@ -163,7 +167,7 @@ The simple case is standard mathematics (Cantor space), and Markus Müller uses 
 
 ## 5. Theorems
 
-Small cases of the simple model are checked exhaustively by [check_model.py](check_model.py). [geometry.py](geometry.py) tests T22 and T23. [extensions.py](extensions.py) illustrates T24 to T29, with controls that show where they stop. T1, T2, T4, T5, T9, T10, T15, T19 and T20 are checked in the general model by [check_worlds.py](check_worlds.py), on the quantum example of T18 and 300 random systems.
+Small cases of the simple model are checked exhaustively by [check_model.py](check_model.py). [geometry.py](geometry.py) tests T22 and T23. [extensions.py](extensions.py) illustrates T24 to T29, with controls that show where they stop. T1, T2, T4, T5, T9, T10, T15, T19, T20 and T31 are checked in the general model by [check_worlds.py](check_worlds.py), on the quantum example of T18 and 300 random systems.
 
 **T1. Everything and nothing coincide.** *C(p)* is all of *X* exactly when *p* = ∅.
 *Proof.* If *p* settles nothing, every path contains it. If *p* settles an answer, then by completeness some path has the opposite answer, and that path does not contain *p*. ∎
@@ -296,13 +300,18 @@ T29 adds little to H6. It turns "expect equal parts equally" into numbers.
 *Limit:* most physicalists do not share all this. They hold that few systems have experience. Whether the fact of finding oneself to be a person, and not a stone, is evidence between such views is disputed [30].
 *Meaning:* no experiment can confirm A1 against a rival of this kind, however clever the experiment is. A1 can be supported only by argument, or by adding a claim that links consciousness to structure. A rival can usually adopt the same link.
 
+**T31. The whole is not a viewpoint, and it needs every path.** (a) No perspective includes all perspectives, and neither does any path. (b) If any single path is left out, what remains is no longer balanced.
+*Proof.* (a) Take any question. By completeness, one perspective settles it one way and another settles it the opposite way. Nothing that can be held together includes both. (b) By T9, some allowed swap turns the missing path into a different one, which is still there. Undoing the swap would turn a path that is present into one that is not. So the remaining collection is changed by a swap. ∎
+*Limit:* leaving out a path *together with everything the swaps turn it into* can keep the balance. Then only completeness is lost (D2).
+*Meaning:* there is no giant observer who sees everything at once. This supports the first half of D28. The second half, that *one* consciousness is lived as all perspectives, is part of A1 and is not proved.
+
 ## 6. Consequences
 
 **C1. The complete state is neither aware nor unaware as opposed to the other.** The pair belongs to separation (D3, D17). "Both" and "neither" say the same thing here, because the difference has not arisen.
 
 **C2. Every possible perspective is lived.** The complete state lacks none (D2), and to be included is to be lived (A2). Each outcome of a question, added to what is already settled, is a possible perspective. So each outcome is lived. This follows from how wide D1 is, and is not a discovery about physics.
 
-**C3. Separation needs no further cause.** Without limited perspectives the whole would lack something. Completeness requires incompleteness within it (D2, D9). Given A1 and D2, this is close to a matter of definition. It says *that* there are many perspectives. It does not say *how* one consciousness can be many (O3).
+**C3. Separation needs no further cause.** Without limited perspectives the whole would lack something. Completeness requires incompleteness within it (D2, D9). Given A1 and D2, this is close to a matter of definition. It says *that* there are many perspectives. D28 says how "one" and "many" are meant together.
 
 **C4. Perspectives are private.** A perspective is what it settles and leaves out. One that contained another entirely would be a different, larger perspective (D9, T4, T5).
 
@@ -330,13 +339,15 @@ T29 adds little to H6. It turns "expect equal parts equally" into numbers.
 
 **C16. Living is not added to perspectives.** Under A2, a perspective is included in the whole only by being lived. So the question of why it is accompanied by experience does not arise in the usual way. This is an answer only for someone who accepts A1 and A2, so it cannot be used to support them. It is a trade: one mystery is given up, and others are taken on (O3, O4).
 
+**C17. The whole and its perspectives need each other.** No perspective stands alone, because each is a limit of the whole (D10). The whole does not stand alone either, because it is not whole without them (D28, T31). So the complete state is not a source that could have existed by itself and then produced a world. Every perspective is necessary, including those that suffer. Necessary does not mean justified (C10).
+
 ## 7. Open problems
 
 **O1. Probability.** An outcome with a 70% chance keeps appearing about 70% of the time. "Every outcome is lived" does not explain the number. T16 shows that shares can take any value. T21 shows that, given the geometry of quantum questions and H2, only one set of values is possible ([experiment F](experiments.md)). T22 derives the geometry for one distinction. T23 and T26 give two routes to its dimension. T29 turns shares into expectations, if H6 is accepted. H7 is what connects these numbers to shares of lived paths. What remains: do H2 to H7 follow from the axioms? What is a perspective uncertain *about*, if every outcome is lived? For many distinctions, de la Torre and colleagues proved that identical quantum distinctions, with at least one gradual joining, must obey quantum theory [31]. That would close the step from two to many, if H3 is extended to many parts. And is "no favour without a reason" a rule that a perspective must follow, when it knows that every outcome is lived? Critics such as Price deny that this can be settled by symmetry [24].
 
 **O2. Order.** Most sequences are chaotic (T12). Why is ours lawful, and why expect it to stay so? "This is simply our path" explains why no path is special. It does not say what to expect next. The [simulation](simulation-results.md) gives a conditional answer. If all paths are equally common, an orderly past says nothing about the future. Under H1, it makes an orderly future likely. A5 alone does not settle it, because the result depends on *which* paths are more common. Two questions remain. Why should simplicity be the measure? And which kind of rule should be used to measure it? A pattern that is simple for one kind of rule may be impossible for another. H1 does not disturb the chances fixed by T21, as long as it ranks laws and not outcomes (T27).
 
-**O3. Many viewpoints on one path.** C4 explains why perspectives are private. It does not explain why one shared path holds these particular selves, or which parts of a path are selves. In philosophy this is the decomposition or decombination problem [32]. Kastrup answers it by comparing individual minds to dissociated personalities. Albahari claims to avoid it, because the ground is not a subject. This framework has not said which way it goes. The whole is not one more perspective, so A2 does not say whether it is lived *as a whole*, or only as its perspectives. That has to be decided. [Experiment D](experiments.md) tried one answer: a self is a part steered mostly from within. In small worlds such a part can be found from the path alone, but only when it is fairly self-contained. Being a self may then be a matter of degree.
+**O3. Many viewpoints on one path.** C4 explains why perspectives are private. It does not explain why one shared path holds these particular selves, or which parts of a path are selves. In philosophy this is the decomposition or decombination problem [32]. Kastrup answers it by comparing individual minds to dissociated personalities. Albahari claims to avoid it, because the ground is not a subject. This framework answers with D28. No experiencer is divided into others, because the whole is not an experiencer beside them. This eases the problem and does not remove it. If one consciousness is lived as both of us, why is your experience not present in mine? C4 replies that a perspective containing both would be a different perspective. That describes the privacy. It does not show that what is lived on both sides is *one*. The oneness remains assumed (A1). [Experiment D](experiments.md) tried one answer: a self is a part steered mostly from within. In small worlds such a part can be found from the path alone, but only when it is fairly self-contained. Being a self may then be a matter of degree.
 
 **O4. Quality.** Why does red look the way it does? T28 divides the question. Relations can fix *which* quality is meant, unless a swap keeps them all. In a rough test with eight colours there was no such swap ([experiment L](experiments.md)). So relations may fix the *position* of red among the colours. Why that position feels as it does, and not some other way, is not answered by any description of relations. That part remains open, here and in any theory that accepts the question.
 

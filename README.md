@@ -8,7 +8,7 @@
 
 ## The idea
 
-> The complete state is pure consciousness: infinite, balanced and undivided. In it, self and world, aware and unaware, everything and nothing are one. It includes every possible perspective and singles out none. Like a dreamer, consciousness appears to itself as endless perspectives without ever being divided.
+> The complete state is pure consciousness: infinite, balanced and undivided. In it, self and world, aware and unaware, everything and nothing are one. It is lived as every possible perspective, and not as one more beside them. It is whole because none is missing. Like a dreamer, consciousness appears to itself as endless perspectives without ever being divided.
 
 "Nothing" here does not mean a void. It means that no *thing* has been set apart from the rest. Because nothing is set apart, nothing is left out, so the same state is also *everything*.
 
@@ -35,7 +35,7 @@ File names are unchanged from the first edition, so that existing links keep wor
 
 ## What is assumed, proved and open
 
-- **Assumed:** the complete state is consciousness. This is an axiom, and nothing here proves it.
+- **Assumed:** the complete state is one consciousness, lived as every perspective and not as one more beside them. This is an axiom, and nothing here proves it.
 - **Proved, for a simple formal model:** setting nothing apart includes everything; to distinguish is to limit; the balance of the whole is never broken.
 - **Derived, for one distinction:** the quantum rule for chances follows from four conditions. Two of them resemble completeness and balance, but are stronger. The argument follows Masanes and Müller (2011).
 - **A hypothesis:** simpler rules are more common. A [simulation](foundations/simulation-results.md) shows that this would make an orderly past lead to an orderly future. It does not show that the hypothesis is true.

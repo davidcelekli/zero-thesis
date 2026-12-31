@@ -7,7 +7,7 @@
 
 ---
 
-> The complete state is pure consciousness: infinite, balanced and undivided. In it, self and world, aware and unaware, everything and nothing are one. It includes every possible perspective and singles out none. Like a dreamer, consciousness appears to itself as endless perspectives without ever being divided. Time, space and opposites belong to that appearance, not to the whole.
+> The complete state is pure consciousness: infinite, balanced and undivided. In it, self and world, aware and unaware, everything and nothing are one. It is lived as every possible perspective, and not as one more beside them. It is whole because none is missing. Like a dreamer, consciousness appears to itself as endless perspectives without ever being divided. Time, space and opposites belong to that appearance, not to the whole.
 
 ---
 
@@ -27,7 +27,7 @@ Imagine a state that lacks nothing. It has no edge, because an edge would leave 
 
 What should we call it? If we go by what it includes, it is *everything*. If we go by what is set apart in it, it is *nothing*, because there is no separate thing. The two words name one state.
 
-This paper proposes that this state is consciousness, and that each of us is that consciousness, living from one limited point of view.
+This paper proposes that this state is consciousness, and that each of us is that consciousness, living from one limited point of view. It is not one more experiencer beside us. It is lived *as* all of us, and it is whole because no perspective is missing (D28).
 
 ### 1.2 What "nothing" does not mean
 
@@ -90,9 +90,19 @@ Because a whole without limited perspectives would lack something. There would b
 
 This gives an answer to an old question. Separation is not a fall, a mistake or an event that began at some time. It belongs to what being complete means.
 
+**The need runs both ways** (C17). No perspective stands alone, because each is a limit of the whole. The whole does not stand alone either, because it would not be whole without them. In the model, leaving out any single path breaks the balance (T31).
+
+Three misreadings should be avoided:
+
+- **The whole is not a giant observer.** No viewpoint contains all the others, because perspectives settle the same questions in opposite ways (T31).
+- **The whole is not a pile of pieces.** Perspectives are its limits. It is not assembled from them, and it does not wait for them, because it has no time.
+- **Necessary does not mean justified.** Every perspective is needed, including those that suffer. That does not make their suffering good or acceptable (C10).
+
+That *one* consciousness is lived as all of them is part of the first axiom. The model does not prove it.
+
 ### 4.2 The dream
 
-A dream offers a useful image. In a dream there may be a self, other people and a landscape, and they all seem separate. Yet one mind is dreaming all of it, and that mind is not cut into pieces.
+A dream offers a useful image. In a dream there may be a self, other people and a landscape, and they all seem separate. Yet one mind is dreaming all of it, and that mind is not cut into pieces. The dreamer is not another character in the dream, but is present as every character.
 
 The image has limits. It does not mean that the world is unreal, private or under anyone's control. Nor does it mean that other people are figures in *your* dream. In this picture, you and they are equally dreamed, and equally the dreamer (D19).
 
@@ -189,7 +199,7 @@ These are illustrations. Physics neither requires nor rules out the first axiom.
 - **Nicholas of Cusa** held that opposites coincide in the infinite.
 - **Spinoza** held that to be a particular thing is to be limited, and that infinitely many things follow from an infinite nature.
 
-Among present-day philosophers, Miri Albahari (2019) defends a "perennial idealism" in which consciousness without perspective is the ground of all subjects. Bernardo Kastrup (2018) describes individual minds as dissociated parts of one consciousness.
+Among present-day philosophers, Miri Albahari (2019) defends a "perennial idealism" in which consciousness without perspective is the ground of all subjects. Bernardo Kastrup (2018) describes individual minds as dissociated parts of one consciousness. This series differs from both. The whole is not a ground that could exist without perspectives, and not a mind that has come apart into them. An older parallel is Fazang, a Chinese Buddhist of the seventh century, who compared the relation of one and all to a building and its rafter: each is what it is only through the other.
 
 Two writers on the mathematical side come very close. Russell Standish (2006) argued that everything taken together contains no information, and so is nothing. Markus Müller (2020) builds a detailed theory from first-person states weighted by simplicity, and shows how a lawful world would appear in it.
 
@@ -285,7 +295,7 @@ One thing does follow. If the same consciousness lives every life, the pain of o
 
 1. **Probability (O1).** Why does a 70% chance come up about 70% of the time? A chance is a share of the ways things can continue when a question is asked (C14, H7). Given the geometry of quantum questions, and the assumption that an answer's share does not depend on what else is asked (H2), only the quantum values are possible (T21). For a single distinction, that geometry follows from conditions that resemble completeness and balance, but are stronger (T22). Shares can guide what we expect if we favour nothing without a reason (T29). That is an assumption (H6), and it is disputed.
 2. **Order (O2).** Why is our world lawful, and why expect it to stay so? The simplicity hypothesis gives an answer, but nothing yet explains why simplicity should be the measure, or which kind of rule should define it. It must rank laws and not single outcomes, or messages could be sent instantly (T27).
-3. **Selves (O3).** Why does a shared path hold these particular viewpoints? In small simulated worlds, a self can be found only if it is steered mostly from within.
+3. **Selves (O3).** Why does a shared path hold these particular viewpoints? In small simulated worlds, a self can be found only if it is steered mostly from within. And if one consciousness is lived as all of us, what makes it *one*? The framework assumes this and does not show it.
 4. **Qualities (O4).** Why does red look the way it does? Relations can say which quality is meant (T28), but not why it feels as it does.
 5. **Quantum theory (O5).** No path can answer every possible question (T18). The model now allows for that, by treating facts as relative to perspectives. For one distinction, stronger relatives of completeness and balance lead to the quantum structure (T22). For two, two more hypotheses are needed (T23). T24 shows change inside a still whole. Many distinctions, places, matter, forces and gravity are still out of reach.
 6. **Rivals (O6).** What does the first axiom explain that a physicalist cannot? No experiment can answer this if the rival keeps the same structure and the same account of what is lived (T30).
@@ -358,6 +368,7 @@ The central claim cannot be proved in this way, and it has not been. It is a sta
 
 The four papers contain the full references. Works cited directly here:
 
+- "Huayan Buddhism". *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/buddhism-huayan/)
 - Albahari, M. (2019). Perennial idealism: a mystical solution to the mind-body problem. *Philosophers' Imprint*, 19(44).
 - Douady, S., & Couder, Y. (1992). Phyllotaxis as a physical self-organized growth process. *Physical Review Letters*, 68, 2098–2101.
 - Kastrup, B. (2018). The universe in consciousness. *Journal of Consciousness Studies*, 25(5–6), 125–155.

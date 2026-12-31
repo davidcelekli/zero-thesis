@@ -110,6 +110,8 @@ Some researchers suggest that meditation loosens the predictions, including thos
 
 In the terms of this series, a perspective that settles less includes more (T4). The parallel is attractive. It is an interpretation, not a finding: nobody has shown that the two mean the same thing.
 
+There is also a limit. The whole is not an experiencer beside the perspectives. It is lived as all of them (D28). So even the simplest and most open experience is still a perspective, with very few distinctions. **On this view, nobody has an experience of being everything.** Reports of boundless awareness would be reports of a perspective in which almost nothing is set apart.
+
 ### 5.3 Nondual awareness
 
 Zoran Josipovic (2014) studies awareness that is not divided into a subject and an object. He describes it as a background that is present with or without particular contents. Agreement with this series is close at the level of *description*. His brain research does not settle what that awareness ultimately is.
@@ -219,7 +221,7 @@ Trained attention can reveal features of experience that are easily missed. It t
 
 ### 10.2 An inverse is not a reflection
 
-If the framework is right, self and world appear together in one consciousness, and in the balanced whole each is the inverse of the other. That does not make the world your creation, your reflection or your responsibility. What happens to you is not a mirror of who you are. Other people are not figures in your dream. **They are as real as you are, because the same consciousness is living as them.** The model supports this directly: what you meet of another person is itself a perspective, and every perspective is lived (C13).
+If the framework is right, self and world appear together in one consciousness, and in the balanced whole each is the inverse of the other. That does not make the world your creation, your reflection or your responsibility. What happens to you is not a mirror of who you are. Other people are not figures in your dream. **They are as real as you are, because the same consciousness is living as them.** This rests on the first axiom, and not on evidence. The model adds that every perspective is lived, but gives no test for which things are selves (C13).
 
 ### 10.3 Meaning and suffering
 

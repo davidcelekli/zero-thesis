@@ -142,6 +142,14 @@ So the whole can be divided without end, and what is open to each part is as ric
 
 Why would a complete state appear as limited perspectives at all? The answer proposed here is that completeness requires it. A complete state lacks no possible perspective (D2). If limited perspectives were missing, something would be lacking. Completeness therefore includes incompleteness within it (C3).
 
+How is the whole itself lived? Not as one more experiencer beside the others. It is one consciousness, lived *as* every perspective, and whole because none is missing (D28). Perspectives are its limits, not pieces from which it is assembled.
+
+**Theorem (T31).** No perspective contains all the others. And if any single path is left out, what remains is no longer balanced.
+
+*Proof.* Two perspectives can settle the same question in opposite ways, and nothing that can be held together includes both. For the second part, some allowed swap turns the missing path into one that is still there. The remaining collection is therefore changed by a swap. ∎
+
+So there is no giant observer who sees everything, and in this sense the whole needs every path. That *one* consciousness is lived as all of them is part of axiom 1. It is not proved.
+
 By axiom 2, a perspective is included only by being lived. So every possible perspective is lived (C2).
 
 The idea that reality must contain every possibility is old. Lovejoy (1936) called it the *principle of plenitude* and traced it from Plato to Spinoza and Leibniz. Here it is used for a particular purpose: to explain why one consciousness has many limited points of view.
@@ -166,7 +174,7 @@ The proofs are in [Foundations](../foundations/core.md). So the shared world is 
 
 **Why this is not solipsism.** That facts are relative does not make them private inventions. No self chooses its answers, and those who meet agree. What another person has settled, as it appears in a meeting, is itself a perspective, and in this framework every perspective is lived. **So if the person you meet is a self, that self is lived from within** (C13). The condition matters. The facts about a chair are also a collection of settled answers, and the model does not say which collections are selves. Self and world are parts of one path, and neither creates the other (C9).
 
-One gap remains. The model explains why perspectives are private, but not why a shared path holds *these* selves and not others, or what makes one part of a path a self (O3). Philosophers call this the decomposition or decombination problem. Kastrup (2018) answers it by comparing individual minds to dissociated personalities. Albahari (2019) claims to avoid it, because in that view the ground is not a subject at all. This framework has not yet said which way it goes: whether the whole is lived *as a whole*, or only as its perspectives.
+One gap remains. The model explains why perspectives are private, but not why a shared path holds *these* selves and not others, or what makes one part of a path a self (O3). Philosophers call this the decomposition or decombination problem. Kastrup (2018) answers it by comparing individual minds to dissociated personalities. Albahari (2019) claims to avoid it, because in that view the ground is not a subject at all. This framework takes a third way (D28). The whole is not an experiencer that is divided into others, and not a ground that could exist without them. It is lived as all of them. That eases the problem but does not remove it: that what is lived in you and in me is *one* remains an assumption.
 
 One possible answer was tested: a self is a part of a path that is steered mostly from within. In small simulated worlds, a program could find such a part without being told where it was. With no links to the rest, it always succeeded. As links were added, the line faded, and different measures began to disagree ([experiment D](../foundations/experiments.md)). This suggests that being a self is a matter of degree. It does not explain why a self is experienced.
 
@@ -384,7 +392,7 @@ Second, no share can be negative. For one distinction with three dimensions, the
 - **Quantum theory itself.** The model is compatible with the quantum example in section 8.1, and T22 and T23 derive part of its structure. T24 adds a form of time. It does not yet reach many distinctions, or places, matter, forces and gravity. It is a skeleton, not physics (O5). The first edition claimed to dissolve the measurement problem. That claim is withdrawn.
 - **Its rivals.** A physicalist could accept every theorem here and reject axiom 1. No experiment can decide either, as long as the rival keeps the same structure and the same account of what is lived (T30, O6).
 
-The closest existing view is probably Miri Albahari's perennial idealism (2019), in which a consciousness without perspective is the ground of all subjects. Kastrup (2018) also begins from one consciousness, and explains individual minds as dissociated parts of it. On the mathematical side, Standish (2006) had already argued that everything together contains no information and is therefore nothing, and Müller (2020, 2026) builds a detailed theory from first-person states weighted by simplicity. What this paper adds is the combination of these ideas with one consciousness, and the use of completeness to explain why it has many perspectives. A [first search](../foundations/prior-work.md) did not find that combination elsewhere (O7).
+The closest existing view is probably Miri Albahari's perennial idealism (2019), in which a consciousness without perspective is the ground of all subjects. Kastrup (2018) also begins from one consciousness, and explains individual minds as dissociated parts of it. On the mathematical side, Standish (2006) had already argued that everything together contains no information and is therefore nothing, and Müller (2020, 2026) builds a detailed theory from first-person states weighted by simplicity. On the relation of one and all, the closest is Fazang, of the Huayan school of Buddhism, for whom a building and its rafter are what they are only through each other. What this paper adds is the combination of these ideas with one consciousness, and the use of completeness to explain why it has many perspectives. A [first search](../foundations/prior-work.md) did not find that combination elsewhere (O7).
 
 ### 8.1 Why facts belong to perspectives
 
@@ -448,6 +456,7 @@ The first edition listed ten correspondences and said that they matched "precise
 | The empty category represents nothingness | Removed: it represents absence, which is not what "nothing" means here |
 | The measurement problem is dissolved | Withdrawn. The series takes one known position on it: every outcome is lived |
 | Presented as largely original | Close precedents are named: Standish, Müller, Masanes |
+| The whole is a field from which separate things arise | The whole and its perspectives need each other (C17, D28) |
 | One world is given to all | A shared world is a web of meetings (T5, T19) |
 | Convergence across fields is the strongest evidence | Analogies suggest where to look; they are not evidence |
 
@@ -463,6 +472,7 @@ These are results about a model. Whether the model describes reality depends on 
 
 ## References
 
+- "Huayan Buddhism". *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/buddhism-huayan/)
 - Abramsky, S., & Brandenburger, A. (2011). The sheaf-theoretic structure of non-locality and contextuality. *New Journal of Physics*, 13, 113036.
 - Albahari, M. (2019). Perennial idealism: a mystical solution to the mind-body problem. *Philosophers' Imprint*, 19(44).
 - Bell, J. S. (1964). On the Einstein Podolsky Rosen paradox. *Physics*, 1(3), 195–200.

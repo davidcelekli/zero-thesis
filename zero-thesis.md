@@ -11,6 +11,8 @@
 
 The complete state is pure consciousness: infinite, balanced and undivided. Every separate self and world is that consciousness seen from a limited perspective.
 
+It is lived as every perspective, and not as one more beside them. It is whole because none is missing. The perspectives are its limits, not its pieces.
+
 It can be called *nothing*, because no thing is set apart in it. It can be called *everything*, because nothing is left out of it. It is not a void.
 
 ## What is assumed
@@ -44,6 +46,7 @@ A **perspective** *p* settles one or more two-valued questions, always finitely 
 | **T24** | A whole that joins every clock reading to its matching state is unchanged by one tick of everything | Change within, none for the whole |
 | **T27** | Weights on laws keep the quantum rule. Weights on outcomes can break it | Simplicity may rank laws, not outcomes |
 | **T30** | Two theories with the same structure give every observation the same share | No experiment can test the first axiom against such a rival |
+| **T31** | No perspective contains all others, and leaving out any one path breaks the balance | The whole is not a giant observer, and it needs every path |
 
 Proofs are in [Foundations](foundations/core.md), and small cases can be checked with [check_model.py](foundations/check_model.py) and [check_worlds.py](foundations/check_worlds.py).
 
@@ -51,7 +54,7 @@ Proofs are in [Foundations](foundations/core.md), and small cases can be checked
 
 - **Every possible perspective is lived** (from completeness and A2).
 - **Facts belong to perspectives.** Every outcome is lived, and the whole favours none. A shared world is a web of meetings, and if whoever you meet is a self, that self is lived from within.
-- **Separation needs no cause.** Without limited perspectives, the whole would not be complete.
+- **The whole and its perspectives need each other.** Without limited perspectives, the whole would not be complete. Without the whole, there is nothing for them to be limits of.
 - **The whole has no time.** Time is the order in which moments on a path include one another.
 - **In a balanced whole, the world is the self's inverse.** Here "world" means everything the self is not. The two add to zero in total. The world balances the self but does not reflect it, and neither creates the other.
 - **To be included is not to be justified.** The framework does not excuse suffering.
@@ -62,7 +65,7 @@ Proofs are in [Foundations](foundations/core.md), and small cases can be checked
 - Why our world is orderly.
 - The whole structure of quantum theory. Part of it follows: see T22 and T23.
 - That the parts are new. Most have [precedents](foundations/prior-work.md).
-- Why one shared path holds these particular selves.
+- Why one shared path holds these particular selves, or that *one* consciousness is lived as all of them.
 - That facts are relative. This fits quantum theory, in which no path can answer every question (T18), but other readings fit too. See the [experiments](foundations/experiments.md).
 - That any of this is needed in physics. Measuring devices record results whether or not anyone is looking.
 

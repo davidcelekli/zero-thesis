@@ -59,6 +59,10 @@ def check(S, r):
     if S.balanced:
         out["T2  only the empty one is balanced"] = [p for p in P if all(S.turn(p, s) == p for s in S.swaps)] == [E]
         out["T9  no path is balanced, all together are"] = not any(all(S.turn(f, s) == f for s in S.swaps) for f in S.paths)
+        P_all = set(S.paths)
+        out["T31 no path or perspective contains every other"] = not any(all(q <= x for q in P) for x in S.paths + P)
+        out["T31 leaving out any one path breaks the balance"] = all(
+            any({S.turn(f, s) for f in P_all - {gone}} != P_all - {gone} for s in S.swaps) for gone in S.paths)
         for _ in range(3):                                   # weights that no allowed swap changes
             w = {}
             for f in S.paths:

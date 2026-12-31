@@ -35,7 +35,7 @@ In December 2026, two separate AI reviewers were asked to find faults, one in th
 2. **C3.** "Completeness requires incompleteness within it." Is this an explanation, or only a definition unpacked?
 3. **T1.** Is "settles nothing, so includes everything" more than a fact about sets? What licenses calling that state *consciousness*?
 4. **T29 and H6.** If every outcome is lived, is expectation even the right attitude? Does H6 escape Price's objections?
-5. **O3.** Is the whole lived as a whole, or only as its perspectives? What does each answer cost?
+5. **D28.** The whole is "lived as every perspective, and not as one more beside them". Is this a real third option, or does it reduce to a name for the collection? What would make the living *one*?
 6. **T30.** If A1 cannot be tested against such rivals, do the arguments in O6 give any reason to accept it?
 7. **C10.** Does a whole that includes every possible suffering have moral consequences that the framework avoids?
 

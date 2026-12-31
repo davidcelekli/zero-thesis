@@ -15,6 +15,7 @@ Almost every part of the framework has a precedent. What was **not** found is th
 | One consciousness appearing as many (A1, D10) | Advaita and Kashmir Shaivism; Shani's cosmopsychism (2015); Kastrup (2018); Albahari (2019) | Same family |
 | Simpler rules are more common (H1) | Solomonoff (1964); Schmidhuber (1997); Standish (2004); Müller (2020, 2026) | **Very close.** Müller's *algorithmic idealism* starts from first-person states and derives the appearance of a lawful world. It is far more developed than H1 |
 | The One unfolds into everything possible (C3) | Plotinus, *Enneads* IV.8.6: the One was not to remain alone, and what comes from it goes on to the limits of the possible. Spinoza, *Ethics* I, Prop. 16 | **Close.** Neither calls the source consciousness in the sense used here |
+| The whole and its perspectives need each other (D28, C17) | Fazang (643–712) and Huayan Buddhism: the building needs each rafter, and the rafter is a rafter only in the building | **Very close** on the relation of one and all. The whole is not called one consciousness in the sense used here |
 | One subject of all experience (A1, D10) | Zuboff (1990) | **Close**, and argued for without appeal to a tradition |
 | "Why this one?" stops arising if all are real (T9, C7) | Parfit (1998) | Close |
 | Facts belong to perspectives (C12) | Everett (1957); Rovelli (1996); Fuchs and QBism; Zwirn's *convivial solipsism* | Same idea |
@@ -55,6 +56,7 @@ Schwindt (2012) argues that a bare quantum state of the universe has *no* struct
 - Hoffman, D. D. (2006). The scrambling theorem: a simple proof of the logical possibility of spectrum inversion. *Consciousness and Cognition*. [doi:10.1016/j.concog.2005.06.002](https://doi.org/10.1016/j.concog.2005.06.002)
 - Hoffman, D. D., & Prakash, C. (2014). Objects of consciousness. *Frontiers in Psychology*. [doi:10.3389/fpsyg.2014.00577](https://doi.org/10.3389/fpsyg.2014.00577)
 - Höhn, P. A., & Müller, M. P. (2016). An operational approach to spacetime symmetries. *New Journal of Physics*, 18, 063026.
+- "Huayan Buddhism". *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/buddhism-huayan/)
 - Lyre, H. (2022). Neurophenomenal structuralism. *Neuroscience of Consciousness*. [doi:10.1093/nc/niac012](https://doi.org/10.1093/nc/niac012)
 - Manousakis, E. (2006). Founding quantum theory on the basis of consciousness. [arXiv:quant-ph/0604100](https://arxiv.org/abs/quant-ph/0604100)
 - Masanes, Ll., & Müller, M. P. (2011). A derivation of quantum theory from physical requirements. *New Journal of Physics*, 13, 063001.

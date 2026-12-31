@@ -62,7 +62,7 @@ Three points match this series closely:
 - Separation is an appearance within it, and does not divide it (D10).
 - What changes in awakening is recognition, not reality (D18).
 
-There is one important difference. For these thinkers, consciousness appears as many out of its own *freedom*. In this series, it does so because *completeness requires it* (C3). The first is closer to an act, and the second is closer to a logical necessity.
+There is one important difference. For these thinkers, consciousness appears as many out of its own *freedom*. In this series, it does so because *completeness requires it* (C3). The first is closer to an act, and the second is closer to a logical necessity. It also means that the whole could not have existed without the many (C17).
 
 ## 3. Advaita Vedānta
 
@@ -112,12 +112,19 @@ Up to this point, the framework agrees: no separate thing exists on its own.
 
 But Nāgārjuna adds that emptiness is itself empty. It is not a hidden reality behind things. **He would reject axiom 1.** To say that the complete state *is* consciousness turns the ultimate into something that exists in its own right, which is the very mistake he set out to cure.
 
-This is the strongest philosophical objection to the framework. There are two possible replies:
+This is the strongest philosophical objection to the framework. There are three possible replies:
 
+- *The complete state does not stand alone.* It is whole only as all its perspectives, and would not be whole without them (D28, C17). In this respect the framework comes closer to Nāgārjuna than its first edition did: not even the whole exists by itself.
 - *The complete state is not a thing.* It has no boundary, no attributes that set it apart, and nothing outside it. It is not one more independently existing object.
 - *Experience is the one thing that cannot be only a concept.* Things may depend on being described, but describing already takes place in experience.
 
-Neither reply is decisive. A follower of Nāgārjuna can answer that "consciousness" is still being treated as a foundation. The disagreement is real, and it stays open.
+None of these is decisive. A follower of Nāgārjuna can answer that "consciousness" is still being treated as a foundation. The disagreement is real, and it stays open.
+
+### A closer relative: Huayan
+
+The Huayan school of Chinese Buddhism drew a different picture from the same starting point. Fazang (643–712) compared one and all to a rafter and a building. The building needs each of its parts to be the building it is, and the rafter is a rafter only by its place in the building ("Huayan Buddhism", *Stanford Encyclopedia of Philosophy*). Indra's net, in which every jewel reflects all the others, is the school's best-known image.
+
+**This is the closest precedent for the view that the whole and its perspectives need each other.** Two differences remain. The framework says that the whole is one consciousness, which not every reader of Huayan would accept. And here perspectives do not each reflect all the others: many of them cannot even meet (T19).
 
 ## 7. Sāṃkhya
 
@@ -190,7 +197,7 @@ Every view that begins with one reality has to answer this question. The answers
 | Ibn ʿArabī and many Sufis | To be known. A traditional saying has God call Himself a hidden treasure that wished to be known |
 | Lurianic Kabbalah | Contraction. The infinite makes room |
 | Spinoza | Necessity. Infinitely many things follow from an infinite nature |
-| **This series** | **Completeness. A state that lacked limited perspectives would not be complete (C3)** |
+| **This series** | **Completeness. The whole is lived as every perspective, and would not be whole without them (C3, D28)** |
 
 The answer given here is closest to Spinoza's, and belongs to a long line that Lovejoy (1936) named the *principle of plenitude*: whatever is possible must be real. Plotinus (3rd century) had said something similar: the One was not to remain alone, and what flows from it goes on to the limits of the possible (*Enneads* IV.8.6). What this series adds is to apply the idea to *perspectives* within one consciousness. The philosopher Arnold Zuboff (1990) also argued, without appeal to any tradition, that all experience belongs to one subject.
 
@@ -257,6 +264,7 @@ The framework is stronger for being placed honestly. It belongs to a family with
 
 **Primary texts**
 
+- "Huayan Buddhism". *Stanford Encyclopedia of Philosophy*. [plato.stanford.edu](https://plato.stanford.edu/entries/buddhism-huayan/)
 - Fichte, J. G. (1794). *Science of Knowledge*. Trans. P. Heath & J. Lachs. Cambridge University Press, 1982.
 - Hegel, G. W. F. (1812). *Science of Logic*. Trans. A. V. Miller. Allen & Unwin, 1969.
 - Heidegger, M. (1929). What is metaphysics? In *Pathmarks*. Cambridge University Press, 1998.
